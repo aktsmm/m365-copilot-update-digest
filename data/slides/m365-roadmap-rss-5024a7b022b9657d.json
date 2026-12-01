@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-5024a7b022b9657d",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Copilot の回答コピー時に出典を含めるか選べるように",
+        "subtitleJa": "「ソース付きでコピー」のオン・オフを切り替えられます",
+        "en": "Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "Web 版の Microsoft Copilot で回答をコピーして使う**ユーザー**と、その管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "回答をコピーするとき、出典を残すか、貼り付けやすい本文だけにするかを選べる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "現時点では開発中のため、対応は不要", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Copilot の回答をコピーするとき、**出典を含めるかどうかを選べます**。出典を残して元の情報を参照しやすくも、本文だけをそのまま貼り付けやすくもできます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "「ソース付きでコピー」をオンにすると、コピー内容に出典が含まれる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "オフにすると、出典を含まない本文だけがコピーされる", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上は開発中の段階で、提供時期は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は Web、提供範囲は Worldwide (Standard Multi-Tenant)", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "今できる準備",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "回答を資料やメールに貼り付ける場面で、出典を残す運用か本文のみかを決めておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copy-with-sources", "term": "ソース付きでコピー", "type": "feature", "oneLine": { "text": "Copilot の回答をコピーするときに、出典を含めるかどうかを決める設定。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "citation", "term": "出典（引用元）", "type": "term", "oneLine": { "text": "Copilot の回答がどの情報に基づくかを示す参照情報。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能の開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップには提供月が示されていないため、時期は未定です。提供状況はロードマップで確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "管理者側で必要な作業はありますか？",
+          "answer": { "text": "ロードマップの説明には、管理者向けの設定や作業は書かれていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=581795",
+        "learn": []
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
