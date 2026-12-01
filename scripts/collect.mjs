@@ -502,6 +502,14 @@ function knownJapaneseRoadmapSummary(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] graph api enhancements for better relevance\s*&\s*ux/.test(text)) {
+    return "カスタム コネクタ用の Graph API で、アイコン、表示設定、接続メタデータ、プロパティの説明、セマンティック ラベルなどを設定し、関連性と UX を向上できます。";
+  }
+
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\].*compliance sensitivity labels for custom connectors/.test(text)) {
+    return "カスタム コネクタでコンプライアンス機密ラベルをサポートします。";
+  }
+
   if (/microsoft edge: summarization, translation, and citation will soon be supported by microsoft copilot and microsoft 365 copilot chat in our menus/.test(text)) {
     return "ブラウザーで選択したコンテンツから開く Edge のメニューで、Microsoft Copilot と Microsoft 365 Copilot Chat による要約、翻訳、引用を利用できる予定でした。なお、この提供計画は中止されました。";
   }
@@ -833,6 +841,14 @@ function buildJapaneseFallbackSummary(event) {
 function knownJapaneseRoadmapTitle(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
+
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] graph api enhancements for better relevance\s*&\s*ux/.test(text)) {
+    return "Graph API でカスタム コネクタの関連性と UX を向上";
+  }
+
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\].*compliance sensitivity labels for custom connectors/.test(text)) {
+    return "カスタム コネクタでコンプライアンス機密ラベルに対応";
+  }
 
   if (/microsoft edge: summarization, translation, and citation will soon be supported by microsoft copilot and microsoft 365 copilot chat in our menus/.test(text)) {
     return "Edge の選択テキスト向け Copilot 要約・翻訳・引用機能の提供を中止";
