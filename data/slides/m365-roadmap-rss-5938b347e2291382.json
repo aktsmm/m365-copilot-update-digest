@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-5938b347e2291382",
+      "kind": "ga",
+      "kindSource": "ring",
+      "label": "提供開始",
+      "title": {
+        "ja": "カスタム コネクタ向け Graph API が強化され、関連性と UX が向上",
+        "subtitleJa": "アイコンや表示設定、プロパティの説明などを API で設定できます",
+        "en": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Graph API enhancements for better Relevance & UX"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "Launched",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["work-iq"],
+        "importance": "high",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**カスタム コネクタを作成する開発者**と、Copilot コネクタを管理する管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "アイコン、表示設定、接続メタデータ、プロパティの説明、セマンティック ラベルを設定でき、関連性と UX が向上する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "既存のコネクタは、新しい設定項目を使うかどうかを検討する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+      },
+      "beforeAfter": {
+        "after": { "text": "カスタム コネクタ向け Graph API で、**アイコン・表示設定・接続メタデータ・プロパティの説明・セマンティック ラベル**を設定でき、関連性と UX が向上します", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "how-it-works",
+          "heading": "仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Graph API で、アイコン、表示設定、接続メタデータを構成できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "プロパティの説明やセマンティック ラベルを追加し、関連性を高める", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "セマンティック ラベルは、Microsoft Copilot がスキーマの意味を解釈する助けになる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "Microsoft 365 Copilot", "retrievedAt": "2026-12-01T02:10:00Z" }] }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "使い始めるには",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "まず Copilot コネクタを構築する（接続の作成、スキーマ登録、項目の取り込み）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "冒頭", "retrievedAt": "2026-12-01T02:10:00Z" }] },
+            { "text": "接続の作成時に、内容を的確に表す説明（description）を指定する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "Microsoft 365 Copilot", "retrievedAt": "2026-12-01T02:10:00Z" }] }
+          ]
+        },
+        {
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Copilot に表示するには iconUrl・title・url の各ラベルの適用が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "Microsoft 365 Copilot", "retrievedAt": "2026-12-01T02:10:00Z" }] },
+            { "text": "プロンプトで使えるセマンティック ラベルは、現在 title のみ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "Microsoft 365 Copilot", "retrievedAt": "2026-12-01T02:10:00Z" }] }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "関連する設定",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "searchable ラベルは、プロンプトと照合するプロパティを定義する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "Microsoft 365 Copilot", "retrievedAt": "2026-12-01T02:10:00Z" }] },
+            { "text": "検索管理者は、接続のインライン結果を有効にしておく", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "Microsoft 365 Copilot", "retrievedAt": "2026-12-01T02:10:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "導入のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "まず利用頻度の高いコネクタで、ラベルと説明の見直しから始める", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "semantic-label", "term": "セマンティック ラベル", "type": "term", "oneLine": { "text": "スキーマの意味を Microsoft Copilot が解釈する助けになるラベル。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "Microsoft 365 Copilot", "retrievedAt": "2026-12-01T02:10:00Z" }] } },
+        { "termKey": "copilot-connector", "term": "Copilot コネクタ", "type": "feature", "oneLine": { "text": "外部サービスのコンテンツを Microsoft Graph に取り込み、検出できるようにする仕組み（旧称 Microsoft Graph コネクタ）。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "冒頭", "retrievedAt": "2026-12-01T02:10:00Z" }] } },
+        { "termKey": "url-resolver", "term": "urlToItemResolver", "type": "term", "oneLine": { "text": "ユーザーが共有した外部コンテンツの URL を、プラットフォームが検出できるようにする設定。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "Microsoft 365 Copilot", "retrievedAt": "2026-12-01T02:10:00Z" }] } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "Copilot にコンテンツを表示するために必須のラベルは？",
+          "answer": { "text": "iconUrl、title、url の各セマンティック ラベルの適用が必要です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "Microsoft 365 Copilot", "retrievedAt": "2026-12-01T02:10:00Z" }] }
+        },
+        {
+          "question": "接続の説明はどう書けばよいですか？",
+          "answer": { "text": "どんなコンテンツか、組織内での呼び方、参照する業務の場面、内容の特徴に簡潔に答える形にします。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locator": "Microsoft 365 Copilot", "retrievedAt": "2026-12-01T02:10:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=502537",
+        "learn": [{ "title": "Copilot コネクタ エクスペリエンス", "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-experiences", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
