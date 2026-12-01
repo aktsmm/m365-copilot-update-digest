@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-8bc945632d49b696",
+      "kind": "ga",
+      "kindSource": "ring",
+      "label": "提供開始",
+      "title": {
+        "ja": "Outlook モバイルで Copilot の音声操作が提供開始",
+        "subtitleJa": "未読メールの要約から整理までを、声だけで進められます",
+        "en": "Outlook: Triage your inbox on-the-go with Copilot voice for Outlook mobile"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "Launched",
+        "products": ["Outlook", "Microsoft Copilot (Microsoft 365)"],
+        "categories": ["copilot-chat", "outlook"],
+        "importance": "high",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Android", "iOS"],
+        "productArea": "Outlook",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Outlook モバイル（iOS / Android）で Copilot を使う人**", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "画面を手で操作せず、声で受信トレイを整理できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "管理者側の必須対応はなし。利用者は Outlook モバイルで試せる", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Copilot に**未読メールの要約を頼み、フラグ・ピン留め・アーカイブ・既読化**まで声で実行できます。途中で割り込んだり指示を変えたりもできます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "how-it-works",
+          "heading": "仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Outlook モバイルの Copilot 音声操作で、最近の未読メールを要約", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "要約に続けて、フラグ付け・ピン留め・アーカイブ・既読化を実行", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Copilot の応答中でも、割り込みや指示の変更が可能", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "使い始めるには",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Android / iOS の Outlook モバイルアプリが対象", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提供先は Worldwide (Standard Multi-Tenant)", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
+          "availability": "not-stated",
+          "priority": "detail"
+        },
+        {
+          "id": "related-features",
+          "heading": "関連する機能",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "2025 年 11 月から、Copilot は音声入力に対応し、Outlook・Word・PowerPoint などで利用可能", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locator": "2025 年 11 月 25 日", "retrievedAt": "2026-12-01T02:20:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "活用シーン",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "移動中に未読メールをまとめて確認し、不要なものを整理する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-voice", "term": "Copilot の音声操作", "type": "feature", "oneLine": { "text": "声で Copilot とやり取りし、メールの要約や操作を依頼できる機能。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "inbox-triage", "term": "受信トレイの整理（トリアージ）", "type": "term", "oneLine": { "text": "未読メールを確認し、フラグ付けやアーカイブなどに振り分ける作業。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "voice-input", "term": "音声入力", "type": "feature", "oneLine": { "text": "Copilot に自然な会話で話しかけて操作できる機能（2025 年 11 月に対応開始）。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locator": "2025 年 11 月 25 日", "retrievedAt": "2026-12-01T02:20:00Z" }] } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "どのプラットフォームで使えますか？",
+          "answer": { "text": "ロードマップ上の対象は Android と iOS の Outlook モバイルアプリです。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "Copilot の音声入力は今回が初めてですか？",
+          "answer": {
+            "text": "いいえ。2025 年 11 月に Copilot の音声入力が Outlook などで始まっており、今回は Outlook モバイルでの受信トレイ整理に使える音声体験です。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locator": "2025 年 11 月 25 日", "retrievedAt": "2026-12-01T02:20:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=516575",
+        "learn": [{ "title": "Microsoft 365 Copilot のリリース ノート", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
