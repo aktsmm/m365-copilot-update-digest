@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-5e044ce54291c3c4",
+      "kind": "ga",
+      "kindSource": "ring",
+      "label": "提供開始",
+      "title": {
+        "ja": "カスタム コネクタ向けのコンプライアンス用秘密度ラベルが提供開始",
+        "subtitleJa": "Copilot の拡張機能で使うカスタム コネクタに、秘密度ラベルを扱う機能が加わります",
+        "en": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] ​​[DevX] Compliance sensitivity labels for custom connectors"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "Launched",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["agents", "security-compliance"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": {
+          "text": "**管理者**と、Copilot 向けのカスタム コネクタを作成する**開発者**",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        },
+        "change": {
+          "text": "カスタム コネクタでコンプライアンス用の秘密度ラベルを扱えるようになる",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "unknown",
+        "summary": {
+          "text": "ロードマップに具体的な操作手順は示されていないため、公開ドキュメントの更新を確認する",
+          "origin": "editorial",
+          "assertion": "recommendation",
+          "verification": "unverified"
+        }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "Copilot の拡張機能で使う**カスタム コネクタに、コンプライアンス用の秘密度ラベル**が提供されます",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        }
+      },
+      "panels": [
+        {
+          "id": "how-it-works",
+          "heading": "仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            {
+              "text": "Copilot Extensibility の開発者体験（DevX）として、カスタム コネクタ向けに秘密度ラベルを提供",
+              "origin": "mrc",
+              "assertion": "fact",
+              "verification": "source-only"
+            },
+            {
+              "text": "Microsoft Copilot での秘密度ラベルの継承と適用は、Microsoft Purview の秘密度ラベルに基づく",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/frequently-asked-questions",
+                  "locator": "How are sensitivity labels handled for data synchronized from external systems into Microsoft 365?",
+                  "retrievedAt": "2026-12-01T02:30:00Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "使い始めるには",
+          "availability": "not-stated",
+          "priority": "core"
+        },
+        {
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            {
+              "text": "外部システム独自の分類モデルは、Purview のラベルに自動では対応付けられない場合がある",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/frequently-asked-questions",
+                  "locator": "How are sensitivity labels handled for data synchronized from external systems into Microsoft 365?",
+                  "retrievedAt": "2026-12-01T02:30:00Z"
+                }
+              ]
+            },
+            {
+              "text": "同期型コネクタはオプトイン機能。導入前にガバナンスとラベル付けの要件を評価する",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/frequently-asked-questions",
+                  "locator": "How are sensitivity labels handled for data synchronized from external systems into Microsoft 365?",
+                  "retrievedAt": "2026-12-01T02:30:00Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "関連する機能",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            {
+              "text": "Microsoft 365 Copilot Chat は、応答と引用の項目に付いた秘密度ラベルを表示する",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/purview/ai-m365-copilot",
+                  "locator": "秘密度ラベルと AI の相互作用",
+                  "retrievedAt": "2026-12-01T02:30:00Z"
+                }
+              ]
+            },
+            {
+              "text": "暗号化ラベルの内容を返すには、ユーザーに EXTRACT と VIEW の使用権限が必要",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/purview/ai-m365-copilot",
+                  "locator": "秘密度ラベルと AI の相互作用",
+                  "retrievedAt": "2026-12-01T02:30:00Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "導入のヒント",
+          "availability": "not-stated",
+          "priority": "detail"
+        }
+      ],
+      "glossary": [
+        {
+          "termKey": "sensitivity-label",
+          "term": "秘密度ラベル",
+          "type": "term",
+          "oneLine": {
+            "text": "Microsoft Purview で定義し、コンテンツの機密性に応じて保護を適用するラベル。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [
+              {
+                "url": "https://learn.microsoft.com/ja-jp/purview/ai-m365-copilot",
+                "locator": "秘密度ラベルと AI の相互作用",
+                "retrievedAt": "2026-12-01T02:30:00Z"
+              }
+            ]
+          }
+        },
+        {
+          "termKey": "custom-connector",
+          "term": "カスタム コネクタ",
+          "type": "feature",
+          "oneLine": {
+            "text": "独自のデータ ソースを Microsoft Graph に取り込み、Microsoft 365 の体験で使えるようにするコネクタ。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [
+              {
+                "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/frequently-asked-questions",
+                "locator": "What are custom Copilot connectors?",
+                "retrievedAt": "2026-12-01T02:30:00Z"
+              }
+            ]
+          }
+        },
+        {
+          "termKey": "purview",
+          "term": "Microsoft Purview",
+          "type": "product",
+          "oneLine": {
+            "text": "秘密度ラベルなど、データ セキュリティとコンプライアンスの機能を提供するサービス。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [
+              {
+                "url": "https://learn.microsoft.com/ja-jp/purview/ai-m365-copilot",
+                "locator": "サポートされている機能",
+                "retrievedAt": "2026-12-01T02:30:00Z"
+              }
+            ]
+          }
+        },
+        {
+          "termKey": "label-ga",
+          "term": "提供開始（GA）",
+          "type": "label",
+          "oneLine": {
+            "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。",
+            "origin": "mrc",
+            "assertion": "fact",
+            "verification": "source-only"
+          }
+        }
+      ],
+      "qa": [
+        {
+          "question": "外部システムのラベルは Purview のラベルに自動で対応付けられますか？",
+          "answer": {
+            "text": "自動では対応付けられない場合があります。外部システムが独自の分類モデルを使うことがあるためです。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [
+              {
+                "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/frequently-asked-questions",
+                "locator": "How are sensitivity labels handled for data synchronized from external systems into Microsoft 365?",
+                "retrievedAt": "2026-12-01T02:30:00Z"
+              }
+            ]
+          }
+        },
+        {
+          "question": "どの環境で提供されますか？",
+          "answer": {
+            "text": "ロードマップ上は、Web 向けで Worldwide（標準マルチテナント）が対象です。",
+            "origin": "mrc",
+            "assertion": "fact",
+            "verification": "source-only"
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=502540",
+        "learn": [
+          {
+            "title": "Microsoft Purview で Microsoft 365 Copilot のデータ セキュリティとコンプライアンスを管理する",
+            "url": "https://learn.microsoft.com/ja-jp/purview/ai-m365-copilot",
+            "locale": "ja-jp"
+          },
+          {
+            "title": "Microsoft 365 Copilot connectors FAQ",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/frequently-asked-questions",
+            "locale": "en-us"
+          }
+        ]
+      },
+      "render": {
+        "continuationRequired": false
+      }
+    }
+  ]
+}
