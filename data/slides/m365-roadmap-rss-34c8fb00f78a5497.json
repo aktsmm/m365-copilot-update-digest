@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-34c8fb00f78a5497",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Copilot Chat のプロンプト カテゴリが強化される予定",
+        "subtitleJa": "利用状況を 13 カテゴリ・41 サブカテゴリで詳しく見られるようになります",
+        "en": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["viva"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "Copilot の利用状況を分析する**管理者**と、分析結果を見る担当者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "Copilot Chat の使われ方を、仕事の用途ごとに細かく把握できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため、現時点で対応は不要", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Microsoft Copilot のライセンスを持つユーザーの Copilot Chat プロンプトが、**13 カテゴリ・41 サブカテゴリ**に分類され、仕事での使い方が見えます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Copilot Chat のプロンプトを 13 カテゴリ・41 サブカテゴリに分類", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は Microsoft Copilot ライセンスを持つユーザーの Copilot Chat の利用", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提供範囲は Worldwide（Standard Multi-Tenant）、Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "現在のカテゴリは 4 つ（質問して検索・最新の状況の確認・下書きとブレーンストーミング・その他）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locator": "Microsoft Copilot メトリック", "retrievedAt": "2026-12-01T02:30:00Z" }] },
+            { "text": "強化カテゴリは従来の 4 カテゴリを置き換える", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提供開始の時期は、ロードマップでは公開されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "準備のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "現行のカテゴリ別メトリックを使ったレポートがある場合は、置き換え後の扱いを見直す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-chat", "term": "Copilot Chat", "type": "feature", "oneLine": { "text": "Teams、Outlook、Word、Excel、PowerPoint、Edge などから使える Copilot のチャット。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locator": "提出された Copilot Chat プロンプト", "retrievedAt": "2026-12-01T02:30:00Z" }] } },
+        { "termKey": "prompt-category", "term": "プロンプト カテゴリ", "type": "term", "oneLine": { "text": "Copilot Chat に送られたプロンプトを、用途ごとに分類したもの。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locator": "Copilot Chat の各プロンプト メトリック", "retrievedAt": "2026-12-01T02:30:00Z" }] } },
+        { "termKey": "viva-insights", "term": "Viva Insights", "type": "product", "oneLine": { "text": "Copilot の利用状況などを分析するメトリックを提供する分析サービス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locator": "冒頭", "retrievedAt": "2026-12-01T02:30:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "現在のプロンプト カテゴリには何がありますか？",
+          "answer": {
+            "text": "「質問して検索」「最新の状況の確認」「下書きとブレーンストーミング」「その他」の 4 つです。強化カテゴリはこれらを置き換えます。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locator": "Microsoft Copilot メトリック", "retrievedAt": "2026-12-01T02:30:00Z" }]
+          }
+        },
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップでは開発中の段階で、提供時期は示されていません。更新があればロードマップで確認できます。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
+        "learn": [{ "title": "高度な分析メトリック", "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
