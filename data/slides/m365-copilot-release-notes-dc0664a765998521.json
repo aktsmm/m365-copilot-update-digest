@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-dc0664a765998521",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "Copilot Cowork でカスタマー サービス業務を進める（Web）",
+        "subtitleJa": "Dynamics 365 Customer Service プラグインで、ケース対応を Cowork に任せられます",
+        "en": "Use Copilot Cowork to orchestrate service work [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Dynamics 365 Customer Service を使うサービス担当者**と、Microsoft 365 の管理者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "前提条件", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+        "change": { "text": "ケースの優先順位付け、返信の下書き、エスカレーション整理を Cowork に依頼でき、アプリを切り替える手間が減る", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "冒頭", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "使うには、Service アプリの割り当てと、Cowork の「カスタマイズ」でのトグルオンが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "プラグインの有効化", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "Cowork が依頼を小さな手順に分け、Dynamics 365 のケース データと Microsoft 365 のメール・会議・チャットを使って**サービス業務を代行**します", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "主な機能", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "できること",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ケースの調査、関連レコードの表示、次のアクションの実行を 1 つの画面で依頼", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "冒頭", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+            { "text": "チェックポイントで、フィールド更新などを承認してから Dynamics 365 に反映", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "主な機能", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+            { "text": "チーム固有のワークフローやトリアージ ルールに合わせたカスタム スキルで拡張可能", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "主な機能", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "導入前の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Cowork、Customer Service のライセンスと、対象環境・記録への権限が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "前提条件", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+            { "text": "Service アプリのインストールだけでは Cowork の有効化やデータアクセスは付与されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "プラグインの有効化", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "usage",
+          "heading": "使い方と注意",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Cowork の「カスタマイズ」で Service を検索しオン。設定で環境を選択", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "環境を選択する", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+            { "text": "サービス関連のツール呼び出しは、適用前にユーザー承認が必要な場合がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "Note", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "cowork", "term": "Copilot Cowork", "type": "product", "oneLine": { "text": "依頼を複数の手順に分け、プラグインやスキルを呼び出して業務を代行する Microsoft Copilot の機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "Cowork でスキルを使用する", "retrievedAt": "2026-12-02T03:30:00Z" }] } },
+        { "termKey": "service-plugin", "term": "Service プラグイン", "type": "feature", "oneLine": { "text": "Dynamics 365 Customer Service のケース業務を Cowork から行うためのプラグイン。Service アプリで提供される。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "プラグインの有効化", "retrievedAt": "2026-12-02T03:30:00Z" }] } },
+        { "termKey": "checkpoint", "term": "チェックポイント", "type": "term", "oneLine": { "text": "提案されたフィールド更新やアクションを、担当者が確認・承認する確認ポイント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "主な機能", "retrievedAt": "2026-12-02T03:30:00Z" }] } }
+      ],
+      "qa": [
+        {
+          "question": "Service アプリを入れれば、すぐ使えますか。",
+          "answer": { "text": "いいえ。アプリのインストールは Cowork の有効化や Dynamics 365 のデータアクセスを付与しません。Cowork のライセンスと環境への権限も必要です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "プラグインの有効化", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+        },
+        {
+          "question": "ユーザーの権限を超えたデータに触れませんか。",
+          "answer": { "text": "Cowork は、ユーザーやグループに既に設定された Dynamics 365 と Microsoft 365 のアクセス許可の範囲内で動作します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locator": "主な機能", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-copilot-cowork-service-skills",
+        "learn": [
+          { "title": "Copilot Cowork でカスタマー サービス スキルを使用する", "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-service/use/use-copilot-cowork-service-skills", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
