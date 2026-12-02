@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-72bf947ca3e560f6",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "Sales エージェントで商談リサーチの洞察について質問できる（Web）",
+        "subtitleJa": "要点を絞った実行しやすい洞察から始め、必要に応じて深掘りできます",
+        "en": "Chat with Sales agent about opportunity insights [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Sales エージェントを使う営業担当者**（Web 版）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "商談リサーチについて質問し、簡潔で行動につながる洞察から始められる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "利用者が Sales エージェントで質問するだけで、管理者の対応は案内されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Sales エージェントで**商談リサーチ**について質問でき、まず簡潔で行動につながる洞察を得てから、より深い分析を依頼できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "アップデートの範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象は Web 版の Sales エージェントで、商談リサーチについて質問できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "最初は簡潔で行動につながる洞察を提示し、その後に深い分析を依頼できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Sales エージェントは自然言語で CRM データや会議・メールなどに質問できるチャット", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "冒頭", "retrievedAt": "2026-12-02T07:40:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "利用には Microsoft Copilot のライセンスと Dynamics 365 Sales または Salesforce へのアクセスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "ライセンス オプション", "retrievedAt": "2026-12-02T07:40:00Z" }] },
+            { "text": "営業チームの試用ユーザーで、商談への質問の使い勝手を確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "sales-agent", "term": "Sales エージェント", "type": "feature", "oneLine": { "text": "自然言語で CRM データや過去の顧客とのやり取りに質問し、洞察を得られる AI チャット。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "冒頭", "retrievedAt": "2026-12-02T07:40:00Z" }] } },
+        { "termKey": "crm", "term": "CRM", "type": "term", "oneLine": { "text": "顧客アカウント・連絡先・取引などを管理するシステムで、Sales エージェントの参照元の一つ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "CRM に関する情報を検索する", "retrievedAt": "2026-12-02T07:40:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリースノートで、既存機能の変更や追加を示す区分。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "Sales エージェントにはどこからアクセスしますか。",
+          "answer": { "text": "Microsoft Copilot を開き、エージェントから「販売」を選びます。事前に Sales エージェントのインストールと CRM へのサインインが必要です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "営業担当者にアクセスする", "retrievedAt": "2026-12-02T07:40:00Z" }] }
+        },
+        {
+          "question": "一度に参照できる CRM レコードの件数に上限はありますか。",
+          "answer": { "text": "1 回の回答で返される CRM レコードは最大 30 件です。日付範囲や所有者などで条件を絞ると見つけやすくなります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "CRM に関する情報を検索する", "retrievedAt": "2026-12-02T07:40:00Z" }] }
+        },
+        {
+          "question": "Microsoft Copilot のライセンスがない場合は使えませんか。",
+          "answer": { "text": "Dynamics 365 Sales Enterprise または Premium があれば利用できますが、参照できるのは CRM データのみです。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "ライセンス オプション", "retrievedAt": "2026-12-02T07:40:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-01",
+        "learn": [
+          { "title": "Microsoft 365 Copilot で Sales エージェントを使用する", "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
