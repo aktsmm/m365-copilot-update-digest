@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-d94fc85ab16a53ed",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Copilot の回答を Word・Excel・PowerPoint・PDF に書き出し可能に（開発中）",
+        "subtitleJa": "チャットの回答を、編集・共有しやすい形式へ変換できます",
+        "en": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF"
+      },
+      "meta": {
+        "publishedJst": "2026-12-02",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["copilot-chat", "office-apps"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Desktop", "Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Copilot チャットで資料を作る人**（作成者）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "チャットの回答を PowerPoint・Excel・PDF などに書き出し、編集や共有に使える", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中の段階のため、現時点で必要な対応は公表されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "回答を**複数の形式へ書き出せる**ようになります。書き出しはモデルが生成するため、形式をまたいで内容を変換できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "想定される範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "書き出し先: PowerPoint・Excel・PDF などの文書形式", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "書き出しはモデル生成で、形式間で内容を変換する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象: Worldwide（標準マルチテナント）、Desktop と Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上は開発中の段階で、内容は変わる可能性がある", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "現行の Word・Excel・PowerPoint エージェントでは、生成した Word と Excel はダウンロードできる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/privacy-and-protections", "locator": "Word、Excel、および PowerPoint エージェントでのファイルの生成", "retrievedAt": "2026-12-02T02:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "今から備えること",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "現行: PowerPoint は OneDrive に保存され、容量がなければダウンロードできる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/privacy-and-protections", "locator": "Word、Excel、および PowerPoint エージェントでのファイルの生成", "retrievedAt": "2026-12-02T02:50:00Z" }] },
+            { "text": "提供開始に備え、書き出した資料の保存先と共有ルールを確認しておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-chat", "term": "Microsoft Copilot Chat", "type": "product", "oneLine": { "text": "エンタープライズ データ保護の下で使える Copilot のチャット。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/privacy-and-protections", "locator": "冒頭", "retrievedAt": "2026-12-02T02:50:00Z" }] } },
+        { "termKey": "word-excel-ppt-agents", "term": "Word・Excel・PowerPoint エージェント", "type": "feature", "oneLine": { "text": "チャットのプロンプトから Office ファイルを生成するエージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/privacy-and-protections", "locator": "Word、Excel、および PowerPoint エージェントでのファイルの生成", "retrievedAt": "2026-12-02T02:50:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能が開発段階にあり提供前の状態（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップでは開発中で、提供時期は示されていません。最新の状況はロードマップで確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "現在、チャットで生成したファイルはどう扱われますか？",
+          "answer": { "text": "Word・Excel・PowerPoint エージェントで生成した PowerPoint は OneDrive に保存され、Word と Excel はダウンロードできます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/privacy-and-protections", "locator": "Word、Excel、および PowerPoint エージェントでのファイルの生成", "retrievedAt": "2026-12-02T02:50:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
+        "learn": [
+          { "title": "プライバシーと保護（Word、Excel、PowerPoint エージェントでのファイル生成）", "url": "https://learn.microsoft.com/ja-jp/copilot/plan/privacy-and-protections", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
