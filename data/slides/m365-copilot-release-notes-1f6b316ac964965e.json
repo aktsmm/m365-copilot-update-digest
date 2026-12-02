@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-1f6b316ac964965e",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "Planner の Basic プランで Planner エージェント チャットが利用可能に",
+        "subtitleJa": "自然言語での質問、タスク探索、プラン内のタスク管理ができます",
+        "en": "Planner: Planner Agent chat in Basic Plans [Windows, Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "Update",
+        "products": ["Planner", "Microsoft Copilot"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Planner の Basic プランで作業を管理するチーム**と、Planner の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "プラン内で、自然言語の質問やタスクの探索・管理ができる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "管理者は PowerShell の Set-PlannerConfiguration で利用範囲を制御できる",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "Planner エージェントおよび Planner エージェント チャットへのアクセスを管理する", "retrievedAt": "2026-12-02T02:50:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": { "text": "Basic プランの中で、**Planner エージェントのチャット**から自然言語で質問し、タスクを見つけ、プラン内のタスクを管理できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "今回の更新の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象は Planner の Basic プラン（Windows、Web）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "自然言語での Q&A、タスクの探索、プラン内のタスク管理が可能", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Basic プランは統合プランになり、機能は各ユーザーのライセンスで決まる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/planner-for-admins", "locator": "Microsoft Planner ユーザーとしてユーザーは何にアクセスできますか?", "retrievedAt": "2026-12-02T02:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認ポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Planner エージェントの利用には Microsoft Copilot ライセンスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "前提条件とライセンス", "retrievedAt": "2026-12-02T02:50:00Z" }] },
+            { "text": "設定の変更が反映されるまで最大 1 時間かかることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "アクセスを管理する", "retrievedAt": "2026-12-02T02:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "admin-control",
+          "heading": "管理者による制御",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "-AllowPlannerCopilot で全ユーザーの有効・無効を切り替える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "アクセスを管理する", "retrievedAt": "2026-12-02T02:50:00Z" }] },
+            { "text": "-PlannerCopilotAllowedGroupId で特定のセキュリティ グループに限定できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "アクセスを管理する", "retrievedAt": "2026-12-02T02:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Basic プランのチームで、Copilot ライセンスの割り当て状況を確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "planner-agent", "term": "Planner エージェント", "type": "feature", "oneLine": { "text": "チームの計画の作成とタスクの実行を自動化するエージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "概要", "retrievedAt": "2026-12-02T02:50:00Z" }] } },
+        { "termKey": "unified-plan", "term": "統合プラン", "type": "term", "oneLine": { "text": "Basic プランが移行した形で、メンバーごとのライセンスに応じて機能が使える。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/planner-for-admins", "locator": "注", "retrievedAt": "2026-12-02T02:50:00Z" }] } },
+        { "termKey": "security-group", "term": "セキュリティ グループ", "type": "term", "oneLine": { "text": "Microsoft Entra ID のグループ。入れ子のメンバーも対象になる。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "アクセスを管理する", "retrievedAt": "2026-12-02T02:50:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された機能の更新。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "Planner エージェントを使うのに必要なライセンスは？",
+          "answer": { "text": "Planner エージェントの利用には Microsoft Copilot ライセンスが必要です。統合プランでは、同じプランでもメンバーごとに使える機能が変わります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "前提条件とライセンス", "retrievedAt": "2026-12-02T02:50:00Z" }] }
+        },
+        {
+          "question": "組織で使わせたくない場合はどうすればよいですか？",
+          "answer": { "text": "管理者が Set-PlannerConfiguration -AllowPlannerCopilot $false で無効にできます。反映には最大 1 時間かかることがあります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "アクセスを管理する", "retrievedAt": "2026-12-02T02:50:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-01",
+        "learn": [
+          { "title": "Planner エージェントと Planner エージェント チャットへのアクセスをオフまたは制限する", "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locale": "ja-jp" },
+          { "title": "管理者向け Microsoft Planner", "url": "https://learn.microsoft.com/ja-jp/planner/planner-for-admins", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
