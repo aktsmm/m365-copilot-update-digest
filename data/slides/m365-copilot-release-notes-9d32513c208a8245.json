@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-9d32513c208a8245",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "ワークフローのステップとしてエージェントを呼び出せる「エージェント ノード」",
+        "subtitleJa": "判断が必要な処理を、ワークフローの中でエージェントに任せられます",
+        "en": "Invoke agents as workflow steps with the agent node [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot Studio"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Copilot Studio でワークフローを作る人**", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "エージェント ノードを追加する", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+        "change": { "text": "手作業の引き継ぎを減らし、判断を伴う処理もワークフロー内で自動化できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "使うかどうかは任意。利用には Copilot クレジットが消費されることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "Note", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "ワークフローに**エージェント ノード**を追加すると、推論・ツール呼び出し・知識の参照をエージェントに任せ、その結果を後続のステップで使えます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "冒頭", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "変更の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "公開済みの既存エージェント、またはワークフロー専用の新しいエージェントを選べる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "エージェント ノードの既存のエージェントを選択する", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+            { "text": "ツール（MCP サーバー、コネクタ）と知識（SharePoint、公開 Web サイト）を付けられる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "Tools / 知識", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+            { "text": "応答はテキストか構造化出力で受け取り、後続ステップの分岐や書き込みに使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "Output / ワークフローでエージェントの応答を使用する", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "エージェントの使用・構築・テストで Copilot クレジットが消費されることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "Note", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+            { "text": "自信が持てないときは、接続所有者にメールで入力を求める設定がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "不明な場合は、人的支援を依頼する", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "追加の手順",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "ワークフロー → ビルド → 追加パネルの エージェント アイコンを選ぶ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "エージェント ノードを追加する", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "test-evaluate",
+          "heading": "テストと評価",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "テスト ペインでノード単体を実行し、テスト方法で応答の品質を評価できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "エージェント ノードのテストと評価", "retrievedAt": "2026-12-02T03:30:00Z" }] },
+            { "text": "新規作成したエージェントは、成功基準で実行ごとに自動評価できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "エージェント ノードの成功基準を定義する", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "まず、メール内容の分類など判断が単純な処理で試す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "agent-node", "term": "エージェント ノード", "type": "feature", "oneLine": { "text": "ワークフローを AI エージェントに渡し、推論やツール呼び出しの結果を返させるステップ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "冒頭", "retrievedAt": "2026-12-02T03:30:00Z" }] } },
+        { "termKey": "mcp", "term": "MCP", "type": "term", "oneLine": { "text": "エージェントに付けられる、厳選された機能を公開するサーバーの仕組み（モデル コンテキスト プロトコル）。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "Tools", "retrievedAt": "2026-12-02T03:30:00Z" }] } },
+        { "termKey": "inline-agent", "term": "インライン エージェント", "type": "feature", "oneLine": { "text": "ワークフロー専用に、ノード内で直接作成するエージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "エージェント ノードの既存のエージェントを選択する", "retrievedAt": "2026-12-02T03:30:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された機能追加・変更の段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "既存のエージェントと新しいエージェントの違いは？",
+          "answer": { "text": "既存は公開済みの設定をそのまま使い、新しいエージェントはそのワークフローに限定され、指示・ツール・知識をノードで構成します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "エージェント ノードの既存のエージェントを選択する", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+        },
+        {
+          "question": "課金はどうなりますか？",
+          "answer": { "text": "エージェントの使用・構築・テスト・評価で Copilot クレジットが消費されることがあります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locator": "Note", "retrievedAt": "2026-12-02T03:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-01",
+        "learn": [
+          { "title": "ワークフローにエージェント ノードを追加する", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-node-workflow", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
