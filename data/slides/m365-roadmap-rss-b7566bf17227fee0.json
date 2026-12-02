@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-b7566bf17227fee0",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Copilot Workspaces で共有コンテンツをセクションに整理（開発中）",
+        "subtitleJa": "ファイルやページを「計画」「調査」「成果物」などの名前付きセクションに分けられます",
+        "en": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections"
+      },
+      "meta": {
+        "publishedJst": "2026-12-02",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["other"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Copilot Workspaces でコンテンツを共有して使うチーム**と、その管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "ワークスペース内のコンテンツを、目的別のセクションで見通しよく整理できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "現時点で必要な対応は示されていない。提供開始まで開発状況を確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+      },
+      "beforeAfter": {
+        "after": { "text": "ファイル・ページなどを**名前付きセクション**にまとめ、ワークスペースの全員が同じ整理された状態を見られます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ファイル・ページなどを「計画」「調査」「成果物」のようなセクションにまとめられる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "セクションの作成・並べ替え、セクション間のコンテンツ移動に対応", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "各セクションは必要に応じて展開・折りたたみできる", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上は開発中の段階で、提供時期の月は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象プラットフォームは Web、提供範囲は Worldwide（標準マルチテナント）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "セクション構成はワークスペースの全員に同じ形で表示される", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "今のうちの準備",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "共有コンテンツを分ける軸（計画・調査・成果物など）をチームで話し合っておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" },
+            { "text": "提供時期はロードマップの更新で確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-workspaces", "term": "Copilot Workspaces", "type": "feature", "oneLine": { "text": "ファイルやページなどのコンテンツを集めて共有するワークスペース。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "section", "term": "セクション", "type": "feature", "oneLine": { "text": "ワークスペース内のコンテンツをまとめる名前付きのグループ。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能がまだ開発段階であることを示すステータス。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "セクションの内容は、ワークスペースのメンバー全員に同じように見えますか？",
+          "answer": { "text": "はい。ロードマップの説明では、ワークスペースの全員が同じ整理状態を見るとされています。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップは開発中の段階で、提供月は示されていません。最新状況はロードマップで確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582069"
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
