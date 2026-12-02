@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-9b840a2f8568e1db",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "Dynamics 365 Contact Center の統合ルーティングに自然言語プレイブックを追加",
+        "subtitleJa": "会話の振り分けを、自然言語で書いたルールで管理できます",
+        "en": "Dynamics 365 Contact Center: Unified routing - Orchestrate conversation distribution with natural language playbooks [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["dynamics"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": {
+          "text": "**Dynamics 365 Contact Center の管理者**（システム管理者・オムニチャネル管理者）",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "前提条件", "retrievedAt": "2026-12-02T03:00:00Z" }]
+        },
+        "change": {
+          "text": "待ち時間や担当者の状況に応じた会話の振り分けを、自然言語のルールで自動化できる",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-02T03:00:00Z" }]
+        },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "使うには統合ルーティングの有効化、消費に基づく請求の設定、キューとチャネルの構成が先に必要",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "前提条件", "retrievedAt": "2026-12-02T03:00:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "会話オーケストレーションが、開始から解決まで**会話を常に監視**し、管理者が書いた自然言語プレイブックに沿って自動でアクションを実行します",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-02T03:00:00Z" }]
+        }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "アップデートの範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "待ち時間の増加・キューの満杯・担当者のオフラインなどの変化を監視し、対応するアクションを実行", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-02T03:00:00Z" }] },
+            { "text": "シナリオ: 動的な優先順位付け、オーバーフロー処理、優先専門家への割り当て、ブルズアイ ルーティング", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "サポートされているシナリオ", "retrievedAt": "2026-12-02T03:00:00Z" }] },
+            { "text": "対象チャネルは音声とメッセージングのみ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-02T03:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "playbook-basics",
+          "heading": "プレイブックの仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "トリガー イベント、条件、アクションで構成。条件は最大 10 個まで定義できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "プレイブックを理解する", "retrievedAt": "2026-12-02T03:00:00Z" }] },
+            { "text": "発行すると、自然言語のプレイブックが構造化されたランタイム形式に変換される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-02T03:00:00Z" }] },
+            { "text": "Copilot サービス管理センターの「会話オーケストレーション」で作成・管理", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "プレイブックの管理", "retrievedAt": "2026-12-02T03:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響確認のポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Copilot クレジットを消費するのはプレイブックの公開時のみ（下書き保存・有効化では消費しない）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "Important", "retrievedAt": "2026-12-02T03:00:00Z" }] },
+            { "text": "言語モデルによる変換のため、実行時の動作をテストして監視し、必要ならプレイブックを修正する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "注", "retrievedAt": "2026-12-02T03:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "前提・制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "システム管理者またはオムニチャネル管理者ロールと、統合ルーティングの有効化が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "前提条件", "retrievedAt": "2026-12-02T03:00:00Z" }] },
+            { "text": "アクティブなプレイブックを削除すると、そのキューの会話オーケストレーションは直ちに停止する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "プレイブックを削除する", "retrievedAt": "2026-12-02T03:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "まず特定のキューに限定して、ドラフトのプレイブックから試す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "conversation-orchestration", "term": "会話オーケストレーション", "type": "feature", "oneLine": { "text": "開始から解決まで会話を監視し、プレイブックに従ってアクションを自動実行する機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-02T03:00:00Z" }] } },
+        { "termKey": "playbook", "term": "プレイブック", "type": "term", "oneLine": { "text": "トリガー イベントと、条件・アクションの組を自然言語で定義したルール。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "プレイブックを理解する", "retrievedAt": "2026-12-02T03:00:00Z" }] } },
+        { "termKey": "unified-routing", "term": "統合ルーティング", "type": "feature", "oneLine": { "text": "会話オーケストレーションを使うために環境で有効にしておく必要があるルーティング機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "前提条件", "retrievedAt": "2026-12-02T03:00:00Z" }] } },
+        { "termKey": "bullseye", "term": "ブルズアイ ルーティング", "type": "term", "oneLine": { "text": "最初のユーザー グループから割り当て、待ち時間に応じて対象グループを広げる方式。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "サポートされているシナリオ", "retrievedAt": "2026-12-02T03:00:00Z" }] } }
+      ],
+      "qa": [
+        {
+          "question": "ライセンスや課金はどうなりますか？",
+          "answer": {
+            "text": "特定のライセンス要件があり、消費に基づく請求の設定が必要です。Copilot クレジットはプレイブックを公開したときにのみ消費され、公開後は会話数に関係なく追加のクレジットは消費されません。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "Important / 前提条件", "retrievedAt": "2026-12-02T03:00:00Z" }]
+          }
+        },
+        {
+          "question": "同じキューに複数のプレイブックを設定できますか？",
+          "answer": {
+            "text": "設定できます。同じキューとシナリオに複数のアクティブなプレイブックがあると、検証でクロスプレイブックの競合として警告されます。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "Validations", "retrievedAt": "2026-12-02T03:00:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-01",
+        "learn": [
+          { "title": "自然言語プレイブックを使って会話オーケストレーションを設定する", "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
