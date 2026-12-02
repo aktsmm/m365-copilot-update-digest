@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-576a446e373fbcd5",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Copilot ワークスペースに既存のプロジェクトを参照として追加（開発中）",
+        "subtitleJa": "「コンテンツの追加」から、Copilot のプロジェクトをワークスペースにひも付けられます",
+        "en": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference"
+      },
+      "meta": {
+        "publishedJst": "2026-12-02",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Copilot ワークスペースとプロジェクトを使う人**と、その管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "プロジェクトのファイルや成果物をコピーせずに、ワークスペースのチャット回答に活かせる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "unknown",
+        "summary": { "text": "現時点で案内されている対応はなく、提供開始まで開発中", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "ファイルなどの参照と同じ要領で、**既存のプロジェクトを「コンテンツの追加」からリンク**できます。ファイルをコピーせずに、プロジェクトの内容を回答に使えます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の内容",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ワークスペースの「コンテンツの追加」から、既存のプロジェクトをリンクできる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "ワークスペース内の Copilot が、プロジェクトのコンテキストと成果物を参照する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "参照にファイルをコピーする必要はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上の段階は「開発中」で、提供時期は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は、プロジェクトのコンテキストと成果物のうちサポートされるファイル", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象プラットフォームは Web、クラウドは Worldwide（標準マルチテナント）", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "今できる準備",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "ワークスペースにひも付けたいプロジェクトを洗い出しておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" },
+            { "text": "ロードマップの更新を確認し、提供開始の時期を把握する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-workspaces", "term": "Copilot ワークスペース", "type": "feature", "oneLine": { "text": "ファイルなどの参照を追加し、Copilot のチャット回答に活かせる作業の場。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "project", "term": "プロジェクト", "type": "feature", "oneLine": { "text": "Copilot で作成された、コンテキストと成果物をまとめる単位。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "add-content", "term": "コンテンツの追加", "type": "term", "oneLine": { "text": "ワークスペースにファイルなどの参照を加えるメニュー。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能の開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップでは「開発中」で、提供月は示されていません。ロードマップの更新で確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "プロジェクトのファイルはコピーされますか？",
+          "answer": { "text": "いいえ。ロードマップでは、ファイルをコピーせずにプロジェクトのコンテキストと成果物を参照すると説明されています。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
+        "learn": [
+          { "title": "Microsoft 365 Copilot のリリース ノート", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
