@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-af667ea8e5e30fc4",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "フェデレーション コネクタが書き込み・更新・削除に対応",
+        "subtitleJa": "Copilot Chat から外部サービスのデータを直接操作できます",
+        "en": "Federated Copilot connectors support write, update, and delete actions [Windows, Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-01",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": {
+          "text": "**コネクタを使って外部サービスと連携する Microsoft Copilot ユーザー**と、Microsoft 365 の管理者",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Write, update, and delete actions", "retrievedAt": "2026-12-02T03:30:00Z" }]
+        },
+        "change": {
+          "text": "Copilot Chat を離れずに、サードパーティ サービスの作成・更新・削除まで完結できる",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "管理センターで書き込み系ツールを確認し、ユーザー向けガイダンスを更新しておくとよい",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Tools section in admin center", "retrievedAt": "2026-12-02T03:30:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "メールからチケットを起票する、CRM のレコードを更新するなどの操作を **Copilot Chat から直接**依頼できます",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Write, update, and delete actions", "retrievedAt": "2026-12-02T03:30:00Z" }]
+        }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "更新の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            {
+              "text": "コネクタがツールを提供していれば、外部データの作成・更新・削除が可能",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Write, update, and delete actions", "retrievedAt": "2026-12-02T03:30:00Z" }]
+            },
+            {
+              "text": "操作はユーザー本人の権限で実行され、データは Microsoft 365 にインデックスされない",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Write, update, and delete actions", "retrievedAt": "2026-12-02T03:30:00Z" }]
+            },
+            {
+              "text": "書き込み系ツールは既定で承認が必要。拒否した操作は実行されない",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Manage tool permissions for write, update, and delete", "retrievedAt": "2026-12-02T03:30:00Z" }]
+            }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            {
+              "text": "管理センターのコネクタ詳細の「ツール」で、変更・削除できるツールを確認できる",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Tools section", "retrievedAt": "2026-12-02T03:30:00Z" }]
+            },
+            {
+              "text": "利用前にコネクタの機能・プライバシー条件を自組織の要件に照らして確認する",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Tools section", "retrievedAt": "2026-12-02T03:30:00Z" }]
+            }
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            {
+              "text": "利用できる操作はコネクタ発行元が公開するツールに依存する",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Write, update, and delete actions", "retrievedAt": "2026-12-02T03:30:00Z" }]
+            },
+            {
+              "text": "Researcher エージェントは書き込み・更新・削除に未対応で、読み取り専用のまま",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Researcher", "retrievedAt": "2026-12-02T03:30:00Z" }]
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "termKey": "federated-connector",
+          "term": "フェデレーション Copilot コネクタ",
+          "type": "feature",
+          "oneLine": {
+            "text": "データを取り込まずに、外部サービスのデータへユーザーの権限でアクセスする Copilot のコネクタ。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Overview", "retrievedAt": "2026-12-02T03:30:00Z" }]
+          }
+        },
+        {
+          "termKey": "copilot-chat",
+          "term": "Copilot Chat",
+          "type": "product",
+          "oneLine": {
+            "text": "Microsoft Copilot で対話しながら作業を進めるチャット体験。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Write, update, and delete actions", "retrievedAt": "2026-12-02T03:30:00Z" }]
+          }
+        },
+        {
+          "termKey": "needs-approval",
+          "term": "Needs approval",
+          "type": "term",
+          "oneLine": {
+            "text": "書き込み系ツールの既定の設定で、実行のたびに Copilot が確認を求める。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Manage tool permissions for write, update, and delete", "retrievedAt": "2026-12-02T03:30:00Z" }]
+          }
+        }
+      ],
+      "qa": [
+        {
+          "question": "Copilot が勝手に外部データを変更することはありますか？",
+          "answer": {
+            "text": "書き込み系ツールは最初にユーザーの明示的な承認が必要で、承認待ちの間は外部システムへ何も送信されません。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Confirm an action", "retrievedAt": "2026-12-02T03:30:00Z" }]
+          }
+        },
+        {
+          "question": "ユーザーの承認設定は変更できますか？",
+          "answer": {
+            "text": "設定 > ソースでコネクタを選ぶと、書き込み/削除ツールを個別または一括で「Needs approval」に戻せます。新しい書き込みツールは既定で承認が必要です。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Manage tool permissions for write, update, and delete", "retrievedAt": "2026-12-02T03:30:00Z" }]
+          }
+        },
+        {
+          "question": "管理者は操作を監査できますか？",
+          "answer": {
+            "text": "管理者は Microsoft Purview でアクティビティを監査できます。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview", "locator": "Overview", "retrievedAt": "2026-12-02T03:30:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-01",
+        "learn": [
+          { "title": "Federated connectors overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview#write,-update,-and-delete-actions", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
