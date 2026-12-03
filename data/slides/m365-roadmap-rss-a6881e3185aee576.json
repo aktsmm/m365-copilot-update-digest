@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-a6881e3185aee576",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Microsoft Copilot がアウトリーチ目標に合うアカウントを提案（開発中）",
+        "subtitleJa": "目的を文章で伝えるだけで、働きかけ先のアカウント候補を確認できます",
+        "en": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot"
+      },
+      "meta": {
+        "publishedJst": "2026-12-03",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)", "Dynamics 365 Customer Insights - Journeys"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Dynamics 365 Customer Insights を使う営業・マーケティング担当者**", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "働きかけの目的から、優先すべきアカウントの候補リストを作れる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため、現時点で必要な対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Cowork の Account Context スキルが、**Customer Insights・Sales・Customer Service のデータ**を確認し、働きかけに適したアカウントを提案します", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "目標と対象アカウントを自然な言葉で伝えると、レビュー用のアカウント リストを作成", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Dynamics 365 の Customer Insights、Sales、Customer Service のデータを参照", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は Web 版、Worldwide（Standard Multi-Tenant）", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上は開発中で、提供月は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "既存の Customer Insights プラグインは、委任された本人の ID で Dataverse にアクセスし、見えるレコードのみを扱う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/use-customer-insights-copilot-cowork-skills", "locator": "主な機能", "retrievedAt": "2026-12-03T07:40:00Z" }] },
+            { "text": "Customer Insights のデータは、適切なライセンスを持つユーザーのみ利用可能", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/use-customer-insights-copilot-cowork-skills", "locator": "前提条件", "retrievedAt": "2026-12-03T07:40:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "準備のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "既存プラグインの前提は、Customer Insights 環境と Microsoft Copilot ライセンス", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/use-customer-insights-copilot-cowork-skills", "locator": "前提条件", "retrievedAt": "2026-12-03T07:40:00Z" }] },
+            { "text": "提供前に、対象アカウントのデータが各システムに揃っているか確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "cowork", "term": "Copilot Cowork", "type": "product", "oneLine": { "text": "リクエストを小さなステップに分け、スキルとツールを呼び出して作業を進める機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/use-customer-insights-copilot-cowork-skills", "locator": "Cowork でスキルを使用する", "retrievedAt": "2026-12-03T07:40:00Z" }] } },
+        { "termKey": "ci-plugin", "term": "Customer Insights プラグイン", "type": "feature", "oneLine": { "text": "Cowork から顧客データやマーケティングメール、ジャーニーを扱うプラグイン。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/use-customer-insights-copilot-cowork-skills", "locator": "冒頭", "retrievedAt": "2026-12-03T07:40:00Z" }] } },
+        { "termKey": "dataverse-mcp", "term": "Dataverse MCP サーバー", "type": "term", "oneLine": { "text": "プラグインが Dataverse のレコードを読み書きするために経由するサーバー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/use-customer-insights-copilot-cowork-skills", "locator": "前提条件", "retrievedAt": "2026-12-03T07:40:00Z" }] } },
+        { "termKey": "label-in-dev", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、まだ提供前の開発段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "Cowork の Customer Insights プラグインを使うには何が必要ですか？",
+          "answer": { "text": "Customer Insights 環境へのアクセス、Dataverse MCP サーバー、Microsoft Copilot ライセンス、Customer Insights ライセンスが必要です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/use-customer-insights-copilot-cowork-skills", "locator": "前提条件", "retrievedAt": "2026-12-03T07:40:00Z" }] }
+        },
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップ上は開発中で、提供月は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
+        "learn": [
+          { "title": "Dynamics 365 カスタマー インサイト スキルを Copilot Cowork で活用する", "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/use-customer-insights-copilot-cowork-skills", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
