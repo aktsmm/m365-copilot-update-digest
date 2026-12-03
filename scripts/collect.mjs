@@ -1911,6 +1911,10 @@ function roadmapProductArea(title, categories, source) {
     return "Dynamics 365 Contact Center";
   }
 
+  if (/dynamics 365 customer insights\s*-\s*journeys/.test(text)) {
+    return "Dynamics 365 Customer Insights - Journeys";
+  }
+
   if (/^dynamics 365 customer insights(?:\s*[-:])/.test(text)) {
     return "Dynamics 365 Customer Insights";
   }
