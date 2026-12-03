@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-6034daf5a3f7655a",
+      "kind": "in-development",
+      "kindSource": "tags",
+      "label": "開発中",
+      "title": {
+        "ja": "Microsoft Copilot で対象アカウントの意思決定者セグメントを自動作成（開発中）",
+        "subtitleJa": "Customer Insights - Journeys の静的セグメントに、主要な連絡先を追加できます",
+        "en": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts"
+      },
+      "meta": {
+        "publishedJst": "2026-12-03",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Customer Insights - Journeys でセグメントを作るマーケター**と管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "対象アカウントの意思決定者を、手作業なしでセグメント化できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため、現時点で必要な対応はありません", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Coworks のセグメンテーションスキルで、対象アカウントの主要な連絡先のセグメントを簡単に作成できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "提供の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "アカウントごとに意思決定者の静的セグメントを直接作成", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "確認済みの連絡先を、Customer Insights - Journeys の静的セグメントのメンバーとして追加", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "次のジャーニーで、主要な連絡先へのアプローチを始められる", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上のステージは「開発中」で、提供時期は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提供範囲は Web、Worldwide (Standard Multi-Tenant)", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "事前に知っておきたいこと",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Customer Insights - Journeys では、静的メンバーを最大 2,000,000 人まで直接管理できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/real-time-marketing-build-segments", "locator": "最大2,000,000人のセグメントメンバーを静的に含めるか除外する", "retrievedAt": "2026-12-03T07:30:00Z" }] },
+            { "text": "既存のセグメント運用を整理しておくと、導入後に使いやすい", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "segment", "term": "セグメント", "type": "term", "oneLine": { "text": "Customer Insights - Journeys で、対象とする連絡先や潜在顧客をまとめた集まり。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/real-time-marketing-build-segments", "locator": "冒頭", "retrievedAt": "2026-12-03T07:30:00Z" }] } },
+        { "termKey": "static-segment", "term": "静的セグメント", "type": "term", "oneLine": { "text": "連絡先や潜在顧客を静的に含めて管理する、固定メンバーのセグメント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/real-time-marketing-build-segments", "locator": "最大2,000,000人のセグメントメンバーを静的に含めるか除外する", "retrievedAt": "2026-12-03T07:30:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "Microsoft 365 ロードマップで、機能がまだ開発中であることを示すステージ。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップに提供時期は示されておらず、ステージは「開発中」です。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "静的セグメントのメンバー数に上限はありますか？",
+          "answer": { "text": "静的に管理できるメンバーは最大 2,000,000 人で、1 グループは最大 200,000 人です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/real-time-marketing-build-segments", "locator": "静的メンバーの追加", "retrievedAt": "2026-12-03T07:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
+        "learn": [
+          { "title": "Customer Insights - Journeys でセグメントを作成する", "url": "https://learn.microsoft.com/ja-jp/dynamics365/customer-insights/journeys/real-time-marketing-build-segments", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
