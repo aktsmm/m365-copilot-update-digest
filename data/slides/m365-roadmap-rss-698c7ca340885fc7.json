@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-698c7ca340885fc7",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Cowork の Target Group スキルで、各アカウントの意思決定者グループを特定",
+        "subtitleJa": "アウトリーチの目標とアカウント一覧から、狙うべき連絡先グループを提案します",
+        "en": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account"
+      },
+      "meta": {
+        "publishedJst": "2026-12-03",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)", "Dynamics 365 Customer Insights - Journeys"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Cowork でアウトリーチを行う担当者**と、その管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "アカウントごとに、購買判断に関わる主要な関係者とその役割を把握できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため、現時点で必要な対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "アウトリーチの目標とアカウント一覧を伝えると、**各アカウントの連絡先の推奨ターゲット グループ**が提案されます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "提供範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Cowork の Target Group スキルが、目標とアカウント一覧からターゲット グループを提案", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "主要な関係者と、購買判断における役割を特定する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提案はアカウントごとの連絡先グループ単位", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上の段階は「開発中」で、内容や時期は変わることがある", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象プラットフォームは Web、クラウドは Worldwide（標準マルチテナント）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Cowork を選択する支出ポリシーが、スコープ内のユーザーにアクセス権を付与する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/guidance/", "locator": "前提条件を早期に確認する", "retrievedAt": "2026-12-03T07:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "準備できること",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "ライセンス・リージョン・クライアント・アクセスを事前に確認する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/guidance/", "locator": "前提条件を早期に確認する", "retrievedAt": "2026-12-03T07:30:00Z" }] },
+            { "text": "1 つのプロセスから始め、Cowork が必要とする情報を特定する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/guidance/", "locator": "冒頭", "retrievedAt": "2026-12-03T07:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "cowork", "term": "Copilot Cowork", "type": "product", "oneLine": { "text": "ビジネス プロセスの計画と実装を、スキルやプラグインで支援する Copilot の機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/guidance/", "locator": "冒頭", "retrievedAt": "2026-12-03T07:30:00Z" }] } },
+        { "termKey": "skill", "term": "カスタム スキル", "type": "feature", "oneLine": { "text": "SKILL.md ファイルの指示で、Cowork にプロセス、ルール、出力形式を指示する仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/guidance/", "locator": "キーワード", "retrievedAt": "2026-12-03T07:30:00Z" }] } },
+        { "termKey": "spend-policy", "term": "支出ポリシー", "type": "term", "oneLine": { "text": "スコープ内のユーザーに Cowork などへのアクセスを許可し、Copilot クレジットの使用制限を設定する管理者コントロール。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/guidance/", "locator": "キーワード", "retrievedAt": "2026-12-03T07:30:00Z" }] } },
+        { "termKey": "label-dev", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "利用に必要な前提は何ですか？",
+          "answer": { "text": "ライセンス、リージョンの可用性、サポートされるクライアント、アクセスの確認が必要です。Cowork を選ぶ支出ポリシーがスコープ内のユーザーにアクセス権を付与します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/guidance/", "locator": "前提条件を早期に確認する", "retrievedAt": "2026-12-03T07:30:00Z" }] }
+        },
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップ上は開発中で、提供時期は示されていません。ロードマップの更新を確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
+        "learn": [{ "title": "Copilot Cowork を使用してビジネス プロセスを計画および実装する", "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/guidance/", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
