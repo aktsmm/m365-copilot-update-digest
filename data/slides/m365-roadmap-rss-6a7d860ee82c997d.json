@@ -3,19 +3,19 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-6a7d860ee82c997d",
-      "kind": "in-development",
+      "kind": "rolling-out",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "展開中",
       "title": {
-        "ja": "Copilot Notebook の音声概要を強化（開発中）",
-        "subtitleJa": "トピック別エピソードや新しい形式で、長いコンテンツも聞きやすくなります",
+        "ja": "Copilot ノートブックの音声概要を強化：トピック別エピソードと新形式",
+        "subtitleJa": "批評・ディベート形式や秘密度ラベル対応で、長い内容も聞きやすく",
         "en": "Microsoft Copilot (Microsoft 365): Audio Overview updates in Copilot Notebooks"
       },
       "meta": {
-        "publishedJst": "2026-10-09",
+        "publishedJst": "2026-12-04",
         "availability": [],
-        "status": "In development",
-        "products": ["Microsoft 365 Copilot", "OneNote", "Microsoft Copilot (Microsoft 365)"],
+        "status": "Rolling out",
+        "products": ["Microsoft 365 Copilot", "Microsoft 365", "OneNote", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["office-apps"],
         "importance": "normal",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
@@ -24,70 +24,96 @@
         "sourceName": "Microsoft 365 Roadmap"
       },
       "audience": {
-        "who": { "text": "**Copilot Notebook を使う人**と、秘密度ラベルを運用する管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-        "change": { "text": "長い内容をトピック別に聞け、Critique や Debate など新しい形式も選べる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "who": { "text": "**Copilot ノートブックを使う人**と、情報保護を担当する管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "長い内容をトピック別に聞き分けられ、批評やディベートなど新しい形式でも要約を聞ける", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
         "changeNature": "benefit"
       },
       "action": {
-        "required": "no",
-        "summary": { "text": "現時点で対応は不要。提供が始まったら秘密度ラベルとの関係を確認する", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "required": "optional",
+        "summary": { "text": "管理者は、クラウド ポリシーでノートブックの作成・表示を制御できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/loop/cpcn-admin-configuration", "locator": "概要", "retrievedAt": "2026-12-04T18:50:00Z" }] }
       },
       "beforeAfter": {
-        "after": { "text": "音声概要が**トピック別エピソード**に対応し、新形式の Critique・Debate や、より多くのコンテンツ種別を扱えるようになります", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "after": { "text": "ノートブックの音声概要が、**トピック別エピソード**、**批評・ディベート形式**、**秘密度ラベル対応**に進化し、対象コンテンツの種類も広がります", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "開発中の内容",
+          "id": "how-it-works",
+          "heading": "仕組み",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "トピック別エピソードで、長いコンテンツを順に聞ける", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "新しい音声形式 Critique・Debate を追加", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "音声概要の対象を、より多くのコンテンツ種別に拡大", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "長い内容をトピック別エピソードに分けて、目的の部分へ移動しやすくなる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "新しい音声形式として、批評（Critique）とディベート（Debate）が加わる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "音声概要の対象となるコンテンツの種類が増える", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
+          "id": "how-to-start",
+          "heading": "使い始めるには",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "ロードマップ上のステージは「開発中」。提供月は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "提供範囲は Worldwide（標準マルチテナント）、Desktop と Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "秘密度ラベルによる企業情報保護にも対応する", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "ノートブック上部の「音声概要を取得」から音声概要を作成できる（従来機能）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locator": "2025 年 7 月 22 日", "retrievedAt": "2026-12-04T18:50:00Z" }] },
+            { "text": "自然言語の指示で、音声概要の内容や口調を調整できる（2025 年 11 月に提供）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locator": "2025 年 11 月 25 日", "retrievedAt": "2026-12-04T18:50:00Z" }] }
           ]
         },
         {
-          "id": "prepare",
-          "heading": "準備のヒント",
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "既存の機能では、プロンプトで音声概要の内容やトーンを調整できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locator": "2025 年 11 月 25 日", "retrievedAt": "2026-10-21T02:00:00Z" }] },
-            { "text": "秘密度ラベルを使う組織は、Notebook 内のファイルへの付与状況を確認しておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+            { "text": "秘密度ラベルによる企業の情報保護に対応する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "OneDrive の作成が無効なユーザーは、ノートブックを作成できない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/loop/cpcn-admin-configuration", "locator": "クラウド ポリシーの設定管理", "retrievedAt": "2026-12-04T18:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "rollout-scope",
+          "heading": "提供範囲",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Worldwide（標準マルチテナント）向けに展開中。対象は Desktop と Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "活用のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "長い資料はトピック別エピソードで、論点整理は批評・ディベート形式で試す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" },
+            { "text": "管理者はグループ単位でノートブックの有効・無効を切り替えられる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/loop/cpcn-admin-configuration", "locator": "ユーザーのサブセットのポリシーを有効にする", "retrievedAt": "2026-12-04T18:50:00Z" }] }
           ]
         }
       ],
       "glossary": [
-        { "termKey": "copilot-notebooks", "term": "Copilot Notebook", "type": "feature", "oneLine": { "text": "ファイルなどの資料をまとめ、Copilot で音声概要などを作れるノート。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locator": "2025 年 11 月 25 日", "retrievedAt": "2026-10-21T02:00:00Z" }] } },
-        { "termKey": "audio-overview", "term": "音声概要", "type": "feature", "oneLine": { "text": "Notebook の内容を、聞いて把握できる音声の要約にする機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locator": "2025 年 11 月 25 日", "retrievedAt": "2026-10-21T02:00:00Z" }] } },
-        { "termKey": "sensitivity-label", "term": "秘密度ラベル", "type": "term", "oneLine": { "text": "コンテンツを分類して保護する、企業情報保護の仕組み。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
-        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "copilot-notebooks", "term": "Copilot ノートブック", "type": "feature", "oneLine": { "text": "Copilot ページと同じユーザー所有の SharePoint Embedded コンテナーに保存される。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/loop/cpcn-admin-configuration", "locator": "冒頭", "retrievedAt": "2026-12-04T18:50:00Z" }] } },
+        { "termKey": "audio-overview", "term": "音声概要", "type": "feature", "oneLine": { "text": "ノートブックのファイルを、聞いて把握できる音声の要約にする機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locator": "2025 年 7 月 22 日", "retrievedAt": "2026-12-04T18:50:00Z" }] } },
+        { "termKey": "cloud-policy", "term": "クラウド ポリシー", "type": "term", "oneLine": { "text": "管理者が Microsoft 365 アプリの設定をユーザーやグループ単位で制御する仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/loop/cpcn-admin-configuration", "locator": "クラウド ポリシーの設定管理", "retrievedAt": "2026-12-04T18:50:00Z" }] } },
+        { "termKey": "sensitivity-label", "term": "秘密度ラベル", "type": "term", "oneLine": { "text": "コンテンツの機密レベルを示し、企業の情報保護に使うラベル。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-rolling-out", "term": "展開中", "type": "label", "oneLine": { "text": "ロードマップ上で、提供の展開が始まっている段階（Rolling out）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
-          "question": "いつ使えるようになりますか？",
-          "answer": { "text": "ロードマップのステージは開発中で、提供月は示されていません。時期はロードマップの更新で確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          "question": "管理者はノートブックの利用を制限できますか？",
+          "answer": { "text": "はい。クラウド ポリシー「Copilot ページと Copilot ノートブックを作成して表示する」で制御でき、既定は有効です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/loop/cpcn-admin-configuration", "locator": "概要", "retrievedAt": "2026-12-04T18:50:00Z" }] }
         },
         {
-          "question": "既存の音声概要との違いは？",
-          "answer": { "text": "既存の音声概要はプロンプトで内容やトーンを調整できます。今回はトピック別エピソード、新形式、ラベル対応、対象拡大が加わります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locator": "2025 年 11 月 25 日", "retrievedAt": "2026-10-21T02:00:00Z" }] }
+          "question": "ポリシーの変更はどのくらいで反映されますか？",
+          "answer": { "text": "既存のポリシー構成がある場合は最大 90 分、ない場合は最大 24 時間かかります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/loop/cpcn-admin-configuration", "locator": "クラウド ポリシーの設定管理", "retrievedAt": "2026-12-04T18:50:00Z" }] }
+        },
+        {
+          "question": "ノートブックを無効にすると既存のノートブックは消えますか？",
+          "answer": { "text": "削除されません。権限があれば既存の項目を表示・編集できますが、新規作成はできません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/loop/cpcn-admin-configuration", "locator": "ユーザー エクスペリエンス", "retrievedAt": "2026-12-04T18:50:00Z" }] }
         }
       ],
       "references": {
         "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=570966",
-        "learn": [{ "title": "2025 Microsoft 365 Copilot リリース ノート", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locale": "ja-jp" }]
+        "learn": [
+          { "title": "Copilot ページと Copilot ノートブックの管理ポリシー", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/loop/cpcn-admin-configuration", "locale": "ja-jp" },
+          { "title": "2025 Microsoft 365 Copilot リリース ノート", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/previous-year-release-notes", "locale": "ja-jp" }
+        ]
       },
       "render": { "continuationRequired": false }
     }
