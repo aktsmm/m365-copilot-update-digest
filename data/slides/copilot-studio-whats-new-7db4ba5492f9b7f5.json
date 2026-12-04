@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "copilot-studio-whats-new-7db4ba5492f9b7f5",
+      "kind": "ga",
+      "kindSource": "ring",
+      "label": "提供開始",
+      "title": {
+        "ja": "Microsoft Copilot ハーネスのエージェントでメモリが一般提供",
+        "subtitleJa": "好みや訂正を次の会話に引き継ぎ、同じ説明の繰り返しを減らせます",
+        "en": "(General availability) Use memory with agents powered by the Microsoft Copilot harness to carry preferences,..."
+      },
+      "meta": {
+        "publishedJst": "2026-11-01",
+        "availability": [],
+        "status": "GA",
+        "products": ["Copilot Studio"],
+        "categories": ["copilot-studio", "agents"],
+        "importance": "notable",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Copilot Studio",
+        "sourceName": "What's new in Copilot Studio"
+      },
+      "audience": {
+        "who": { "text": "**Copilot Studio でエージェントを作る作成者**と、そのエージェントを使うユーザー", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "役割・好み・訂正をエージェントが覚え、ユーザーは同じことを繰り返さずに済む", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "作成者は、ビルド タブの Memory トグルでオン・オフを切り替えられる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-manage-privacy", "locator": "Memory のオン/オフを切り替える", "retrievedAt": "2026-12-04T08:15:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "エージェントが**役割・好み・訂正を後の会話に持ち越し**、ユーザーは同じことを繰り返さずに済みます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locator": "冒頭", "retrievedAt": "2026-12-04T08:15:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "how-it-works",
+          "heading": "仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "依頼に応じて、または会話中に有用な内容を自動で保存する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-what-agents-remember", "locator": "エージェントが記憶を保存する方法", "retrievedAt": "2026-12-04T08:15:00Z" }] },
+            { "text": "会話の開始時に、依頼に関連するメモリを読み取って応答に反映する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locator": "エージェントがメモリを適用する方法", "retrievedAt": "2026-12-04T08:15:00Z" }] },
+            { "text": "メモリはユーザー アカウントごとに個別に保持され、本人だけが見られる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locator": "エージェントが覚えていること", "retrievedAt": "2026-12-04T08:15:00Z" }] }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "使い始めるには",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "エージェントを開き、ビルド タブの Memory トグルをオンにする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-manage-privacy", "locator": "Memory のオン/オフを切り替える", "retrievedAt": "2026-12-04T08:15:00Z" }] },
+            { "text": "メモリ ポータルや、チャットで「私の記憶を見せて」と頼んで保存内容を確認できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-manage-privacy", "locator": "ユーザーとしてメモリを管理する", "retrievedAt": "2026-12-04T08:15:00Z" }] },
+            { "text": "エージェントの指示を追加して、記憶する内容を誘導できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-what-agents-remember", "locator": "メモの選択基準", "retrievedAt": "2026-12-04T08:15:00Z" }] }
+          ]
+        },
+        {
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "展開中のため、一部の地域ではまだプレビュー段階の場合がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locator": "冒頭の Note", "retrievedAt": "2026-12-04T08:15:00Z" }] },
+            { "text": "記憶は 28 日間使われないと削除され、保持期間は延長できない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-manage-privacy", "locator": "データのプライバシーと保持", "retrievedAt": "2026-12-04T08:15:00Z" }] }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "他の機能との違い",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "会話履歴は今回の会話の内容、メモリは以前の会話の文脈を指す", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locator": "記憶と会話履歴や知識との比較", "retrievedAt": "2026-12-04T08:15:00Z" }] },
+            { "text": "メモリは権限付与や承認の回避には使えず、ポリシーは知識とツールに依拠する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locator": "記憶と会話履歴や知識との比較", "retrievedAt": "2026-12-04T08:15:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "運用上の注意",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "パスワードや認証情報などは保存しないよう指示されている", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-what-agents-remember", "locator": "記憶に含まれない情報", "retrievedAt": "2026-12-04T08:15:00Z" }] },
+            { "text": "重要な情報は、権威ある情報源と照合して使う", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "memory", "term": "メモリ", "type": "feature", "oneLine": { "text": "エージェントが学んだ役割・好み・訂正を後の会話に持ち込める仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locator": "冒頭", "retrievedAt": "2026-12-04T08:15:00Z" }] } },
+        { "termKey": "memory-portal", "term": "メモリ ポータル", "type": "feature", "oneLine": { "text": "エージェントが保存した自分のメモリを確認・検索・削除できる画面。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-manage-privacy", "locator": "メモリーポータル", "retrievedAt": "2026-12-04T08:15:00Z" }] } },
+        { "termKey": "harness", "term": "Microsoft Copilot ハーネス", "type": "term", "oneLine": { "text": "このメモリ機能の対象となるエージェントの構築基盤で、使用量ベースの請求を採用している。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locator": "Note", "retrievedAt": "2026-12-04T08:15:00Z" }] } },
+        { "termKey": "copilot-credit", "term": "Copilot クレジット", "type": "term", "oneLine": { "text": "ハーネス ベースのエージェントの使用・構築・テストで消費されることがある単位。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locator": "Note", "retrievedAt": "2026-12-04T08:15:00Z" }] } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "一般に提供が始まった段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "他のユーザーや作成者はメモリを見られますか？",
+          "answer": { "text": "いいえ。個人のメモリは本人だけが閲覧でき、作成者や他のユーザーは見られません。ただし専用アカウントを持つエージェントは共有メモリを使います。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-manage-privacy", "locator": "データのプライバシーと保持", "retrievedAt": "2026-12-04T08:15:00Z" }] }
+        },
+        {
+          "question": "メモリをオフにすると保存済みの内容は消えますか？",
+          "answer": { "text": "すぐには消えません。オフにすると保存と利用が止まり、不要な内容はメモリ ポータルで削除できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-manage-privacy", "locator": "Memory のオン/オフを切り替える", "retrievedAt": "2026-12-04T08:15:00Z" }] }
+        },
+        {
+          "question": "メモリの利用で追加の課金はありますか？",
+          "answer": { "text": "ハーネスは使用量ベースの請求で、エージェントの使用やテストに Copilot クレジットが消費されることがあります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locator": "Note", "retrievedAt": "2026-12-04T08:15:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview",
+        "learn": [
+          { "title": "メモリ (Microsoft Copilot)", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-overview", "locale": "ja-jp" },
+          { "title": "メモリ管理とプライバシー", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-manage-privacy", "locale": "ja-jp" },
+          { "title": "エージェントが何を記憶するかを決める方法", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/memory-what-agents-remember", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
