@@ -502,6 +502,10 @@ function knownJapaneseRoadmapSummary(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/business skill learning from your system/.test(text)) {
+    return "既存のワークフローやビジネス ロジックに含まれる知識を基に、組織に合わせたビジネス スキルの候補を提案します。";
+  }
+
   if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] graph api enhancements for better relevance\s*&\s*ux/.test(text)) {
     return "カスタム コネクタ用の Graph API で、アイコン、表示設定、接続メタデータ、プロパティの説明、セマンティック ラベルなどを設定し、関連性と UX を向上できます。";
   }
@@ -841,6 +845,14 @@ function buildJapaneseFallbackSummary(event) {
 function knownJapaneseRoadmapTitle(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
+
+  if (/work iq: a2a and mcp elicitation/.test(text)) {
+    return "Work IQ: A2A と MCP で追加情報を確認";
+  }
+
+  if (/work iq: retrieve/.test(text)) {
+    return "Work IQ: Microsoft 365 の情報を取得";
+  }
 
   if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] graph api enhancements for better relevance\s*&\s*ux/.test(text)) {
     return "Graph API でカスタム コネクタの関連性と UX を向上";
