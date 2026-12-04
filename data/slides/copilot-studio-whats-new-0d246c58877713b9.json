@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "copilot-studio-whats-new-0d246c58877713b9",
+      "kind": "preview",
+      "kindSource": "ring",
+      "label": "プレビュー",
+      "title": {
+        "ja": "ワークフローのインライン エージェントに成功基準を設定（プレビュー）",
+        "subtitleJa": "エージェントの仕事が目標を満たしたかを、実行ごとに自動で確認できます",
+        "en": "(Preview) Define success criteria for inline agents in workflows to check whether their work meets your goals, review..."
+      },
+      "meta": {
+        "publishedJst": "2026-11-01",
+        "availability": [],
+        "status": "Preview",
+        "products": ["Copilot Studio"],
+        "categories": ["copilot-studio", "agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Copilot Studio",
+        "sourceName": "What's new in Copilot Studio"
+      },
+      "audience": {
+        "who": { "text": "**Copilot Studio のワークフローでエージェントを作る人**", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "エージェントの成功基準を定義する", "retrievedAt": "2026-12-04T08:30:00Z" }] },
+        "change": { "text": "エラーの有無だけでなく、エージェントの仕事の質を実行ごとに確認できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "冒頭", "retrievedAt": "2026-12-04T08:30:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "試す場合は、エージェント ノードで成功基準を設定し、保存して公開する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "エージェントの成功基準を定義する", "retrievedAt": "2026-12-04T08:30:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "エージェントの目標を**成功基準として定義**すると、各実行の終了時に自動で評価され、**アクティビティ**で個別の結果、**Monitor** で合格率を確認できます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "冒頭", "retrievedAt": "2026-12-04T08:30:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "プレビューの範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象は、ワークフロー内で直接作成するインライン エージェント", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "Note", "retrievedAt": "2026-12-04T08:30:00Z" }] },
+            { "text": "既存のエージェントへの対応は、まもなく開始される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "Note", "retrievedAt": "2026-12-04T08:30:00Z" }] },
+            { "text": "基準は、エージェント ノードごとに別々に設定する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "エージェントの成功基準を定義する", "retrievedAt": "2026-12-04T08:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "プレビューは運用環境向けではなく、機能が制限されることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "Important", "retrievedAt": "2026-12-04T08:30:00Z" }] },
+            { "text": "早期リリース サイクル環境で利用可能。評価で Copilot クレジットを消費することがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "Note", "retrievedAt": "2026-12-04T08:30:00Z" }] },
+            { "text": "結果と理由は AI が生成するため誤る場合がある。実行記録も確認する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "基準の結果を理解する", "retrievedAt": "2026-12-04T08:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "evaluate",
+          "heading": "評価のポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "「返信に注文番号と納期が含まれる」のように、測定可能な結果で書く", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "具体的で測定可能な基準を書く", "retrievedAt": "2026-12-04T08:30:00Z" }] },
+            { "text": "合格率は、全基準に合格した実行の割合（基準ごとの平均ではない）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "合格率を理解する", "retrievedAt": "2026-12-04T08:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "usage-notes",
+          "heading": "使い方の補足",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "ワークフロー → ビルド → エージェント ノード → 構成 → 成功条件で設定", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "エージェントの成功基準を定義する", "retrievedAt": "2026-12-04T08:30:00Z" }] },
+            { "text": "「成功条件の確認」をオフにすると、基準を残したまま確認を止められる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "Note", "retrievedAt": "2026-12-04T08:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "comparison",
+          "heading": "他の仕組みとの違い",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "ワークフロー条件や承認ステップの代わりにはならない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "冒頭", "retrievedAt": "2026-12-04T08:30:00Z" }] },
+            { "text": "基準に失敗しても、ワークフロー実行自体は成功することがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "冒頭", "retrievedAt": "2026-12-04T08:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "success-criteria", "term": "成功基準", "type": "feature", "oneLine": { "text": "エージェントに期待される成果を表し、各実行の終了時に自動で評価される条件。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "冒頭", "retrievedAt": "2026-12-04T08:30:00Z" }] } },
+        { "termKey": "inline-agent", "term": "インライン エージェント", "type": "term", "oneLine": { "text": "ワークフロー内で直接作成されるエージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "Note", "retrievedAt": "2026-12-04T08:30:00Z" }] } },
+        { "termKey": "pass-rate", "term": "合格率", "type": "term", "oneLine": { "text": "チェックされた実行のうち、すべての成功基準が満たされた実行の割合。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "合格率を理解する", "retrievedAt": "2026-12-04T08:30:00Z" }] } },
+        { "termKey": "not-measurable", "term": "測定不可", "type": "term", "oneLine": { "text": "実行記録だけでは基準を満たしたか判断できない状態で、失敗とは異なる。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "基準の結果を理解する", "retrievedAt": "2026-12-04T08:30:00Z" }] } },
+        { "termKey": "label-preview", "term": "プレビュー", "type": "label", "oneLine": { "text": "運用環境向けではなく、機能が制限されることがある先行提供の段階。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "Important", "retrievedAt": "2026-12-04T08:30:00Z" }] } }
+      ],
+      "qa": [
+        {
+          "question": "全体の結果は、どのように決まりますか？",
+          "answer": { "text": "すべての基準に合格した場合のみ「合格」です。1 つでも失敗があれば「不合格」、失敗がなく測定不可があれば「測定不可」になります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "基準の結果を理解する", "retrievedAt": "2026-12-04T08:30:00Z" }] }
+        },
+        {
+          "question": "基準の確認で追加の調査や操作は行われますか？",
+          "answer": { "text": "いいえ。各基準は実行記録の入力・アクション・ツール結果・出力だけで評価され、追加の情報検索や新しい操作は行いません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "具体的で測定可能な基準を書く", "retrievedAt": "2026-12-04T08:30:00Z" }] }
+        },
+        {
+          "question": "既存のエージェントでも使えますか？",
+          "answer": { "text": "現時点ではインライン エージェント向けです。既存のエージェントへの対応は、まもなく開始されるとされています。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locator": "Note", "retrievedAt": "2026-12-04T08:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/agent-success-criteria",
+        "learn": [
+          { "title": "ワークフロー エージェントの成功基準を設定する（プレビュー）", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/agent-success-criteria", "locale": "ja-jp" },
+          { "title": "使用率に基づく請求の概要", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/billing-credit-overview", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
