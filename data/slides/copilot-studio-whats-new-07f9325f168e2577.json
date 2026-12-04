@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "copilot-studio-whats-new-07f9325f168e2577",
+      "kind": "ga",
+      "kindSource": "tags",
+      "label": "提供開始",
+      "title": {
+        "ja": "音声エージェントと Teams Phone Agent の連携が一般提供",
+        "subtitleJa": "Customer Conversation / 標準ハーネスの音声エージェントへ通話を引き継げます",
+        "en": "(General availability) Connect voice agents powered by the Customer Conversation harness or the standard harness to..."
+      },
+      "meta": {
+        "publishedJst": "2026-11-01",
+        "availability": [],
+        "status": null,
+        "products": ["Copilot Studio"],
+        "categories": ["copilot-chat", "copilot-studio", "agents"],
+        "importance": "high",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Copilot Studio",
+        "sourceName": "What's new in Copilot Studio"
+      },
+      "audience": {
+        "who": {
+          "text": "**Copilot Studio でコンタクトセンター向け音声エージェントを作る作成者**と、Teams Phone の管理者",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        },
+        "change": {
+          "text": "請求・注文状況などの専門的な通話を、Teams Phone Agent から自社の音声エージェントへスムーズに引き継げる。日本もリージョンとして対応",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "利用する場合のみ、エージェントを公開し Teams 管理センターで Teams Phone Agent にリンクする",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [
+            {
+              "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+              "locator": "Copilot Studio エージェントを Teams Phone エージェントにリンクする",
+              "retrievedAt": "2026-12-04T08:10:00Z"
+            }
+          ]
+        }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "Teams Phone Agent と Copilot Studio の音声エージェントの間で**シームレスなハンドオフ**ができ、組み込みの予約や Q&A を超える専門ワークフローを処理できます",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [
+            {
+              "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+              "locator": "冒頭",
+              "retrievedAt": "2026-12-04T08:10:00Z"
+            }
+          ]
+        }
+      },
+      "panels": [
+        {
+          "id": "how-it-works",
+          "heading": "仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            {
+              "text": "Customer Conversation ハーネスのエージェントは「カスタマー アシスト エージェント」と呼ばれる",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                  "locator": "冒頭",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            },
+            {
+              "text": "Escalate ツールで、依頼が解決できない時などに有人オペレーターへ引き継ぐ",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                  "locator": "Teams Phone のエスカレーションとタグを構成する",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            },
+            {
+              "text": "タグで転送先（通話キューなど）を渡せ、エージェントに値を埋め込まずに済む",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                  "locator": "Tags",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "使い始めるには",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            {
+              "text": "Copilot Studio でエージェントを作成・公開し、Teams Phone チャネルを設定する",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                  "locator": "エージェントを作成して公開する",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            },
+            {
+              "text": "Teams 管理センターの Teams Phone Agent でダイヤル キーの移動先に「エージェントとキュー」を選び、エージェントを指定する",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                  "locator": "Copilot Studio エージェントを Teams Phone エージェントにリンクする",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            {
+              "text": "Copilot Studio のテナント／ユーザー ライセンスが必要。Teams Phone ライセンスは状況により必要",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                  "locator": "Prerequisites",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            },
+            {
+              "text": "環境は「新機能を早期に入手する」を「いいえ」、「Dataverse データストアの追加」を「はい」にする",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                  "locator": "Power Platform管理センター環境",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "ハーネスの違い",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            {
+              "text": "Customer Conversation ハーネスは音声・チャット対応で、人間へのエスカレーション経路を持つ",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/harnesses-overview",
+                  "locator": "Customer Conversation harness",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            },
+            {
+              "text": "標準ハーネスはトピックやルールに沿って動く、ルールベースのエージェント向け",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/harnesses-overview",
+                  "locator": "標準ハーネス",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "導入のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            {
+              "text": "エージェントの対象は特定の業務プロセスに絞り、公開前に十分テストする",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                  "locator": "ベスト プラクティス",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            },
+            {
+              "text": "管理者は Power Platform 管理センターで Teams 電話チャネルへのアクセスをオフにできる",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                {
+                  "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                  "locator": "冒頭の Note",
+                  "retrievedAt": "2026-12-04T08:10:00Z"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "termKey": "teams-phone-agent",
+          "term": "Teams Phone Agent",
+          "type": "product",
+          "oneLine": {
+            "text": "Teams の通話で自動応答し、必要に応じて Copilot Studio のエージェントへ転送できるエージェント。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [
+              {
+                "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                "locator": "冒頭",
+                "retrievedAt": "2026-12-04T08:10:00Z"
+              }
+            ]
+          }
+        },
+        {
+          "termKey": "harness",
+          "term": "ハーネス",
+          "type": "term",
+          "oneLine": {
+            "text": "モデルの呼び出しやツールの実行を制御する、エージェントのランタイム。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [
+              {
+                "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/harnesses-overview",
+                "locator": "冒頭",
+                "retrievedAt": "2026-12-04T08:10:00Z"
+              }
+            ]
+          }
+        },
+        {
+          "termKey": "customer-conversation-harness",
+          "term": "Customer Conversation ハーネス",
+          "type": "feature",
+          "oneLine": {
+            "text": "音声やチャットで顧客の質問に答える、マルチエージェント構成のハーネス。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [
+              {
+                "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/harnesses-overview",
+                "locator": "Customer Conversation harness",
+                "retrievedAt": "2026-12-04T08:10:00Z"
+              }
+            ]
+          }
+        },
+        {
+          "termKey": "label-ga",
+          "term": "提供開始（GA）",
+          "type": "label",
+          "oneLine": {
+            "text": "一般に提供が始まった段階。",
+            "origin": "mrc",
+            "assertion": "fact",
+            "verification": "source-only"
+          }
+        }
+      ],
+      "qa": [
+        {
+          "question": "標準ハーネスの音声エージェントも連携できますか？",
+          "answer": {
+            "text": "はい。今回の更新は、Customer Conversation ハーネスと標準ハーネスの両方の音声エージェントが対象です。",
+            "origin": "mrc",
+            "assertion": "fact",
+            "verification": "source-only"
+          }
+        },
+        {
+          "question": "利用にコストはかかりますか？",
+          "answer": {
+            "text": "Customer Conversation ハーネスのエージェントは、使用量ベースの請求で Copilot クレジットが消費されることがあります。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [
+              {
+                "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                "locator": "冒頭の Note",
+                "retrievedAt": "2026-12-04T08:10:00Z"
+              }
+            ]
+          }
+        },
+        {
+          "question": "音声エージェントが使えない地域はありますか？",
+          "answer": {
+            "text": "Copilot Studio 音声エージェントは France、Germany、India、南アフリカではサポートされていません。日本は今回サポート対象になりました。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [
+              {
+                "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+                "locator": "サポートされているCopilot Studio リージョン",
+                "retrievedAt": "2026-12-04T08:10:00Z"
+              }
+            ]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/voice-teams-phone-agent",
+        "learn": [
+          {
+            "title": "音声エージェントを Teams Phone Agent (Customer Conversation) と統合する",
+            "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+            "locale": "ja-jp"
+          },
+          {
+            "title": "Copilot Studioのハーネス",
+            "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/harnesses-overview",
+            "locale": "ja-jp"
+          }
+        ]
+      },
+      "render": {
+        "continuationRequired": false
+      }
+    }
+  ]
+}
