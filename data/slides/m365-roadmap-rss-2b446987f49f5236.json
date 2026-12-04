@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-2b446987f49f5236",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "システムから学習してビジネス スキルを提案（開発中）",
+        "subtitleJa": "既存の業務ロジックを、組織専用のスキル候補に変えられます",
+        "en": "Microsoft Copilot (Microsoft 365): Business Skill learning from your system"
+      },
+      "meta": {
+        "publishedJst": "2026-12-04",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft 365 Copilot", "Power Apps", "Microsoft Copilot (Microsoft 365)", "Work IQ"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**エージェントのスキルを作る作成者**（Power Apps / Work IQ を使う組織）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "既存のワークフローや業務ロジックから、組織に合わせたスキル候補を得られる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "提供前のため、現時点で必須の対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "ワークフローに埋め込まれたノウハウや業務ロジックから、**汎用テンプレートではなく組織専用のビジネス スキル候補**が提案されます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "既存システムの業務ロジックを学習し、ビジネス スキルを提案", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提案は汎用テンプレートではなく、組織ごとに最適化", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提供範囲は Worldwide（Standard Multi-Tenant）の Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上は開発中で、提供時期の月は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "ビジネス スキルは実行可能コードではなく、エージェントの動作を導く自然言語の指示", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/data-platform-business-skill-overview", "locator": "重要", "retrievedAt": "2026-12-04T08:20:00Z" }] },
+            { "text": "Dataverse 環境で使うには、Power Platform 管理者が Work IQ をオンにする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/data-platform-business-skill-overview", "locator": "冒頭", "retrievedAt": "2026-12-04T08:20:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "今から確認できること",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "スキルの所有者が共有先を制御し、セキュリティ ロールで利用者を絞れる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/data-platform-business-skill-overview", "locator": "セキュリティとガバナンス", "retrievedAt": "2026-12-04T08:20:00Z" }] },
+            { "text": "ロールで共有する場合、利用者にはスキル共有ロールも必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/data-platform-business-skill-overview", "locator": "セキュリティとガバナンス", "retrievedAt": "2026-12-04T08:20:00Z" }] }
+          ]
+        },
+        {
+          "id": "existing",
+          "heading": "現行のビジネス スキル",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "スキルは名前・説明・手順・参照資料の階層構造で、エージェントが検出して使う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/data-platform-business-skill-overview", "locator": "スキルの構造", "retrievedAt": "2026-12-04T08:20:00Z" }] },
+            { "text": "ソリューションに追加して、環境間で移行できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/data-platform-business-skill-overview", "locator": "主な機能", "retrievedAt": "2026-12-04T08:20:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Work IQ の有効化状況と、スキルの共有方針を先に整理しておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "business-skill", "term": "ビジネス スキル", "type": "feature", "oneLine": { "text": "組織の仕事の進め方を、エージェントが従える形で記述した自然言語の指示。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/data-platform-business-skill-overview", "locator": "冒頭", "retrievedAt": "2026-12-04T08:20:00Z" }] } },
+        { "termKey": "work-iq", "term": "Work IQ", "type": "product", "oneLine": { "text": "Microsoft Copilot とエージェントのためのコンテキストとインテリジェンスのレイヤー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/business-applications-work-iq", "locator": "冒頭", "retrievedAt": "2026-12-04T08:20:00Z" }] } },
+        { "termKey": "business-apps-work-iq", "term": "Work IQ のビジネス アプリケーション", "type": "feature", "oneLine": { "text": "Dynamics 365 と Power Apps のデータ・プロセス・運用コンテキストを Work IQ に追加する仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/business-applications-work-iq", "locator": "冒頭", "retrievedAt": "2026-12-04T08:20:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、まだ提供が始まっていない開発段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつから使えますか？",
+          "answer": { "text": "ロードマップ上は開発中で、提供時期の月は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "既存のビジネス スキルとは別物ですか？",
+          "answer": { "text": "ビジネス スキルは Work IQ のビジネス アプリケーションの中核機能の一つです。今回の更新は、既存システムから学習してスキル候補を提案する点が新しい部分です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/business-applications-work-iq", "locator": "コア機能", "retrievedAt": "2026-12-04T08:20:00Z" }] }
+        },
+        {
+          "question": "スキルは誰が使えますか？",
+          "answer": { "text": "所有者が環境内の全員、選択したセキュリティ ロール、特定のユーザーやグループに共有できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/data-platform-business-skill-overview", "locator": "セキュリティとガバナンス", "retrievedAt": "2026-12-04T08:20:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=579976",
+        "learn": [
+          { "title": "ビジネス スキルの概要", "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/data-platform-business-skill-overview", "locale": "ja-jp" },
+          { "title": "Work IQ のビジネス アプリケーション", "url": "https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/business-applications-work-iq", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
