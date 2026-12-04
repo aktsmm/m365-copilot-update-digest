@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "copilot-studio-whats-new-54d7990954ceffb4",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "Copilot Studio のエージェントがタスクエージェントに作業を委任可能に",
+        "subtitleJa": "調査・分析・レビューを、別の接続エージェントを作らずに任せられます",
+        "en": "Use task agents with agents powered by the Microsoft Copilot harness to delegate focused research, analysis, or..."
+      },
+      "meta": {
+        "publishedJst": "2026-11-01",
+        "availability": [],
+        "status": "Update",
+        "products": ["Copilot Studio"],
+        "categories": ["copilot-studio", "agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Copilot Studio",
+        "sourceName": "What's new in Copilot Studio"
+      },
+      "audience": {
+        "who": { "text": "Microsoft Copilot ハーネスで**エージェントを作成する人**", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "Prerequisites", "retrievedAt": "2026-12-04T08:40:00Z" }] },
+        "change": { "text": "割り当てごとに接続エージェントを作成・公開せず、調査や分析を任せられる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "冒頭", "retrievedAt": "2026-12-04T08:40:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "利用は早期リリースサイクル環境に限られる。試す場合は環境の条件を確認する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "Important", "retrievedAt": "2026-12-04T08:40:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "親エージェントが**範囲・文脈・期待する結果を指定して**タスクエージェントに作業を任せ、返された結果を使って応答できます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "タスクエージェントを指示に従って導く", "retrievedAt": "2026-12-04T08:40:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "提供範囲と前提",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "早期リリースサイクル環境でのみ利用できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "Important", "retrievedAt": "2026-12-04T08:40:00Z" }] },
+            { "text": "Microsoft Copilot ハーネスを利用するエージェントが対象", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "Prerequisites", "retrievedAt": "2026-12-04T08:40:00Z" }] },
+            { "text": "エージェントの指示やスキルの指示でタスクエージェントを導く", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "タスクエージェントを指示に従って導く", "retrievedAt": "2026-12-04T08:40:00Z" }] }
+          ]
+        },
+        {
+          "id": "how-it-works",
+          "heading": "委任の仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "タスクエージェントは親とは別のコンテキスト ウィンドウを持つ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "委任された仕事がどのように進むか", "retrievedAt": "2026-12-04T08:40:00Z" }] },
+            { "text": "独立した割り当ては並列実行でき、親は結果の返却を待つ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "委任された仕事がどのように進むか", "retrievedAt": "2026-12-04T08:40:00Z" }] },
+            { "text": "親のツールと共有ワークスペースに、同じ権限でアクセスする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "委任された仕事がどのように進むか", "retrievedAt": "2026-12-04T08:40:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Copilot クレジットの消費が増える場合がある。品質と総コストを比較する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "品質、応答時間、消費を評価する", "retrievedAt": "2026-12-04T08:40:00Z" }] },
+            { "text": "既定ではタスクエージェントは親のモデルを継承する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "タスクに対して異なるモデルをリクエストする", "retrievedAt": "2026-12-04T08:40:00Z" }] }
+          ]
+        },
+        {
+          "id": "comparison",
+          "heading": "他のコンポーネントとの違い",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "スキルは再利用できる指示をまとめ、委任の判断も導ける", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "他のコンポーネントと区別する", "retrievedAt": "2026-12-04T08:40:00Z" }] },
+            { "text": "接続エージェントは、独自の所有権・モデル・公開ライフサイクルを持つ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "他のコンポーネントと区別する", "retrievedAt": "2026-12-04T08:40:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "まず試験環境で、委任あり・なしの代表的な依頼を比べる", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "task-agent", "term": "タスクエージェント", "type": "feature", "oneLine": { "text": "親エージェントが特定の課題を完了するために使う助手。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "冒頭", "retrievedAt": "2026-12-04T08:40:00Z" }] } },
+        { "termKey": "parent-agent", "term": "親エージェント", "type": "term", "oneLine": { "text": "割り当てをタスクエージェントに委任するエージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "冒頭", "retrievedAt": "2026-12-04T08:40:00Z" }] } },
+        { "termKey": "early-release", "term": "早期リリースサイクル環境", "type": "term", "oneLine": { "text": "タスクエージェントを利用できる Power Platform の環境。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "Important", "retrievedAt": "2026-12-04T08:40:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "ロードマップの段階ではなく、ドキュメントや機能の更新を示す区分。", "origin": "derived", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "タスクエージェントと接続エージェントの違いは？",
+          "answer": { "text": "タスクエージェントは親の仕事の一部として限定的な課題を委任します。接続エージェントは独自のモデルや公開ライフサイクルを持つ別のエージェントです。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "他のコンポーネントと区別する", "retrievedAt": "2026-12-04T08:40:00Z" }] }
+        },
+        {
+          "question": "コストへの影響は？",
+          "answer": { "text": "総トークンと Copilot クレジットの消費が増えることがあります。並列実行が必ずしも低コストとは限りません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "委任の注記", "retrievedAt": "2026-12-04T08:40:00Z" }] }
+        },
+        {
+          "question": "別のモデルを使えますか？",
+          "answer": { "text": "指示で依頼できますが、環境で委任作業に使えるモデルに限られます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locator": "タスクに対して異なるモデルをリクエストする", "retrievedAt": "2026-12-04T08:40:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/task-agents-overview",
+        "learn": [
+          { "title": "タスクエージェントを使う（Microsoft Copilot）", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/task-agents-overview", "locale": "ja-jp" },
+          { "title": "使用率に基づく請求の概要", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/billing-credit-overview", "locale": "ja-jp" },
+          { "title": "早期リリースサイクル環境", "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/early-release", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
