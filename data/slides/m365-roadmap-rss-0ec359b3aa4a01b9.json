@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-0ec359b3aa4a01b9",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "カスタム コネクタのデータソースを Graph API で完全更新（開発中）",
+        "subtitleJa": "フル同期で、ソース側で削除されたアイテムも自動で反映されます",
+        "en": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Full refresh of custom connectors datasource"
+      },
+      "meta": {
+        "publishedJst": "2026-12-05",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["agents"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "カスタム コネクタを運用する**管理者と開発者**", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "Graph API でデータソースを完全更新でき、削除用 API を別に使わずに済む", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため、現時点で必要な対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Graph API でデータソースの**フル リフレッシュ（同期）**ができ、ソースで削除されたアイテムも同期時に自動で削除されます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "提供の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象: カスタム コネクタのデータソース（管理者・開発者向け）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Graph API でフル リフレッシュ／同期を実行できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提供範囲: Worldwide（Standard Multi-Tenant）、Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "現在は開発中の段階で、利用できるのは提供開始後", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "現行は、アイテム削除に externalItem の削除 API を個別に使う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-manage-items", "locator": "アイテムを削除する", "retrievedAt": "2026-12-05T08:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "現在の関連機能",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "フル クロールは追加と削除をすべて取り込めるが、増分クロールより時間と負荷がかかる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-manage-items", "locator": "データの同期を維持する", "retrievedAt": "2026-12-05T08:00:00Z" }] },
+            { "text": "カスタム コネクタは Copilot コネクタ REST API で構築する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-connectors-api-overview", "locator": "冒頭", "retrievedAt": "2026-12-05T08:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "custom-connector", "term": "カスタム コネクタ", "type": "feature", "oneLine": { "text": "Microsoft 製コネクタがないサービスと統合するため、Copilot コネクタ API で構築するコネクタ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-connectors-api-overview", "locator": "冒頭", "retrievedAt": "2026-12-05T08:00:00Z" }] } },
+        { "termKey": "external-item", "term": "externalItem", "type": "term", "oneLine": { "text": "アプリケーションが Microsoft Graph に取り込むアイテムを表すリソース。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-manage-items", "locator": "冒頭", "retrievedAt": "2026-12-05T08:00:00Z" }] } },
+        { "termKey": "full-crawl", "term": "フル クロール", "type": "term", "oneLine": { "text": "ソース データからアイテム全体を再クロールし、追加と削除をすべて取り込む方式。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-manage-items", "locator": "データの同期を維持する", "retrievedAt": "2026-12-05T08:00:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進行中でまだ提供されていない段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "現在のカスタム コネクタでは、削除されたアイテムをどう反映しますか？",
+          "answer": { "text": "externalItem の削除 API で、作成時に割り当てた一意の ID を指定して削除します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-manage-items", "locator": "アイテムを削除する", "retrievedAt": "2026-12-05T08:00:00Z" }] }
+        },
+        {
+          "question": "フル クロールと増分クロールの違いは？",
+          "answer": { "text": "フル クロールは追加と削除をすべて取り込み精度が高い一方、増分クロールより時間と負荷がかかります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-manage-items", "locator": "データの同期を維持する", "retrievedAt": "2026-12-05T08:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=498910",
+        "learn": [
+          { "title": "Microsoft Graph 接続でアイテムを作成、更新、削除する", "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-manage-items", "locale": "ja-jp" },
+          { "title": "Copilot コネクタ API を使用する", "url": "https://learn.microsoft.com/ja-jp/graph/connecting-external-content-connectors-api-overview", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
