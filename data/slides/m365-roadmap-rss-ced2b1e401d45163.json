@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-ced2b1e401d45163",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Work IQ に SharePoint ツールが加わる予定",
+        "subtitleJa": "Copilot in SharePoint の機能を、開発者が自作アプリから使えます",
+        "en": "Work IQ: Introducing SharePoint Tool in Work IQ"
+      },
+      "meta": {
+        "publishedJst": "2026-12-05",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)", "Work IQ", "SharePoint"],
+        "categories": ["work-iq", "sharepoint"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Work IQ でエージェントやアプリを作る開発者**と、管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "Copilot in SharePoint を支えるツールを、自分のアプリに組み込める", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "現時点で対応は不要。開発中の段階で、提供時期は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Copilot in SharePoint を支えるツールが **Work IQ に統合**され、開発者が高度なエージェント操作を自分のアプリに取り込めます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Copilot in SharePoint のツールを Work IQ に導入する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "エージェントは SharePoint のコンテンツやワークフローを扱える", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "概要", "retrievedAt": "2026-12-05T10:00:00Z" }] },
+            { "text": "サイト検索、OneDrive、ファイル整理、リスト・ライブラリの管理に対応", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "概要", "retrievedAt": "2026-12-05T10:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上は開発中で、内容や時期は変わる可能性がある", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Learn では SharePoint ツールは公開プレビューと記載されている", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "Note", "retrievedAt": "2026-12-05T10:00:00Z" }] },
+            { "text": "OAuth スコープは、サインインしたユーザーの既存の SharePoint 権限を超えない", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "アクセス許可とパスの可視性", "retrievedAt": "2026-12-05T10:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "準備のポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "事前に組織で Work IQ を有効にする", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "アクセス許可とパスの可視性", "retrievedAt": "2026-12-05T10:00:00Z" }] },
+            { "text": "トークンに WorkIQ.Read か WorkIQ.Act が必要。Ask スコープのみでは非表示", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "アクセス許可とパスの可視性", "retrievedAt": "2026-12-05T10:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "開発者は WorkIQ.Read と WorkIQ.Act の違いを Learn で確認しておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "work-iq", "term": "Work IQ", "type": "product", "oneLine": { "text": "エージェントが組織の仕事の文脈を扱うための、Microsoft 365 の基盤。", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "概要", "retrievedAt": "2026-12-05T10:00:00Z" }] } },
+        { "termKey": "sharepoint-tools", "term": "SharePoint ツール", "type": "feature", "oneLine": { "text": "Copilot in SharePoint と同等の機能を、エージェントが使えるようにするツール群。", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "概要", "retrievedAt": "2026-12-05T10:00:00Z" }] } },
+        { "termKey": "workiq-scopes", "term": "WorkIQ.Read / WorkIQ.Act", "type": "term", "oneLine": { "text": "Read は読み取りのみ、Act は変更を伴う操作も含むアクセス許可のスコープ。", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "アクセス許可とパスの可視性", "retrievedAt": "2026-12-05T10:00:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "SharePoint ツールで何ができますか？",
+          "answer": { "text": "サイト コンテンツの検索、OneDrive の操作、ファイル整理、リストとドキュメント ライブラリの管理、共同作業のワークフロー管理に使えます。", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "概要", "retrievedAt": "2026-12-05T10:00:00Z" }] }
+        },
+        {
+          "question": "データを変更する操作もできますか？",
+          "answer": { "text": "WorkIQ.Act スコープがあれば作成・更新・削除ができます。WorkIQ.Read は読み取りのみです。", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locator": "アクセス許可とパスの可視性", "retrievedAt": "2026-12-05T10:00:00Z" }] }
+        },
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップでは開発中で、具体的な提供月は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=570156",
+        "learn": [
+          { "title": "Work IQ の SharePoint ツール", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
