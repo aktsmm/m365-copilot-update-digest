@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-b37ba621d3f4b690",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Teams のワークフローに Microsoft Copilot を追加（開発中）",
+        "subtitleJa": "要約・コンテンツ生成・データ変換を、人の確認ステップ付きで自動化できます",
+        "en": "Microsoft Copilot (Microsoft 365): Add Microsoft 365 Copilot to Teams workflows"
+      },
+      "meta": {
+        "publishedJst": "2026-12-05",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Teams", "Microsoft Copilot (Microsoft 365)"],
+        "categories": ["teams"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Android", "Desktop", "iOS", "Mac"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "Teams でワークフローを作る**作成者**（Microsoft Copilot を使う組織）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "Copilot による要約・生成・データ変換を、ワークフローに組み込める", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中の段階のため、現時点で必要な対応はない。提供開始の続報を待つ", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+      },
+      "beforeAfter": {
+        "after": { "text": "事前構築のテンプレートやカスタム ワークフローで、**Copilot に要約・コンテンツ生成・データ変換を任せられます**。必要に応じて人による確認ステップも入れられます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "事前構築のテンプレート、またはカスタム ワークフローで Copilot を利用", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Copilot の用途は、情報の要約、コンテンツの生成、データの変換", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "必要に応じて、人による確認ステップを含められる", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上は開発中。提供時期や仕様は変わる可能性がある", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は Worldwide（Standard Multi-Tenant）。Android・Desktop・iOS・Mac が対象", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "今できる準備（参考: Copilot Studio のワークフロー）",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Copilot Studio のワークフローには、Copilot ノードで Copilot Chat を実行する仕組みがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/microsoft-365-copilot-node-workflow", "locator": "冒頭", "retrievedAt": "2026-12-05T08:20:00Z" }] },
+            { "text": "人の介入を求める「Human in the loop」アクションも用意されている", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview", "locator": "Triggers and actions in workflows", "retrievedAt": "2026-12-05T08:20:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "teams-workflows", "term": "Teams のワークフロー", "type": "feature", "oneLine": { "text": "トリガーとアクションを組み合わせて、繰り返しの作業を自動化する仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview", "locator": "Triggers and actions in workflows", "retrievedAt": "2026-12-05T08:20:00Z" }] } },
+        { "termKey": "human-in-the-loop", "term": "Human in the loop", "type": "term", "oneLine": { "text": "ワークフローの途中で、情報の入力など人の介入を求めるアクション。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview", "locator": "Actions", "retrievedAt": "2026-12-05T08:20:00Z" }] } },
+        { "termKey": "copilot-node", "term": "Copilot ノード", "type": "feature", "oneLine": { "text": "Copilot Studio のワークフローで Copilot Chat や Cowork タスクを実行するノード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/microsoft-365-copilot-node-workflow", "locator": "冒頭", "retrievedAt": "2026-12-05T08:20:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能の開発が進行中の段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "Copilot Studio のワークフローとは別の機能ですか？",
+          "answer": { "text": "今回のロードマップ項目は Teams のワークフローが対象です。Copilot Studio のワークフローには、すでに Copilot ノードがあります。", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/microsoft-365-copilot-node-workflow", "locator": "冒頭", "retrievedAt": "2026-12-05T08:20:00Z" }] }
+        },
+        {
+          "question": "提供開始の時期はいつですか？",
+          "answer": { "text": "ロードマップには提供月が示されていません。開発中の段階なので、続報の更新を確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582104",
+        "learn": [
+          { "title": "ワークフローに Copilot ノードを追加する（Microsoft Copilot）", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/microsoft-365-copilot-node-workflow", "locale": "ja-jp" },
+          { "title": "Workflows overview (Microsoft Copilot)", "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
