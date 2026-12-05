@@ -3,24 +3,24 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-6ef21ee2997b2f59",
-      "kind": "rolling-out",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "展開中",
+      "label": "提供開始",
       "title": {
-        "ja": "Planner の機能が Microsoft Cowork で利用可能に",
+        "ja": "Planner の機能が Microsoft Copilot Cowork で利用可能に",
         "subtitleJa": "アプリを切り替えずに、プランやタスクの確認・更新・実行ができます",
-        "en": "Planner: Capabilities in Microsoft Cowork"
+        "en": "Planner Capabilities in Microsoft Copilot Cowork"
       },
       "meta": {
-        "publishedJst": "2026-11-03",
+        "publishedJst": "2026-12-05",
         "availability": [],
-        "status": "Rolling out",
+        "status": "Launched",
         "products": ["Planner", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["agents", "office-apps"],
-        "importance": "notable",
+        "importance": "high",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": ["Desktop", "Web"],
-        "productArea": "Planner",
+        "productArea": "Microsoft 365 Copilot",
         "sourceName": "Microsoft 365 Roadmap"
       },
       "audience": {
@@ -69,12 +69,13 @@
           ]
         },
         {
-          "id": "rollout-scope",
-          "heading": "提供範囲",
+          "id": "related-features",
+          "heading": "他の機能との関係",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "提供先は Worldwide（Standard Multi-Tenant）、対象は Desktop と Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "Purview 情報バリアは、現在 Cowork プラグインの管理と共有では未サポート", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/manage-planner-plugin-cowork", "locator": "データ、セキュリティ、コンプライアンス", "retrievedAt": "2026-12-05T08:00:00Z" }] },
+            { "text": "プラグインの操作は Microsoft Purview の監査ログに記録される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/manage-planner-plugin-cowork", "locator": "使用状況の監視", "retrievedAt": "2026-12-05T08:00:00Z" }] }
           ]
         },
         {
@@ -92,7 +93,7 @@
         { "termKey": "cowork", "term": "Copilot Cowork", "type": "product", "oneLine": { "text": "プラグインでツールやデータを接続して拡張できる、Microsoft Copilot の機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/cowork-available-plugins", "locator": "冒頭", "retrievedAt": "2026-11-03T01:00:00Z" }] } },
         { "termKey": "planner-plugin", "term": "Planner プラグイン", "type": "feature", "oneLine": { "text": "Microsoft が作成した、AI アシスタントから Planner のプランとタスクを管理するためのプラグイン。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/manage-planner-plugin-cowork", "locator": "Planner プラグインの内容", "retrievedAt": "2026-11-03T01:00:00Z" }] } },
         { "termKey": "connector", "term": "コネクタ", "type": "term", "oneLine": { "text": "サインインしたユーザーに代わってプランやタスクを読み取り、更新する、プラグイン内の接続部分。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/manage-planner-plugin-cowork", "locator": "Planner プラグインの内容", "retrievedAt": "2026-11-03T01:00:00Z" }] } },
-        { "termKey": "label-rolling-out", "term": "展開中", "type": "label", "oneLine": { "text": "ロードマップ上で、提供の展開が始まっている段階（Rolling out）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
