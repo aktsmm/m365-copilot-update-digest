@@ -3,21 +3,21 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-aee2790d547eaa19",
-      "kind": "in-development",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "提供開始",
       "title": {
-        "ja": "Supply Chain Management で AI の説明により予測精度を把握可能に（開発中）",
-        "subtitleJa": "予測に影響した要因を、AI の説明で理解できるようになります",
+        "ja": "Supply Chain Management の需要予測を AI の説明で理解可能に（提供開始）",
+        "subtitleJa": "予測に影響した要因を、AI 生成の説明で確認できます",
         "en": "Dynamics 365 Supply Chain Management: Copilot and AI innovation - Understand forecast accuracy with AI explanations"
       },
       "meta": {
-        "publishedJst": "2026-10-17",
+        "publishedJst": "2026-12-05",
         "availability": [],
-        "status": "In development",
-        "products": ["Dynamics 365 Supply Chain Management"],
+        "status": "Launched",
+        "products": ["Dynamics 365 Supply Chain Management", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["dynamics"],
-        "importance": "notable",
+        "importance": "high",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": ["Web"],
         "productArea": "Dynamics 365 Supply Chain Management",
@@ -37,8 +37,8 @@
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "予定されている内容",
+          "id": "how-it-works",
+          "heading": "仕組み",
           "availability": "present",
           "priority": "core",
           "items": [
@@ -48,35 +48,35 @@
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
+          "id": "how-to-start",
+          "heading": "使い始めるには",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "提供タイムラインは変更される可能性があり、機能がリリースされない場合もある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/release-plan/2026wave1/enterprise-resource-planning/dynamics365-supply-chain-management/understand-forecast-accuracy-ai-explanations", "locator": "Important", "retrievedAt": "2026-10-18T00:00:00Z" }] },
+            { "text": "ユーザー向けで、対象となる場合は自動的に有効化される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/release-plan/2026wave1/enterprise-resource-planning/dynamics365-supply-chain-management/understand-forecast-accuracy-ai-explanations", "locator": "対象となる場合は有効", "retrievedAt": "2026-10-18T00:00:00Z" }] },
             { "text": "提供リージョンと対応言語は、Microsoft の機能提供状況レポートで確認する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/release-plan/2026wave1/enterprise-resource-planning/dynamics365-supply-chain-management/understand-forecast-accuracy-ai-explanations", "locator": "地域・利用可能な言語", "retrievedAt": "2026-10-18T00:00:00Z" }] }
           ]
         },
         {
-          "id": "prepare",
-          "heading": "今のうちに準備すること",
+          "id": "use-case",
+          "heading": "活用のヒント",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "プランナーに、予測の根拠を確認する新しい見方を事前に共有しておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+            { "text": "予測変更の分析に費やす時間を減らし、行動に割く時間を増やせる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/release-plan/2026wave1/enterprise-resource-planning/dynamics365-supply-chain-management/understand-forecast-accuracy-ai-explanations", "locator": "機能の詳細", "retrievedAt": "2026-10-18T00:00:00Z" }] }
           ]
         }
       ],
       "glossary": [
         { "termKey": "sc-management", "term": "Dynamics 365 Supply Chain Management", "type": "product", "oneLine": { "text": "需要計画などのサプライ チェーン業務を扱う Dynamics 365 の製品。予測機能もこの中で使います。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
         { "termKey": "smape", "term": "SMAPE", "type": "term", "oneLine": { "text": "対称平均絶対パーセンテージ誤差。予測の外れ具合を示す指標です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/release-plan/2026wave1/enterprise-resource-planning/dynamics365-supply-chain-management/understand-forecast-accuracy-ai-explanations", "locator": "主な利点", "retrievedAt": "2026-10-18T00:00:00Z" }] } },
-        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で開発が進められている段階で、提供時期は変更される可能性があります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/release-plan/2026wave1/enterprise-resource-planning/dynamics365-supply-chain-management/understand-forecast-accuracy-ai-explanations", "locator": "Important", "retrievedAt": "2026-10-18T00:00:00Z" }] } }
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
-          "question": "いつ使えるようになりますか？",
+          "question": "リリース計画ではどの時期が示されていましたか？",
           "answer": {
-            "text": "Learn のリリース計画では、パブリック プレビューが 2026 年 7 月 31 日、一般公開が 2026 年 10 月と案内されています。ただし変更される可能性があります。",
+            "text": "Learn のリリース計画では、パブリック プレビューが 2026 年 7 月 31 日、一般公開が 2026 年 10 月とされていました。",
             "origin": "learn",
             "assertion": "fact",
             "verification": "verified",
