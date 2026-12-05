@@ -502,6 +502,14 @@ function knownJapaneseRoadmapSummary(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/planner capabilities in microsoft copilot cowork/.test(text)) {
+    return "Planner プラグインを通じて Microsoft Planner が Microsoft Copilot Cowork で利用可能になりました。アプリを切り替えずにプラン、バケット、目標、タスクを表示・作成・更新でき、Microsoft 365 全体でメールの下書きや送信などのタスク実行も支援します。";
+  }
+
+  if (/microsoft copilot \(microsoft 365\): workforce insights agent/.test(text)) {
+    return "Microsoft 365 Copilot の Workforce Insights Agent は、組織データに基づく、文脈に即した回答を Copilot で提供します。管理者は専用のワークスペースで、組織の定義、データの説明、ビジネス用語を設定できます。";
+  }
+
   if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] graph api enhancements for better relevance\s*&\s*ux/.test(text)) {
     return "カスタム コネクタ用の Graph API で、アイコン、表示設定、接続メタデータ、プロパティの説明、セマンティック ラベルなどを設定し、関連性と UX を向上できます。";
   }
@@ -848,6 +856,18 @@ function knownJapaneseRoadmapTitle(event) {
 
   if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\].*compliance sensitivity labels for custom connectors/.test(text)) {
     return "カスタム コネクタでコンプライアンス機密ラベルに対応";
+  }
+
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] full refresh of custom connectors datasource/.test(text)) {
+    return "カスタム コネクタのデータソースを完全更新";
+  }
+
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] customers can connect m365 copilot with trello to organize boards and cards with copilot connector/.test(text)) {
+    return "Copilot コネクタで Trello のボードとカードを整理";
+  }
+
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] customers can connect m365 copilot with zendesk tickets to triage and resolve customer issues with copilot connector/.test(text)) {
+    return "Copilot コネクタで Zendesk Tickets の問い合わせをトリアージ・解決";
   }
 
   if (/microsoft edge: summarization, translation, and citation will soon be supported by microsoft copilot and microsoft 365 copilot chat in our menus/.test(text)) {
