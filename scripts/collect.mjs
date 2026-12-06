@@ -842,6 +842,18 @@ function knownJapaneseRoadmapTitle(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] full refresh of custom connectors datasource/.test(text)) {
+    return "Graph API でカスタム コネクタのデータソースを完全同期";
+  }
+
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] customers can connect m365 copilot with trello to organize boards and cards with copilot connector/.test(text)) {
+    return "Trello のボードとカードを Copilot コネクタで整理";
+  }
+
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] customers can connect m365 copilot with zendesk tickets to triage and resolve customer issues with copilot connector/.test(text)) {
+    return "Copilot コネクタで Zendesk チケットをトリアージ・解決";
+  }
+
   if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] graph api enhancements for better relevance\s*&\s*ux/.test(text)) {
     return "Graph API でカスタム コネクタの関連性と UX を向上";
   }
