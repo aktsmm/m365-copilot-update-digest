@@ -3,7 +3,9 @@ name: Heal on failure
 # 自動処理のワークフローが失敗したら、次の隔週保守を待たずに保守エージェント（maintenance）を起動する。
 # 6 時間以内に保守が走っていれば何もしない（連鎖して何度も AI が動かないようにする）。
 # エージェントは健康チェックを読み、直せるものは PR で直し、直せないものは Issue に報告する。
-# このワークフロー自体は AI を使わない。
+# 起動前に止まる startup_failure（ジョブもログも無い）は、エージェントでは直せない Actions 側の制限が原因のことが多い。
+# 2026-12-02 の pull_request_target 既定ブロックで生成 PR の検証が 4 日止まった反省から、別ジョブで
+# 「Actions ポリシーが無ければ再適用 → 止まっていた PR を再起動 → Issue で通知」までを AI なしで行う。
 on:
   workflow_run:
     workflows:
@@ -15,11 +17,15 @@ on:
       - "Dispatch slide generation"
       - "Dispatch slide Q&A backfill"
       - "Full tests"
+      - "Validate generated PR"
+      - "Request Copilot review"
     types: [completed]
 
 permissions:
   actions: write
   contents: read
+  issues: write
+  pull-requests: write
 
 concurrency:
   group: heal-on-failure
@@ -27,7 +33,7 @@ concurrency:
 
 jobs:
   heal:
-    if: github.event.workflow_run.conclusion == 'failure'
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.name != 'Validate generated PR' && github.event.workflow_run.name != 'Request Copilot review'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -45,3 +51,62 @@ jobs:
           fi
           echo "starting maintenance because '$FAILED' failed"
           gh workflow run maintenance.lock.yml
+
+  startup:
+    if: github.event.workflow_run.conclusion == 'startup_failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Re-apply the Actions policy if it is missing, restart stalled PRs, and report
+        env:
+          # ポリシーの作成には管理者権限が要る。COPILOT_ASSIGN_TOKEN が管理者の PAT なら自動で直り、無ければ Issue で手順を知らせる。
+          GH_TOKEN: ${{ secrets.COPILOT_ASSIGN_TOKEN || github.token }}
+          NOTIFY_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FAILED: ${{ github.event.workflow_run.name }}
+          FAILED_EVENT: ${{ github.event.workflow_run.event }}
+          FAILED_URL: ${{ github.event.workflow_run.html_url }}
+        run: |
+          api_version="X-GitHub-Api-Version: 2026-03-10"
+          policy_name=$(jq -r .name config/actions-policy.json)
+          applied="no"
+          result="対象外（pull_request_target 以外）"
+
+          if [ "$FAILED_EVENT" = "pull_request_target" ]; then
+            existing=$(gh api "repos/$GH_REPO/actions/policies" -H "$api_version" -q ".policies[] | select(.name == \"$policy_name\") | .id" 2>/dev/null | head -n 1 || true)
+            if [ -n "$existing" ]; then
+              result="ポリシーは設定済みです（id $existing）。別の原因の可能性があります"
+            elif gh api -X POST "repos/$GH_REPO/actions/policies" -H "Accept: application/vnd.github+json" -H "$api_version" --input config/actions-policy.json >/dev/null 2>&1; then
+              applied="yes"
+              result="ポリシーが無かったため自動で再適用しました"
+            else
+              result="ポリシーが無く、自動の再適用にも失敗しました（管理者権限の token が必要です）。手動で適用してください"
+            fi
+          fi
+
+          restarted=""
+          if [ "$applied" = "yes" ]; then
+            for number in $(gh pr list --state open --json number,headRefName -q '.[] | select(.headRefName | startswith("copilot/")) | .number'); do
+              gh pr close "$number" >/dev/null 2>&1 && gh pr reopen "$number" >/dev/null 2>&1 && restarted="$restarted #$number"
+            done
+          fi
+
+          body="ワークフロー「$FAILED」（$FAILED_EVENT）が起動前に失敗しました（startup_failure）。ジョブもログも作られないため、通常の失敗通知では見えません。
+
+          - 実行: $FAILED_URL
+          - 対応: $result
+          - 再起動した PR:${restarted:- なし}
+
+          pull_request_target は、公開リポジトリでは 2026-12-02 から既定でブロックされます。リポジトリの Actions ポリシー（config/actions-policy.json）で許可が必要です。手動で直すときは次を管理者権限で実行します。
+
+              gh api -X POST repos/$GH_REPO/actions/policies -H \"X-GitHub-Api-Version: 2026-03-10\" --input config/actions-policy.json"
+
+          export GH_TOKEN="$NOTIFY_TOKEN"
+          number=$(gh issue list --label startup-failure --state open --limit 1 --json number -q '.[0].number')
+          if [ -z "$number" ]; then
+            gh label create startup-failure --description "Workflow run failed before any job started" --color D93F0B 2>/dev/null || true
+            gh issue create --title "Actions startup_failure を検知しました" --label startup-failure --body "$body"
+          else
+            gh issue comment "$number" --body "$body"
+          fi

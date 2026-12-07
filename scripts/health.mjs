@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
+import { startupFailureLines, summarizeStartupFailures } from "./lib/startup-failures.mjs";
 
 // パイプラインの健康状態を Markdown 1 枚にまとめる（AI 不使用）。STATUS_OUT があればそこへ、なければ標準出力へ書く。
 const root = process.cwd();
@@ -103,6 +104,11 @@ lines.push("# Pipeline status");
 lines.push("");
 lines.push(`更新: ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC（毎日自動更新。AI は使っていません）`);
 lines.push("");
+lines.push(
+  ...startupFailureLines(
+    summarizeStartupFailures(json(gh("run", "list", "--limit", "100", "--json", "name,event,conclusion,createdAt"), [])),
+  ),
+);
 lines.push("## データ");
 lines.push("");
 lines.push(`- スライド: ${slides} 件（未作成 ${pendingSlides < 0 ? "?" : pendingSlides} 件、想定問答の未追加 ${pendingQa < 0 ? "?" : pendingQa} 件）`);
