@@ -20,7 +20,8 @@ on:
       - "Validate generated PR"
       - "Request Copilot review"
     types: [completed]
-
+  # 手動実行すると、Actions ポリシーの有無と COPILOT_ASSIGN_TOKEN の管理者権限を確認する（Issue は作らない）。
+  workflow_dispatch:
 permissions:
   actions: write
   contents: read
@@ -53,7 +54,7 @@ jobs:
           gh workflow run maintenance.lock.yml
 
   startup:
-    if: github.event.workflow_run.conclusion == 'startup_failure'
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'startup_failure'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -67,13 +68,17 @@ jobs:
           FAILED: ${{ github.event.workflow_run.name }}
           FAILED_EVENT: ${{ github.event.workflow_run.event }}
           FAILED_URL: ${{ github.event.workflow_run.html_url }}
+          EVENT_NAME: ${{ github.event_name }}
         run: |
           api_version="X-GitHub-Api-Version: 2026-03-10"
           policy_name=$(jq -r .name config/actions-policy.json)
           applied="no"
           result="対象外（pull_request_target 以外）"
 
-          if [ "$FAILED_EVENT" = "pull_request_target" ]; then
+          admin=$(gh api "repos/$GH_REPO" -q '.permissions.admin' 2>/dev/null || echo "unknown")
+          echo "token admin permission: $admin"
+
+          if [ "$FAILED_EVENT" = "pull_request_target" ] || [ "$EVENT_NAME" = "workflow_dispatch" ]; then
             existing=$(gh api "repos/$GH_REPO/actions/policies" -H "$api_version" -q ".policies[] | select(.name == \"$policy_name\") | .id" 2>/dev/null | head -n 1 || true)
             if [ -n "$existing" ]; then
               result="ポリシーは設定済みです（id $existing）。別の原因の可能性があります"
@@ -86,6 +91,11 @@ jobs:
           fi
 
           restarted=""
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "dispatch check: $result (token admin: $admin)"
+            if [ "$existing" = "" ] && [ "$applied" != "yes" ]; then exit 1; fi
+            exit 0
+          fi
           if [ "$applied" = "yes" ]; then
             for number in $(gh pr list --state open --json number,headRefName -q '.[] | select(.headRefName | startswith("copilot/")) | .number'); do
               gh pr close "$number" >/dev/null 2>&1 && gh pr reopen "$number" >/dev/null 2>&1 && restarted="$restarted #$number"
