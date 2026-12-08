@@ -502,6 +502,10 @@ function knownJapaneseRoadmapSummary(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/microsoft copilot studio: block the use of maker-provided credentials for authentication/.test(text)) {
+    return "管理者は AI エージェントによる作成者の資格情報の使用をブロックし、機密システムやデータへの不正アクセスを防止できます。";
+  }
+
   if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] graph api enhancements for better relevance\s*&\s*ux/.test(text)) {
     return "カスタム コネクタ用の Graph API で、アイコン、表示設定、接続メタデータ、プロパティの説明、セマンティック ラベルなどを設定し、関連性と UX を向上できます。";
   }
@@ -2403,6 +2407,22 @@ function refreshLocalizedFieldsFromCache(event, summaryCache) {
   return event;
 }
 
+function preserveRoadmapStatusNotice(event) {
+  if (event.sourceFamily !== "Roadmap" || !event.summaryJa) {
+    return event;
+  }
+  const source = event.summaryEn || event.summary || "";
+  let notice = "";
+  if (/decision to cancel this planned release/i.test(source) &&
+      !/中止|取りやめ/.test(event.summaryJa)) {
+    notice = "なお、この提供計画は中止されました。";
+  } else if (/this roadmap item is no longer accurate and will be removed from the roadmap/i.test(source) &&
+      !/ロードマップ.*削除/.test(event.summaryJa)) {
+    notice = "なお、このロードマップ項目は現状に即しておらず、ロードマップから削除される予定です。";
+  }
+  return notice ? { ...event, summaryJa: `${event.summaryJa} ${notice}` } : event;
+}
+
 // Blog feeds ship the whole article body, which often mentions retirement of
 // unrelated features. Keep the Retirement stage only when the visible title or
 // summary actually announces one; roadmap items keep their feed category.
@@ -3426,9 +3446,9 @@ async function main() {
 
   const collectedEvents = dedupeLogicalEvents(dedupeEvents([...mergedById.values()])).map(
     (event) =>
-      correctFalseRetirementStage(
+      preserveRoadmapStatusNotice(correctFalseRetirementStage(
         refreshLocalizedFieldsFromCache(event, summaryCache),
-      ),
+      )),
   );
   if (process.env.DIGEST_DOCUMENT_ENRICHMENT !== "0") {
     await enrichDocumentCache(collectedEvents, relatedDocuments, {
