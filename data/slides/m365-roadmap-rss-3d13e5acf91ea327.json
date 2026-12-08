@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-3d13e5acf91ea327",
+      "kind": "ga",
+      "kindSource": "ring",
+      "label": "提供開始",
+      "title": {
+        "ja": "エージェント ビルダーの宣言型エージェントで Dataverse データを利用可能に",
+        "subtitleJa": "Power Apps と Dynamics 365 のデータをナレッジ ソースに選べます",
+        "en": "Microsoft Copilot (Microsoft 365): Dataverse Data Available in Agent Builder Declarative Agents"
+      },
+      "meta": {
+        "publishedJst": "2026-12-08",
+        "availability": [],
+        "status": "Launched",
+        "products": ["Microsoft Dataverse", "Microsoft Copilot (Microsoft 365)"],
+        "categories": ["agents", "work-iq"],
+        "importance": "high",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**エージェント ビルダーで宣言型エージェントを作成・編集する人**と、管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "Power Apps と Dynamics 365 のデータをエージェントの知識源として使える", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "利用には、管理者による Work IQ のビジネス アプリケーションの有効化が先に必要",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse の知識を追加する", "retrievedAt": "2026-12-08T02:00:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": { "text": "作成者は、エージェント ビルダーで**Power Apps と Dynamics 365 のデータをナレッジ ソース**として選択できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "how-it-works",
+          "heading": "仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Dataverse の知識により、CRM やテーブルのデータについて自然言語で回答できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "エージェント ビルダーでは、Work IQ のビジネス アプリケーションを通じてアクセスする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse の知識を追加する", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "使い始めるには",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "管理者が Work IQ のビジネス アプリケーションを先に有効化する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse の知識を追加する", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "[ナレッジ] の [構成] タブで [Dynamics 365 と Power Apps] を選ぶ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse の知識を追加する", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "[+] で対象アプリを選択する。選ばなければすべてのアプリを検索する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse の知識を追加する", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "コードで作る場合",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Visual Studio Code では、マニフェストの capabilities に Dataverse を追加する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse の知識を追加する", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "宣言型エージェント マニフェスト スキーマはバージョン 1.3 以降を使う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse の知識を追加する", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+          ]
+        },
+        { "id": "prerequisites-limits", "heading": "前提・制限", "availability": "not-stated", "priority": "detail" },
+        { "id": "use-case", "heading": "活用例", "availability": "not-stated", "priority": "detail" }
+      ],
+      "glossary": [
+        { "termKey": "agent-builder", "term": "エージェント ビルダー", "type": "feature", "oneLine": { "text": "宣言型エージェントを作成するための Microsoft Copilot 内のツール。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse の知識を追加する", "retrievedAt": "2026-12-08T02:00:00Z" }] } },
+        { "termKey": "dataverse", "term": "Dataverse", "type": "term", "oneLine": { "text": "CRM やテーブルのデータを持ち、エージェントが自然言語で扱えるデータ基盤。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse", "retrievedAt": "2026-12-08T02:00:00Z" }] } },
+        { "termKey": "work-iq-ba", "term": "Work IQ のビジネス アプリケーション", "type": "feature", "oneLine": { "text": "エージェント ビルダーの Dataverse ナレッジが利用する経路。管理者が先に有効化する。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse の知識を追加する", "retrievedAt": "2026-12-08T02:00:00Z" }] } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "利用前に管理者の対応は必要ですか？",
+          "answer": {
+            "text": "はい。エージェント ビルダーの Dataverse ナレッジは、管理者が最初に有効化する Work IQ のビジネス アプリケーションを通じて利用します。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locator": "Dataverse の知識を追加する", "retrievedAt": "2026-12-08T02:00:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=573289",
+        "learn": [
+          { "title": "宣言型エージェントにナレッジ ソースを追加する", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/knowledge-sources", "locale": "ja-jp" },
+          { "title": "Microsoft 365 Copilot 用の宣言型エージェント スキーマ 1.6", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/declarative-agent-manifest-1.6", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
