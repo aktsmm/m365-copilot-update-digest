@@ -3,69 +3,68 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-bf2b19ccd36c848b",
-      "kind": "in-development",
+      "kind": "retirement",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "廃止・終了",
       "title": {
-        "ja": "Edge の Copilot アイコンに、操作を促すヒントを表示予定",
-        "subtitleJa": "開いているページに対する次の操作を、すばやく実行できるようになります",
+        "ja": "Edge の Copilot アイコンへのヒント表示は、提供が中止に",
+        "subtitleJa": "計画されていたコンテキスト ヒント（ナッジ）は提供されません",
         "en": "Microsoft Edge: Adding contextual nudges to the Microsoft 365 Copilot Chat icon"
       },
       "meta": {
-        "publishedJst": "2026-10-08",
+        "publishedJst": "2026-12-08",
         "availability": [],
-        "status": "In development",
+        "status": "Retirement",
         "products": ["Microsoft Edge", "Microsoft Copilot (Microsoft 365)"],
-        "categories": ["copilot-chat", "viva-others"],
-        "importance": "notable",
+        "categories": ["copilot-chat", "edge-windows"],
+        "importance": "high",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": ["Web"],
         "productArea": "Microsoft Edge",
         "sourceName": "Microsoft 365 Roadmap"
       },
       "audience": {
-        "who": { "text": "**Edge for Business で Copilot Chat を使うユーザー**と、Edge の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-        "change": { "text": "開いているページに対する操作を、ツール バーの Copilot アイコンから素早く実行できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-        "changeNature": "benefit"
+        "who": { "text": "**Edge for Business で Copilot を使うユーザー**と、Edge の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "ツール バーの Copilot アイコンにヒントが付く予定だったが、提供されない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "neutral"
       },
       "action": {
         "required": "no",
-        "summary": { "text": "現時点で必須の対応はない。アイコンの表示は Edge ポリシーで制御できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/microsoft365copilotchaticonenabled", "locator": "説明", "retrievedAt": "2026-10-14T22:00:00Z" }] }
+        "summary": { "text": "対応は不要。既存のアイコン表示は、これまでどおり Edge ポリシーで制御できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/microsoft365copilotchaticonenabled", "locator": "説明", "retrievedAt": "2026-12-08T02:10:00Z" }] }
       },
       "beforeAfter": {
-        "after": { "text": "Edge for Business で、ツール バーの Copilot アイコンに付く**コンテキスト ヒント（ナッジ）**から、開いているページへの操作をすぐ実行できるようになります", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "after": { "text": "Edge for Business のツール バーの Copilot アイコンにヒントを出す計画は**中止**され、現在の動作が続きます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "提供予定の範囲",
+          "id": "impact",
+          "heading": "影響",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "Edge for Business のツール バーにある Copilot アイコンにヒントを表示", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "開いているページに対する操作を素早く行える", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "提供範囲は Worldwide（Standard Multi-Tenant）、プラットフォームは Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "開いているページへの操作を促すヒントの計画が中止された", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Microsoft は、中止の決定について不便をおわびしている", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は Worldwide（Standard Multi-Tenant）、プラットフォームは Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
+          "id": "migration",
+          "heading": "移行・代替",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "ロードマップ上の状態は開発中で、内容や時期は変わる可能性がある", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "アイコン表示は Microsoft365CopilotChatIconEnabled ポリシーで制御（サイド ペイン利用時のみ適用）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/microsoft365copilotchaticonenabled", "locator": "説明", "retrievedAt": "2026-10-14T22:00:00Z" }] },
-            { "text": "ポリシーが無効だと、Copilot はツール バーに表示されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/microsoft365copilotchaticonenabled", "locator": "説明", "retrievedAt": "2026-10-14T22:00:00Z" }] }
+            { "text": "移行作業は不要。Copilot アイコンはこれまでどおり利用できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "アイコンの表示有無は、ポリシー Microsoft365CopilotChatIconEnabled で管理", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/microsoft365copilotchaticonenabled", "locator": "説明", "retrievedAt": "2026-12-08T02:10:00Z" }] }
           ]
         },
         {
-          "id": "prepare",
-          "heading": "事前に確認したいこと",
+          "id": "action-plan",
+          "heading": "対応計画",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "Entra アカウントで Edge にサインインすると、サイドバーから Copilot Chat を使え、エンタープライズ データ保護が適用される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/edge", "locator": "冒頭", "retrievedAt": "2026-10-14T22:00:00Z" }] },
-            { "text": "同ポリシーは Windows / macOS の Edge 139 以降が対象（Android・iOS は非対応）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/microsoft365copilotchaticonenabled", "locator": "サポートされているバージョン", "retrievedAt": "2026-10-14T22:00:00Z" }] }
+            { "text": "ヒント表示を前提にした案内や社内資料があれば、内容を見直す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" },
+            { "text": "未構成の場合、ユーザーは設定の［Copilot の表示］で表示を切り替えられる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/microsoft365copilotchaticonenabled", "locator": "説明", "retrievedAt": "2026-12-08T02:10:00Z" }] }
           ]
         }
       ],
@@ -73,7 +72,7 @@
         { "termKey": "edge-for-business", "term": "Edge for Business", "type": "product", "oneLine": { "text": "組織向けに DLP などのポリシー適用機能を備えた Microsoft Edge。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/edge", "locator": "データ損失防止", "retrievedAt": "2026-10-14T22:00:00Z" }] } },
         { "termKey": "copilot-chat", "term": "Copilot Chat", "type": "product", "oneLine": { "text": "Edge のサイドバーから使える、エンタープライズ データ保護付きのチャット。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/edge", "locator": "冒頭", "retrievedAt": "2026-10-14T22:00:00Z" }] } },
         { "termKey": "edp", "term": "エンタープライズ データ保護", "type": "term", "oneLine": { "text": "Entra アカウントでサインインしたときに、プロンプトと応答に適用される保護。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/edge", "locator": "冒頭", "retrievedAt": "2026-10-14T22:00:00Z" }] } },
-        { "termKey": "label-indev", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-retirement", "term": "廃止・終了", "type": "label", "oneLine": { "text": "ロードマップ上で、計画された提供が中止または終了したことを示す段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
