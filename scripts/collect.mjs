@@ -502,6 +502,10 @@ function knownJapaneseRoadmapSummary(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/microsoft copilot studio: block the use of maker-provided credentials for authentication/.test(text)) {
+    return "管理者は AI エージェントによる作成者の資格情報の使用をブロックし、機密システムやデータへの不正アクセスを防止できます。";
+  }
+
   if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] graph api enhancements for better relevance\s*&\s*ux/.test(text)) {
     return "カスタム コネクタ用の Graph API で、アイコン、表示設定、接続メタデータ、プロパティの説明、セマンティック ラベルなどを設定し、関連性と UX を向上できます。";
   }
