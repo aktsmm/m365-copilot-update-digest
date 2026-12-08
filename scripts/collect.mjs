@@ -2403,6 +2403,22 @@ function refreshLocalizedFieldsFromCache(event, summaryCache) {
   return event;
 }
 
+function preserveRoadmapStatusNotice(event) {
+  if (event.sourceFamily !== "Roadmap" || !event.summaryJa) {
+    return event;
+  }
+  const source = event.summaryEn || event.summary || "";
+  let notice = "";
+  if (/decision to cancel this planned release/i.test(source) &&
+      !/中止|取りやめ/.test(event.summaryJa)) {
+    notice = "なお、この提供計画は中止されました。";
+  } else if (/this roadmap item is no longer accurate and will be removed from the roadmap/i.test(source) &&
+      !/ロードマップ.*削除/.test(event.summaryJa)) {
+    notice = "なお、このロードマップ項目は現状に即しておらず、ロードマップから削除される予定です。";
+  }
+  return notice ? { ...event, summaryJa: `${event.summaryJa} ${notice}` } : event;
+}
+
 // Blog feeds ship the whole article body, which often mentions retirement of
 // unrelated features. Keep the Retirement stage only when the visible title or
 // summary actually announces one; roadmap items keep their feed category.
@@ -3426,9 +3442,9 @@ async function main() {
 
   const collectedEvents = dedupeLogicalEvents(dedupeEvents([...mergedById.values()])).map(
     (event) =>
-      correctFalseRetirementStage(
+      preserveRoadmapStatusNotice(correctFalseRetirementStage(
         refreshLocalizedFieldsFromCache(event, summaryCache),
-      ),
+      )),
   );
   if (process.env.DIGEST_DOCUMENT_ENRICHMENT !== "0") {
     await enrichDocumentCache(collectedEvents, relatedDocuments, {
