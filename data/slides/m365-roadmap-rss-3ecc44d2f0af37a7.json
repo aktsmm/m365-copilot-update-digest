@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-3ecc44d2f0af37a7",
+      "kind": "retirement",
+      "kindSource": "ring",
+      "label": "廃止・終了",
+      "title": {
+        "ja": "Copilot Studio で作成者の資格情報による認証をブロック",
+        "subtitleJa": "管理者が、エージェントによる作成者の資格情報の利用を止められます",
+        "en": "Microsoft Copilot Studio: Block the use of maker-provided credentials for authentication"
+      },
+      "meta": {
+        "publishedJst": "2026-12-08",
+        "availability": [],
+        "status": "Retirement",
+        "products": ["Copilot Studio", "Microsoft Copilot (Microsoft 365)", "Microsoft Copilot Studio"],
+        "categories": ["copilot-studio"],
+        "importance": "high",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Copilot Studio",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Copilot Studio の管理者**と、エージェントの作成者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "作成者の資格情報でアクセスできるデータの過剰な共有を防ぎ、各ユーザーの権限に合わせて動作させられる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "冒頭", "retrievedAt": "2026-12-08T12:30:00Z" }] },
+        "changeNature": "breaking"
+      },
+      "action": {
+        "required": "yes",
+        "summary": { "text": "設定を有効にすると即座に反映されるため、影響する環境とエージェントを事前に確認する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "開始する", "retrievedAt": "2026-12-08T12:30:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "管理者が環境または環境グループ単位で、作成者の資格情報を**ツール認証に使えなくできます**。実行時はエンド ユーザーの資格情報が使われます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "作成者の資格情報オプションの制御", "retrievedAt": "2026-12-08T12:30:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "impact",
+          "heading": "影響",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "既存・新規のすべてのエージェントのツールが、実行時にエンド ユーザーの資格情報を要求する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "開始する", "retrievedAt": "2026-12-08T12:30:00Z" }] },
+            { "text": "エンド ユーザーは、接続先サービスへのサインインを促される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "エンド ユーザー エクスペリエンス", "retrievedAt": "2026-12-08T12:30:00Z" }] },
+            { "text": "スケジュールや自律的なトリガーで動くエージェントは、資格情報が不足し失敗する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "適用範囲とエクスペリエンス", "retrievedAt": "2026-12-08T12:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "migration",
+          "heading": "移行",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "管理者は Power Platform 管理センターの「作成者の資格情報オプションの制御」で選択する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "作成者によって提供された認証情報の使用を禁止する", "retrievedAt": "2026-12-08T12:30:00Z" }] },
+            { "text": "既定ではエンド ユーザーと作成者の資格情報の両方が有効", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "注意", "retrievedAt": "2026-12-08T12:30:00Z" }] },
+            { "text": "作成者は、以前の構成を公開前に変更するよう促されることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "メーカー エクスペリエンス", "retrievedAt": "2026-12-08T12:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "scope-limits",
+          "heading": "適用範囲と前提",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "必要な権限は、環境管理者（単一環境）または Power Platform 管理者・グローバル管理者（環境グループ）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "必要条件", "retrievedAt": "2026-12-08T12:30:00Z" }] },
+            { "text": "環境グループの設定が環境ごとの設定より優先される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "実施範囲", "retrievedAt": "2026-12-08T12:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "action-plan",
+          "heading": "対応計画",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "反映には 1 分ほどかかることがある。先に作成者とユーザーへ周知する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "開始する", "retrievedAt": "2026-12-08T12:30:00Z" }] },
+            { "text": "まず自律エージェントの有無を洗い出し、小規模な環境で試す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "maker-credentials", "term": "作成者の資格情報", "type": "term", "oneLine": { "text": "エージェントの作成者が、ツールの接続認証に使う自身の資格情報。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "冒頭", "retrievedAt": "2026-12-08T12:30:00Z" }] } },
+        { "termKey": "end-user-credentials", "term": "エンド ユーザーの資格情報", "type": "term", "oneLine": { "text": "エージェントを使う人が、各サービスにサインインして使う自身の資格情報。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "エンド ユーザー エクスペリエンス", "retrievedAt": "2026-12-08T12:30:00Z" }] } },
+        { "termKey": "environment-group", "term": "環境グループ", "type": "feature", "oneLine": { "text": "複数の環境をまとめて設定する単位。グループ内の環境は個別に設定できない。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "実施範囲", "retrievedAt": "2026-12-08T12:30:00Z" }] } },
+        { "termKey": "label-retirement", "term": "廃止・終了", "type": "label", "oneLine": { "text": "ロードマップ上のステージが Retirement であることを示すラベル。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "自律エージェントや定期実行のエージェントはどうなりますか？",
+          "answer": { "text": "作成者の資格情報が禁止されると、スケジュールや自律トリガーで動くエージェントは認証情報が不足して失敗します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "適用範囲とエクスペリエンス", "retrievedAt": "2026-12-08T12:30:00Z" }] }
+        },
+        {
+          "question": "環境グループ内の環境で個別に無効化できますか？",
+          "answer": { "text": "できません。グループの設定が優先され、グループの詳細ページで構成します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "実施範囲", "retrievedAt": "2026-12-08T12:30:00Z" }] }
+        },
+        {
+          "question": "設定はどのくらいで反映されますか？",
+          "answer": { "text": "保存後、反映までに 1 分ほどかかる場合があります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locator": "作成者によって提供された認証情報の使用を禁止する", "retrievedAt": "2026-12-08T12:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=566997",
+        "learn": [
+          { "title": "認証用に作成者が指定した資格情報を制御する", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-no-maker-authentication", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
