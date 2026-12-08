@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-247ae47b19e01c1f",
+      "kind": "retirement",
+      "kindSource": "ring",
+      "label": "廃止・終了",
+      "title": {
+        "ja": "Copilot Studio: 認証情報の過剰共有を検出し、安全な共有を強制",
+        "subtitleJa": "作成者の認証情報に依存するエージェントの共有・公開を管理できます",
+        "en": "Microsoft Copilot Studio: Enforce safe sharing by detecting credential oversharing"
+      },
+      "meta": {
+        "publishedJst": "2026-12-08",
+        "availability": [],
+        "status": "Retirement",
+        "products": ["Copilot Studio", "Microsoft Copilot (Microsoft 365)", "Microsoft Copilot Studio"],
+        "categories": ["copilot-studio"],
+        "importance": "high",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Copilot Studio",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Copilot Studio の管理者**と、エージェントの作成者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "作成者の認証情報に依存するエージェントの共有・公開を、検出または制御できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "仕組み", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "管理者は Power Platform 管理センターで、環境ごとに共有モードを設定する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "構成手順", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "安全でない認証情報の使用を**作成者に通知**、または**共有・公開をブロック**できます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "共有モードを選びます", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "impact",
+          "heading": "影響",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "強制適用中は、安全でないエージェントを新たに共有できない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "強制適用が有効になった際に", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "環境レベルの制御で、環境ごとに設定する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "前提条件", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "既に共有済みのエージェントを遡って共有解除・無効化はしない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "適用範囲と制限", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "migration",
+          "heading": "移行の流れ",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ユーザー固有の操作は、エンドユーザー認証へ移行する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "安全でない共有警告を解決する", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "共有サービス ID が必要なら、承認済みのシステム ID に置き換える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "安全でない共有警告を解決する", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "非共有接続を使うアクションやフローを削除・再構成する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "安全でない共有警告を解決する", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "action-plan",
+          "heading": "対応計画",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "まず開発・検証環境で「すべての共有を許可」を選び、影響を把握する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "安全な共有の強制適用の展開", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "優先度の高いエージェントを整えてから「安全な共有を強制適用する」を有効にする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "安全な共有の強制適用の展開", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "modes",
+          "heading": "共有モード",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "すべての共有を許可: 検出と通知のみで、共有はブロックしない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "共有モードを選びます", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "安全な共有を強制適用する: 安全でない共有・公開をブロックする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "共有モードを選びます", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "エージェントの実行中はブロックしない。共有と公開を管理する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "適用範囲と制限", "retrievedAt": "2026-12-08T02:00:00Z" }] },
+            { "text": "呼び出すフローや別エージェントの依存関係も確認が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "適用範囲と制限", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "maker-credentials", "term": "組み込みの作成者認証情報", "type": "term", "oneLine": { "text": "設計時に作成者の認証情報で認証される接続で、エージェントの実行時にも使われる。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "仕組み", "retrievedAt": "2026-12-08T02:00:00Z" }] } },
+        { "termKey": "enforce-safe-sharing", "term": "安全な共有を強制適用する", "type": "feature", "oneLine": { "text": "安全でないエージェントの共有・公開パスをブロックするモード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "共有モードを選びます", "retrievedAt": "2026-12-08T02:00:00Z" }] } },
+        { "termKey": "end-user-auth", "term": "エンドユーザー認証", "type": "term", "oneLine": { "text": "各ユーザーが自分の認証情報で認証する方式。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "安全でない共有警告を解決する", "retrievedAt": "2026-12-08T02:00:00Z" }] } },
+        { "termKey": "label-retirement", "term": "廃止・終了", "type": "label", "oneLine": { "text": "ロードマップ上のステージが Retirement の更新。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "設定はどこで行いますか？",
+          "answer": { "text": "Power Platform 管理センターの環境の設定（機能）で、「作成者の認証情報が埋め込まれた共有エージェント」を選びます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "構成手順", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+        },
+        {
+          "question": "既存の共有済みエージェントは停止しますか？",
+          "answer": { "text": "いいえ。遡って共有解除や無効化はされませんが、安全でない場合は以後の公開がブロックされることがあります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locator": "適用範囲と制限", "retrievedAt": "2026-12-08T02:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=566873",
+        "learn": [{ "title": "組み込みの作成者認証情報を使用して共有エージェントを構成する", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
