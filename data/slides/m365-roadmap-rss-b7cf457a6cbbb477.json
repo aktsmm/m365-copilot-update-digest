@@ -3,18 +3,18 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-b7cf457a6cbbb477",
-      "kind": "in-development",
+      "kind": "rolling-out",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "展開中",
       "title": {
         "ja": "Copilot ダッシュボードで Copilot メトリックをエクスポート",
         "subtitleJa": "行レベルの Copilot メトリックを書き出し、レポートや分析に使えます",
         "en": "Microsoft Copilot (Microsoft 365): Export Copilot metrics in the Copilot Dashboard"
       },
       "meta": {
-        "publishedJst": "2026-10-16",
+        "publishedJst": "2026-12-09",
         "availability": [],
-        "status": "In development",
+        "status": "Rolling out",
         "products": ["Microsoft 365 Copilot", "Microsoft Viva", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["viva"],
         "importance": "normal",
@@ -29,27 +29,26 @@
         "changeNature": "benefit"
       },
       "action": {
-        "required": "no",
-        "summary": { "text": "開発中のため対応は不要。現行のプレビュー版では、管理者が Viva 機能アクセス管理で有効・無効を制御できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-copilot-metrics", "locator": "管理者の管理", "retrievedAt": "2026-10-21T00:40:00Z" }] }
+        "required": "optional",
+        "summary": { "text": "対象テナントでは既定でオン。管理者は Viva 機能アクセス管理（VFAM）で有効・無効を制御できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-copilot-metrics", "locator": "管理者の管理", "retrievedAt": "2026-10-21T00:40:00Z" }] }
       },
       "beforeAfter": {
-        "after": { "text": "Copilot ダッシュボードから、行レベルの Copilot メトリックを**エクスポートして深く分析**できるようになります", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "after": { "text": "Copilot ダッシュボードから、行レベルの Copilot メトリックを**エクスポートして深く分析**できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "開発中の範囲",
+          "id": "how-it-works",
+          "heading": "仕組み",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "対象は Web 版・Worldwide（標準マルチテナント）の Copilot ダッシュボード", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "Learn のプレビュー版では、ユーザー レベルのメトリックをダウンロードできる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-copilot-metrics", "locator": "冒頭", "retrievedAt": "2026-10-21T00:40:00Z" }] },
+            { "text": "ダッシュボードの「データのエクスポート」から、ユーザー レベルのメトリックをダウンロードできる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-copilot-metrics", "locator": "冒頭", "retrievedAt": "2026-10-21T00:40:00Z" }] },
             { "text": "週レベルは過去 6 か月分、日レベルは過去 28 日分を選べる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-copilot-metrics", "locator": "週レベルのエクスポートと日レベルのエクスポートの主な相違点", "retrievedAt": "2026-10-21T00:40:00Z" }] }
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
+          "id": "how-to-start",
+          "heading": "使い始めるための前提",
           "availability": "present",
           "priority": "core",
           "items": [
@@ -59,8 +58,17 @@
           ]
         },
         {
-          "id": "prepare",
-          "heading": "今できる準備",
+          "id": "rollout-scope",
+          "heading": "提供範囲",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Web 版・Worldwide（標準マルチテナント）で展開中", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "活用のヒント",
           "availability": "present",
           "priority": "detail",
           "items": [
@@ -73,7 +81,7 @@
         { "termKey": "copilot-dashboard", "term": "Copilot ダッシュボード", "type": "feature", "oneLine": { "text": "組織での Microsoft Copilot の導入状況や利用状況を確認する Viva Insights のダッシュボード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-copilot-metrics", "locator": "冒頭", "retrievedAt": "2026-10-21T00:40:00Z" }] } },
         { "termKey": "vfam", "term": "Viva 機能アクセス管理（VFAM）", "type": "feature", "oneLine": { "text": "Viva の機能をテナントやグループ単位で有効・無効にする管理機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-copilot-metrics", "locator": "管理者の管理", "retrievedAt": "2026-10-21T00:40:00Z" }] } },
         { "termKey": "global-access", "term": "グローバル アクセス", "type": "term", "oneLine": { "text": "チーム単位ではなく、組織全体のビューを見られる Copilot ダッシュボードの権限。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-copilot-metrics", "locator": "前提条件", "retrievedAt": "2026-10-21T00:40:00Z" }] } },
-        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-rolling", "term": "展開中", "type": "label", "oneLine": { "text": "ロードマップ上で、提供の展開が始まっている段階（Rolling out）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
@@ -88,7 +96,7 @@
       "references": {
         "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=500872",
         "learn": [
-          { "title": "Copilot ダッシュボード (プレビュー) から Copilot メトリックをエクスポートする", "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-copilot-metrics", "locale": "ja-jp" }
+          { "title": "Copilot ダッシュボードから Copilot メトリックをエクスポートする", "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-copilot-metrics", "locale": "ja-jp" }
         ]
       },
       "render": { "continuationRequired": false }
