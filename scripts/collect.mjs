@@ -846,6 +846,10 @@ function knownJapaneseRoadmapTitle(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/^microsoft teams:\s*ai-generated meeting memory\b/i.test(event.titleEn || event.title || "")) {
+    return "Teams で AI 生成の会議メモリによる情報保持に対応";
+  }
+
   if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] full refresh of custom connectors datasource/.test(text)) {
     return "Graph API でカスタム コネクタのデータソースを完全同期";
   }
@@ -2284,6 +2288,7 @@ function shouldIgnoreCachedJapaneseTitle(titleJa, titleEn, productArea = "") {
     ) &&
       titleJa !== "PowerPoint で使用モデルを選択可能に") ||
     (/ai-generated meeting archive/.test(normalizedTitleEn) &&
+      !/ai-generated meeting memory/.test(normalizedTitleEn) &&
       titleJa !== "Teams で AI 生成の会議アーカイブに対応") ||
     (/scatter image effect/.test(normalizedTitleEn) &&
       titleJa !== "Copilot で scatter image effect に対応") ||
