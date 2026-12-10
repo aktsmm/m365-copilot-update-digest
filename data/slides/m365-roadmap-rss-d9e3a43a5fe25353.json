@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-d9e3a43a5fe25353",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Microsoft Edge の Skills Recorder（開発中）",
+        "subtitleJa": "ブラウザー操作を実演するだけで、Cowork に覚えさせられます",
+        "en": "Microsoft Edge: Skills Recorder"
+      },
+      "meta": {
+        "publishedJst": "2026-12-10",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Edge", "Microsoft Copilot (Microsoft 365)"],
+        "categories": ["edge-windows"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft Edge",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Copilot Cowork で定型のブラウザー作業を自動化したい人**", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "繰り返す操作を実演して個人用スキルにし、後から Cowork に実行を頼める", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため、現時点で必要な対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Microsoft Edge で操作を実演すると、Skills Recorder が**再利用できる個人用スキル**に変換します。内容を確認して保存し、後で Cowork に実行を依頼できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Edge での操作の実演を、再利用できる個人用スキルに変換する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "スキルは確認してから保存し、後で Cowork に実行を依頼できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "ロードマップ上の提供対象は Web、Worldwide（Standard Multi-Tenant）", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "開発中の段階で、提供時期はロードマップに記載されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "内容や提供範囲は、提供開始までに変わる可能性がある", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "今できる準備",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Cowork では現在も、チャットや新しいスキル ページからカスタム スキルを作成できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/use-cowork", "locator": "カスタム スキルを作成する", "retrievedAt": "2026-12-10T03:20:00Z" }] },
+            { "text": "作成したスキルは OneDrive の /Documents/Cowork/skills/ に保存される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/use-cowork", "locator": "[新しいスキル] ページからスキルを作成する", "retrievedAt": "2026-12-10T03:20:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "skills-recorder", "term": "Skills Recorder", "type": "feature", "oneLine": { "text": "Edge での操作の実演を、再利用できる個人用スキルに変える機能。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "cowork", "term": "Copilot Cowork", "type": "product", "oneLine": { "text": "メール送信、ドキュメント作成、会議設定などのタスクをユーザーに代わって実行する機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/use-cowork", "locator": "冒頭", "retrievedAt": "2026-12-10T03:20:00Z" }] } },
+        { "termKey": "custom-skill", "term": "カスタム スキル", "type": "term", "oneLine": { "text": "Cowork に独自の手順を覚えさせる SKILL.md 形式のスキル。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/use-cowork", "locator": "カスタム スキルを作成する", "retrievedAt": "2026-12-10T03:20:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進行中でまだ提供されていない段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "今のカスタム スキルは、モバイル版の Cowork でも使えますか？",
+          "answer": { "text": "いいえ。カスタム スキルはモバイル版の Cowork ではサポートされていません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/use-cowork", "locator": "カスタム スキルを作成する", "retrievedAt": "2026-12-10T03:20:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582978",
+        "learn": [{ "title": "Copilot Cowork を使用する", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/use-cowork", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
