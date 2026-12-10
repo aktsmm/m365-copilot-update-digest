@@ -1210,6 +1210,14 @@ function knownJapaneseRoadmapTitle(event) {
     return "PowerPoint: ブランド キットでスキル (.md ファイル) を利用可能に";
   }
 
+  if (/polished html reports by default in sharepoint/.test(text)) {
+    return "SharePoint の Copilot: HTML レポートにデザインを自動適用";
+  }
+
+  if (/microsoft edge: skills recorder/.test(text)) {
+    return "Microsoft Edge: Copilot Cowork のスキル レコーダー";
+  }
+
   if (/local inferencing/.test(text)) {
     return "Microsoft 365 Copilot: ローカル推論に対応";
   }
