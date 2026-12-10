@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-0cb658c54197b8fa",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "SharePoint の HTML レポートが、既定で洗練された見た目に",
+        "subtitleJa": "Copilot が組み込みのデザイン スキルを自動で適用します",
+        "en": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint"
+      },
+      "meta": {
+        "publishedJst": "2026-12-10",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)", "SharePoint"],
+        "categories": ["sharepoint"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**SharePoint でレポートやダッシュボードを作る人**と、SharePoint の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "指示しなくても、見やすく整った HTML レポートが作られる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "現時点で必要な対応はない。提供開始後に出来栄えを確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+      },
+      "beforeAfter": {
+        "after": { "text": "ドキュメント ライブラリのファイルやリストから HTML レポートやダッシュボードを依頼すると、Copilot が**組み込みのデザイン スキルを自動で適用**します", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "対象範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象は SharePoint の Copilot で作る HTML レポートとダッシュボード", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "元データはドキュメント ライブラリのファイル、またはリスト", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "整ったレイアウト、状態を示す色使い、アクセシブルなグラフで統一感を出す", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "前提・制約",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ステージは開発中で、ロードマップに提供月はまだ示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "HTML ファイルの作成は Microsoft Copilot ライセンスに含まれる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locator": "ライセンスと Copilot クレジット", "retrievedAt": "2026-12-10T03:10:00Z" }] },
+            { "text": "提供範囲は Worldwide（標準マルチテナント）の Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "管理者の準備",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "2026 年 11 月 1 日以降、利用可否はサイトの AI 設定と制限付きコンテンツ検出で管理する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locator": "プレビューの PowerShell コントロールの廃止", "retrievedAt": "2026-12-10T03:10:00Z" }] },
+            { "text": "ユーザーには有効な Microsoft Copilot ライセンスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locator": "前提条件", "retrievedAt": "2026-12-10T03:10:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-in-sharepoint", "term": "Copilot in SharePoint", "type": "product", "oneLine": { "text": "自然言語で質問やワークフローの実行、ページやレポート、Office ファイルの作成ができる SharePoint のエージェント機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locator": "冒頭", "retrievedAt": "2026-12-10T03:10:00Z" }] } },
+        { "termKey": "skill", "term": "スキル", "type": "feature", "oneLine": { "text": "反復する複数ステップの作業を再利用できる形にして、Copilot in SharePoint を拡張する仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "冒頭", "retrievedAt": "2026-12-10T03:10:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能がまだ開発段階にあることを示す状態（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "レポートのデザインを利用者が指定する必要はありますか？",
+          "answer": { "text": "ソースでは、組み込みのデザイン スキルが自動で適用されると説明されています。指定は前提になっていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "追加ライセンスや Copilot クレジットは必要ですか？",
+          "answer": { "text": "Learn では、HTML ファイルの作成は Microsoft Copilot ライセンスに含まれる機能に挙げられています。この更新固有の課金は公表されていません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locator": "ライセンスと Copilot クレジット", "retrievedAt": "2026-12-10T03:10:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583106",
+        "learn": [
+          { "title": "Copilot in SharePoint の使用を開始する", "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locale": "ja-jp" },
+          { "title": "Copilot in SharePoint をスキルで拡張する", "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
