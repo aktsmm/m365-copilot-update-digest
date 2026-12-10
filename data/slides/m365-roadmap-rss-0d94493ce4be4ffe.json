@@ -3,21 +3,21 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-0d94493ce4be4ffe",
-      "kind": "in-development",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "提供開始",
       "title": {
-        "ja": "PowerPoint のブランド キットにスキルを追加（開発中）",
-        "subtitleJa": "スキル（.md ファイル）をアップロードして PowerPoint の Copilot で使えるようになります",
+        "ja": "PowerPoint のブランド キットで、スキルが利用可能に",
+        "subtitleJa": "スキル（.md ファイル）をアップロードして PowerPoint の Copilot で使えます",
         "en": "PowerPoint: Skills in Brand Kit"
       },
       "meta": {
-        "publishedJst": "2026-09-24",
+        "publishedJst": "2026-12-10",
         "availability": [],
-        "status": "In development",
+        "status": "Launched",
         "products": ["PowerPoint", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["office-apps"],
-        "importance": "normal",
+        "importance": "notable",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": ["Desktop"],
         "productArea": "PowerPoint",
@@ -29,68 +29,84 @@
         "changeNature": "benefit"
       },
       "action": {
-        "required": "no",
-        "summary": { "text": "開発中のため、現時点で必要な対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "required": "optional",
+        "summary": { "text": "使うなら、ブランド キットの作成・公開ポリシーを確認しておく", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locator": "前提条件", "retrievedAt": "2026-12-10T03:00:00Z" }] }
       },
       "beforeAfter": {
-        "after": { "text": "ブランド キットに**スキル（.md ファイル）をアップロード**し、PowerPoint の Copilot 内で使えるようになります", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "after": { "text": "ブランド キットに**スキル（.md ファイル）をアップロード**し、PowerPoint の Copilot 内で使えます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "開発中の範囲",
+          "id": "how-it-works",
+          "heading": "仕組み",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "ブランド キットにスキル（.md ファイル）をアップロードできる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "アップロードしたスキルを PowerPoint の Copilot で利用する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "対象は Worldwide（標準マルチテナント）の Desktop 版", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "スキル（.md ファイル）をブランド キットにアップロードする", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "アップロードしたスキルを、PowerPoint（デスクトップ）の Copilot で利用する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "ブランド キットには、ロゴ・カラー パレット・フォント・画像・テンプレートを含められる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locator": "冒頭", "retrievedAt": "2026-12-10T03:00:00Z" }] }
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
+          "id": "how-to-start",
+          "heading": "使い始めるには",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "ロードマップ上は開発中の段階で、提供内容は変更される場合がある", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "スキルの作成方法や詳細な仕様は、現時点の公開情報では確認できていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "個人用キットの作成・編集は、作成ポリシーで指定したグループのメンバーが行う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locator": "ブランド キットの作成を制限するポリシーを構成する", "retrievedAt": "2026-12-10T03:00:00Z" }] },
+            { "text": "公式キットの公開・管理は、Enterprise Brand Manager ポリシーのグループが行う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locator": "Enterprise Brand Manager ポリシーを構成する", "retrievedAt": "2026-12-10T03:00:00Z" }] }
           ]
         },
         {
-          "id": "prepare",
-          "heading": "今できる準備",
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "公開したブランド キットの画像は、Copilot in PowerPoint で使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/enable-enterprise-brand-images-powerpoint-copilot", "locator": "オプション 1", "retrievedAt": "2026-10-22T00:00:00Z" }] },
-            { "text": "画像は名前・説明・タグ付きで 1,000 枚以上あると関連画像を取得しやすい", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/enable-enterprise-brand-images-powerpoint-copilot", "locator": "成功のためのヒント", "retrievedAt": "2026-10-22T00:00:00Z" }] }
+            { "text": "2 つのポリシーは独立。個人用キットを公式として公開するには両方の条件が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locator": "ポリシーの動作を確認する", "retrievedAt": "2026-12-10T03:00:00Z" }] },
+            { "text": "ポリシーの変更が有効になるまで、最大 24 時間かかることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locator": "Enterprise Brand Manager ポリシーを構成する", "retrievedAt": "2026-12-10T03:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "関連する機能",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "組織のアセット ライブラリを Copilot に接続すると、PowerPoint と Word の Copilot Chat で承認済みアセットを使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locator": "組織のアセット ライブラリを Copilot に接続する", "retrievedAt": "2026-12-10T03:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "導入のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "まず少数のブランド マネージャーで、スキルの動作を確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
           ]
         }
       ],
       "glossary": [
-        { "termKey": "brand-kit", "term": "ブランド キット", "type": "feature", "oneLine": { "text": "組織の承認済みブランド アセットを保存し、Copilot in PowerPoint でのプレゼン作成に使える仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/enable-enterprise-brand-images-powerpoint-copilot", "locator": "オプション 1", "retrievedAt": "2026-10-22T00:00:00Z" }] } },
+        { "termKey": "brand-kit", "term": "ブランド キット", "type": "feature", "oneLine": { "text": "ロゴ、カラー パレット、フォント、画像、テンプレートを含められる、ブランド アセットの集まり。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locator": "冒頭", "retrievedAt": "2026-12-10T03:00:00Z" }] } },
         { "termKey": "skill-md", "term": "スキル（.md ファイル）", "type": "term", "oneLine": { "text": "今回のアップロード対象となる、Markdown 形式のファイル。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
-        { "termKey": "ppt-copilot", "term": "Copilot in PowerPoint", "type": "feature", "oneLine": { "text": "ブランド キットの画像を使って、ブランドに沿ったプレゼンテーションを作成できる Copilot。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/enable-enterprise-brand-images-powerpoint-copilot", "locator": "冒頭", "retrievedAt": "2026-10-22T00:00:00Z" }] } },
-        { "termKey": "label-dev", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、まだ提供が始まっていない開発段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "ppt-copilot", "term": "組織のアセット ライブラリ", "type": "term", "oneLine": { "text": "ロゴ、イラスト、その他のビジュアルなど、承認されたブランド アセットの中央的なコレクション。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locator": "組織のアセット ライブラリを Copilot に接続する", "retrievedAt": "2026-12-10T03:00:00Z" }] } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
-          "question": "今のブランド キットでは何ができますか？",
-          "answer": { "text": "公開したブランド キットの画像を、Copilot in PowerPoint でのプレゼンテーション作成・編集に使えます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/enable-enterprise-brand-images-powerpoint-copilot", "locator": "オプション 1", "retrievedAt": "2026-10-22T00:00:00Z" }] }
+          "question": "誰がブランド キットを作成・公開できますか？",
+          "answer": { "text": "作成ポリシーのグループは個人用キットを作成・編集でき、ブランド マネージャーのグループは公式キットを公開・管理できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locator": "ポリシーの動作を確認する", "retrievedAt": "2026-12-10T03:00:00Z" }] }
         },
         {
-          "question": "いつ使えるようになりますか？",
-          "answer": { "text": "ロードマップ上は開発中で、提供時期は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
-        },
-        {
-          "question": "最初に何を試すのがよいですか？",
-          "answer": { "text": "まず既存のブランド キットを整備し、画像のメタデータを充実させておくと運用しやすくなります。", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          "question": "提供範囲はどこですか？",
+          "answer": { "text": "ロードマップでは、Worldwide（標準マルチテナント）のデスクトップ向けとされています。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
         }
       ],
       "references": {
         "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=569018",
-        "learn": [{ "title": "PowerPoint Copilot でエンタープライズ ブランド画像を有効にする方法", "url": "https://learn.microsoft.com/ja-jp/sharepoint/enable-enterprise-brand-images-powerpoint-copilot", "locale": "ja-jp" }]
+        "learn": [
+          { "title": "ブランド キットのガバナンスと組織の資産を構成する", "url": "https://learn.microsoft.com/ja-jp/copilot/implement/configure-brand-kit-governance-organizational-assets", "locale": "ja-jp" }
+        ]
       },
       "render": { "continuationRequired": false }
     }
