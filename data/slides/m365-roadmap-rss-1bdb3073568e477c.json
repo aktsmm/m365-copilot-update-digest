@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-1bdb3073568e477c",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Dynamics 365 の財務・オペレーションに Microsoft Copilot Chat を搭載",
+        "subtitleJa": "ERP データへの質問や操作を、画面の横のチャットで行えます",
+        "en": "Microsoft Copilot (Microsoft 365): Empower ERP users with Microsoft 365 Copilot Chat, combining ERP and workplace intelligence for fast decisions"
+      },
+      "meta": {
+        "publishedJst": "2026-12-11",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft 365 Copilot", "Microsoft Copilot (Microsoft 365)", "Dynamics 365 Finance and Operations cross-app"],
+        "categories": ["copilot-chat"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Dynamics 365 財務・オペレーションの利用者**と、その管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "メニューをたどらず、自然言語で ERP データの確認や操作ができる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため対応は不要。試すには管理者の有効化が先に必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-erp-enable", "locator": "冒頭", "retrievedAt": "2026-12-11T15:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "メニューや複数ページを探し回らずに、**開いているページのレコードについて自然言語で質問**できます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locator": "冒頭", "retrievedAt": "2026-12-11T15:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "できること",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "財務・オペレーション アプリ内に Microsoft 365 Copilot のチャット ペインを表示", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locator": "冒頭", "retrievedAt": "2026-12-11T15:00:00Z" }] },
+            { "text": "レコードの検索・一覧の分析・集計による要約ができる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locator": "実行可能事項", "retrievedAt": "2026-12-11T15:00:00Z" }] },
+            { "text": "レコードの追加・更新・削除は、変更ごとにユーザーの許可を求める", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locator": "実行可能事項", "retrievedAt": "2026-12-11T15:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "閲覧・変更できるのは、自分のセキュリティ ロールで許可された範囲のみ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locator": "実行可能事項", "retrievedAt": "2026-12-11T15:00:00Z" }] },
+            { "text": "Learn のプレビュー資料では、サンドボックス環境での利用が前提", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/fin-ops/copilot/copilot-for-finance-operations", "locator": "The Copilot button", "retrievedAt": "2026-12-11T15:00:00Z" }] },
+            { "text": "Copilot からの削除は元に戻せない。許可前にレコードを確認する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locator": "レコードの削除", "retrievedAt": "2026-12-11T15:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "準備のポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "既定はオフ。Microsoft 365 管理センターでエージェントを有効化し、機能管理でも有効化する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-erp-enable", "locator": "冒頭", "retrievedAt": "2026-12-11T15:00:00Z" }] },
+            { "text": "メール・チャット・ファイルでの根拠付けには、追加の Microsoft 365 Copilot 権限が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-erp-enable", "locator": "ライセンス", "retrievedAt": "2026-12-11T15:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "rollout-control",
+          "heading": "段階展開と無効化",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "SysM365CopilotChatView 権限を付けたロールで、ペインを開ける人を限定できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-erp-enable", "locator": "段階的な展開を計画する", "retrievedAt": "2026-12-11T15:00:00Z" }] },
+            { "text": "機能管理で無効にすると、アプリ内のペインは使えなくなる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-erp-enable", "locator": "オフにする", "retrievedAt": "2026-12-11T15:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "提供が始まったら、まずテスト環境で購買など限られた業務から試す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "erp-agent", "term": "Dynamics 365 ERP アプリ エージェント", "type": "feature", "oneLine": { "text": "財務・オペレーションのペインで動き、Microsoft 365 Copilot アプリでも使えるエージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locator": "冒頭", "retrievedAt": "2026-12-11T15:00:00Z" }] } },
+        { "termKey": "app-chat", "term": "App Chat", "type": "feature", "oneLine": { "text": "アプリの使い方の支援に使う、既存の Copilot サイドカー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locator": "Copilot にアクセスできる場所", "retrievedAt": "2026-12-11T15:00:00Z" }] } },
+        { "termKey": "feature-management", "term": "機能管理", "type": "term", "oneLine": { "text": "財務・オペレーション アプリで機能のオン・オフを切り替えるワークスペース。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-erp-enable", "locator": "有効にする手順", "retrievedAt": "2026-12-11T15:00:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、まだ提供が始まっていない開発段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "追加の Microsoft 365 Copilot ライセンスは必要ですか？",
+          "answer": { "text": "対象の Dynamics 365 ライセンスには基本の組み込み体験が含まれます。メールやファイルでの根拠付けには、追加の Microsoft 365 Copilot 権限が必要です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-erp-enable", "locator": "ライセンス", "retrievedAt": "2026-12-11T15:00:00Z" }] }
+        },
+        {
+          "question": "SharePoint 上の社内文書も検索できますか？",
+          "answer": { "text": "Learn のプレビュー資料では、組織の SharePoint ドキュメントはまだ検索できないとされています。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locator": "既知の制限", "retrievedAt": "2026-12-11T15:00:00Z" }] }
+        },
+        {
+          "question": "ページの文脈は Microsoft 365 Copilot アプリでも使えますか？",
+          "answer": { "text": "いいえ。ページの文脈は財務・オペレーション アプリ内のペインだけで使えます。アプリ側ではプロンプトにレコード名を入れます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locator": "既知の制限", "retrievedAt": "2026-12-11T15:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582070",
+        "learn": [
+          { "title": "Dynamics 365 ERP アプリで Copilot を使用する（プレビュー）", "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/fin-ops/copilot/copilot-erp-use", "locale": "ja-jp" },
+          { "title": "Dynamics 365 ERP アプリで Copilot を有効にする（プレビュー）", "url": "https://learn.microsoft.com/ja-jp/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-erp-enable", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
