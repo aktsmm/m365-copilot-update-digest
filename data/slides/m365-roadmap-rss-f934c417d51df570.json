@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-f934c417d51df570",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Salesforce コネクタ（Copilotforce）が Microsoft Copilot に登場",
+        "subtitleJa": "Salesforce のライブ データを Copilot から直接使えます",
+        "en": "Microsoft Copilot (Microsoft 365): Copilotforce - Salesforce Plugin launched in Microsoft 365 Copilot"
+      },
+      "meta": {
+        "publishedJst": "2026-12-11",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Salesforce を使う営業担当**と、Microsoft 365 管理者・Salesforce 管理者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Audience", "retrievedAt": "2026-12-12T00:00:00Z" }] },
+        "change": { "text": "Salesforce のレコードやスキルを、Copilot への質問だけで扱える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "What users can do", "retrievedAt": "2026-12-12T00:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "試すなら、Salesforce の External Client App とコネクタの作成が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Prerequisites", "retrievedAt": "2026-12-12T00:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "**Salesforce のライブ データとスキル**を Copilot で利用できます。データは索引化されず、問い合わせ時に取得されます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Overview", "retrievedAt": "2026-12-12T00:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "プレビューの範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Salesforce のライブ CRM データとスキルを Copilot に取り込む", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Overview", "retrievedAt": "2026-12-12T00:00:00Z" }] },
+            { "text": "対象は Microsoft 365 Copilot Chat と Copilot Cowork", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Applies to", "retrievedAt": "2026-12-12T00:00:00Z" }] },
+            { "text": "Salesforce の権限設定が問い合わせ時に適用される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Overview", "retrievedAt": "2026-12-12T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "公開プレビュー。Salesforce のベータ MCP サーバーを使う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Note", "retrievedAt": "2026-12-12T00:00:00Z" }] },
+            { "text": "プレビュー中は Salesforce Beta Services Agreement が適用される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Data handling, privacy, and security", "retrievedAt": "2026-12-12T00:00:00Z" }] },
+            { "text": "検索用に索引化する Salesforce CRM 同期コネクタの置き換えではない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Overview", "retrievedAt": "2026-12-12T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "準備のポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Microsoft 365 管理センターの管理者権限と、Salesforce 側の External Client App 作成権限が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Prerequisites", "retrievedAt": "2026-12-12T00:00:00Z" }] },
+            { "text": "作成後、約 30 分で試せる。まずパイロット グループで検証する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Step 2", "retrievedAt": "2026-12-12T00:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilotforce", "term": "Copilotforce", "type": "feature", "oneLine": { "text": "Salesforce コネクタの別名。Salesforce のライブ CRM データとスキルを Copilot に提供する。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Overview", "retrievedAt": "2026-12-12T00:00:00Z" }] } },
+        { "termKey": "federated-connector", "term": "フェデレーション コネクタ", "type": "term", "oneLine": { "text": "データを索引化せず、問い合わせ時にライブ データを取得するコネクタ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Frequently asked questions", "retrievedAt": "2026-12-12T00:00:00Z" }] } },
+        { "termKey": "mcp", "term": "MCP", "type": "term", "oneLine": { "text": "Copilot が Salesforce の操作を実行時に見つけて使うための仕組み（Model Context Protocol）。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Overview", "retrievedAt": "2026-12-12T00:00:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、提供に向けて開発が進められている段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "Salesforce のデータは Microsoft 365 に保存されますか？",
+          "answer": { "text": "保存されません。問い合わせ時に取得し、永続的な索引化や保存は行われません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Frequently asked questions", "retrievedAt": "2026-12-12T00:00:00Z" }] }
+        },
+        {
+          "question": "利用できるユーザーは管理者が制御できますか？",
+          "answer": { "text": "はい。作成時に、選択したユーザーやグループ、または組織全体を対象にできます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Step 2", "retrievedAt": "2026-12-12T00:00:00Z" }] }
+        },
+        {
+          "question": "一般提供はいつですか？",
+          "answer": { "text": "現在は公開プレビューです。一般提供は後日 Microsoft が案内するとされています。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locator": "Frequently asked questions", "retrievedAt": "2026-12-12T00:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583107",
+        "learn": [
+          { "title": "Salesforce connector (preview) - Copilotforce", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
