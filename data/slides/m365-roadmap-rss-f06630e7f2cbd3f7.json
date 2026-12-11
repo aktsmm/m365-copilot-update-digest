@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-f06630e7f2cbd3f7",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "SharePoint の AI（開発中）",
+        "subtitleJa": "やりたいことを自然言語で伝えるだけで、サイトやソリューションを作れます",
+        "en": "Microsoft Copilot (Microsoft 365): AI in SharePoint"
+      },
+      "meta": {
+        "publishedJst": "2026-12-11",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot", "SharePoint"],
+        "categories": ["sharepoint"],
+        "importance": "normal",
+        "cloudInstances": ["GCC"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "SharePoint で**サイトやページを作る人**と、SharePoint 管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "意図を自然言語で伝えると、動くソリューションまで進められる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中の段階のため、現時点で必要な対応はありません", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+      },
+      "beforeAfter": {
+        "after": { "text": "意図を自然言語で説明し、複数回のやり取りで共同作業しながら、業務に合った動くソリューションへ進めます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "SharePoint で、ソリューション構築・コンテンツ公開・情報整理に AI を使う", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "複数回のやり取りで進める、共同作業型の体験", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提供対象は Web、クラウドは GCC", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上は開発中で、提供時期の月は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Copilot in SharePoint のプレビューでは、有効なライセンスと管理者のオプトインが前提", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/create-sites-with-ai", "locator": "前提条件", "retrievedAt": "2026-12-11T15:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "関連機能での準備",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "AI によるサイト作成は、セルフサービス サイト作成の許可が前提", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/create-sites-with-ai", "locator": "前提条件", "retrievedAt": "2026-12-11T15:30:00Z" }] },
+            { "text": "計画を承認するまで、サイトの資産は作成されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/create-sites-with-ai", "locator": "AI を使用してサイトを作成する", "retrievedAt": "2026-12-11T15:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-in-sharepoint", "term": "Copilot in SharePoint", "type": "product", "oneLine": { "text": "自然言語で質問やワークフローの実行、サイト・ページなどの作成ができる SharePoint の Copilot。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locator": "冒頭", "retrievedAt": "2026-12-11T15:30:00Z" }] } },
+        { "termKey": "create-sites-with-ai", "term": "AI を使用したサイト作成", "type": "feature", "oneLine": { "text": "必要な内容を説明すると、ページ・リスト・ライブラリの計画が提案され、承認後にサイトが作られる機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/create-sites-with-ai", "locator": "冒頭", "retrievedAt": "2026-12-11T15:30:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能がまだ開発段階にあることを示す状態。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップには提供時期の月が示されていません。時期が確定した時点でロードマップが更新されます。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "関連する機能は今でも試せますか？",
+          "answer": { "text": "AI によるサイト作成はプレビュー段階で、管理者のオプトインと Copilot ライセンスが必要です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/create-sites-with-ai", "locator": "前提条件", "retrievedAt": "2026-12-11T15:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583086",
+        "learn": [
+          { "title": "AI を使用してサイトを作成する", "url": "https://learn.microsoft.com/ja-jp/sharepoint/create-sites-with-ai", "locale": "ja-jp" },
+          { "title": "Copilot in SharePoint の使用を開始する", "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
