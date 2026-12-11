@@ -3,21 +3,21 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-c6d6f3a8ea236c5e",
-      "kind": "rolling-out",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "展開中",
+      "label": "提供開始",
       "title": {
-        "ja": "Copilot アプリのチャットが、より適したモードへの切り替えを提案（展開中）",
-        "subtitleJa": "プロンプトの内容に合わせて、Cowork などのモードを案内します",
+        "ja": "Copilot アプリのチャットが、より適したモードへの切り替えを提案",
+        "subtitleJa": "プロンプト送信後の提案カードから、Cowork などのモードへ移れます",
         "en": "Microsoft Copilot (Microsoft 365): Copilot app mode handoffs"
       },
       "meta": {
-        "publishedJst": "2026-11-18",
+        "publishedJst": "2026-12-11",
         "availability": [],
-        "status": "Rolling out",
-        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "status": "Launched",
+        "products": ["Microsoft 365 Copilot", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["copilot-chat"],
-        "importance": "notable",
+        "importance": "high",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": ["Web"],
         "productArea": "Microsoft 365 Copilot",
@@ -30,7 +30,7 @@
       },
       "action": {
         "required": "no",
-        "summary": { "text": "ロードマップ上、利用者や管理者に求められる対応は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "summary": { "text": "提供開始済みの機能です。ユーザーはチャットで提案カードを確認できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "beforeAfter": {
         "after": { "text": "チャットでプロンプトを送ると、**より適したモードの提案カード**が表示されます。Cowork など、今後対応するモードも対象です", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
@@ -53,8 +53,8 @@
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "展開済みの環境では、チャットでプロンプトを送ると該当時にカードが表示される", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "提案は、適したモードがある場合に表示される", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "Copilot アプリのチャットでプロンプトを送ると、該当する場合にカードが表示される", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Cowork はブラウザー、デスクトップ アプリ、モバイル アプリで使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/", "locator": "概要", "retrievedAt": "2026-12-12T00:00:00Z" }] }
           ]
         },
         {
@@ -68,13 +68,12 @@
           ]
         },
         {
-          "id": "rollout-scope",
-          "heading": "提供範囲",
+          "id": "related-features",
+          "heading": "関連機能: Cowork の承認",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "ロードマップ上のステージは展開中（Rolling out）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "提供月はロードマップに示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "重要な操作の前に、Cowork はユーザーの承認を求める", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/", "locator": "制御を維持する", "retrievedAt": "2026-12-12T00:00:00Z" }] }
           ]
         },
         {
@@ -91,7 +90,7 @@
       "glossary": [
         { "termKey": "cowork", "term": "Cowork", "type": "feature", "oneLine": { "text": "ユーザーに代わって、メール送信や会議設定などのタスクを実行する Microsoft Copilot の機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/", "locator": "冒頭", "retrievedAt": "2026-10-28T06:10:00Z" }] } },
         { "termKey": "mode-handoff", "term": "モードの切り替え提案", "type": "feature", "oneLine": { "text": "チャットで送ったプロンプトに合う別のモードを、カードで案内する機能。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
-        { "termKey": "label-rolling-out", "term": "展開中", "type": "label", "oneLine": { "text": "ロードマップ上で、提供の展開が始まっている段階（Rolling out）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
@@ -99,8 +98,8 @@
           "answer": { "text": "職場または学校のアカウント向けの Cowork は一般提供されています。個人用アカウントの Cowork はプレビューです。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/", "locator": "Note", "retrievedAt": "2026-10-28T06:10:00Z" }] }
         },
         {
-          "question": "提供はいつ完了しますか？",
-          "answer": { "text": "ロードマップでは展開中の段階で、提供月は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          "question": "提案カードはどのような場面で表示されますか？",
+          "answer": { "text": "チャットでプロンプトを送った後、より適したモードがある場合に表示されます。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
         }
       ],
       "references": {
