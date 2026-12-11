@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-c308d51b58a3f083",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Microsoft Copilot のメモリが仕事のデータで強化される（開発中）",
+        "subtitleJa": "Microsoft 365 のアクティビティを使い、より文脈に合った回答を返します",
+        "en": "Microsoft Copilot (Microsoft 365): Enhanced M365 Copilot Memory - Copilot is now personalized with work data"
+      },
+      "meta": {
+        "publishedJst": "2026-12-11",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Android", "Desktop", "iOS", "Mac", "Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Microsoft Copilot を使う人**と、テナントの管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "仕事のアクティビティを踏まえた、文脈に合う回答を得られる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "メモリを使うためのアクションは不要。必要な場合だけ管理者がオフにできる",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "高度な個人用設定コントロールを管理する", "retrievedAt": "2026-12-11T15:30:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": { "text": "Copilot が **Microsoft 365 のアクティビティ**を使って文脈に合った回答を返し、記憶内容と個人用設定を設定画面で確認・管理しやすくなります", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "対象範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "提供状況は「開発中」。Android・デスクトップ・iOS・Mac・Web が対象", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象クラウドは Worldwide（Standard Multi-Tenant）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "メモリは保存されたメモリ・チャット履歴から推測された詳細・カスタム指示で構成", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "冒頭", "retrievedAt": "2026-12-11T15:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Learn 上、個人用設定とメモリはプレビュー段階で変更される可能性がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "重要", "retrievedAt": "2026-12-11T15:30:00Z" }] },
+            { "text": "Purview の保持ポリシーは Copilot メモリに適用されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "メモリのアイテム保持ポリシー", "retrievedAt": "2026-12-11T15:30:00Z" }] },
+            { "text": "管理者は、メモリに追加される情報の種類を制限できない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "テナント管理者は、メモリに追加される情報を制限できますか?", "retrievedAt": "2026-12-11T15:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "管理者の準備",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "「拡張個人用設定」は既定でオン。Microsoft Graph でも設定できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "高度な個人用設定コントロールを管理する", "retrievedAt": "2026-12-11T15:30:00Z" }] },
+            { "text": "メモリは eDiscovery と Graph エクスプローラーで検索・削除できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "管理者はユーザーのメモリを検出して削除できますか?", "retrievedAt": "2026-12-11T15:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-memory", "term": "Copilot メモリ", "type": "feature", "oneLine": { "text": "保存されたメモリ、チャット履歴から推測された詳細、カスタム指示を含む、Copilot が記憶する情報。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "冒頭", "retrievedAt": "2026-12-11T15:30:00Z" }] } },
+        { "termKey": "enhanced-personalization", "term": "拡張個人用設定", "type": "feature", "oneLine": { "text": "エンド ユーザーが Copilot メモリを使用できるようにするコントロール。既定ではオン。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "高度な個人用設定コントロールを管理する", "retrievedAt": "2026-12-11T15:30:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "Microsoft 365 ロードマップ上で、機能がまだ開発段階にあることを示す状態。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "メモリはどこに保存されますか？",
+          "answer": { "text": "ユーザーの Exchange メールボックスの隠しフォルダーに保存され、他のメールボックス データと同じセキュリティ・コンプライアンス ポリシーに従います。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "冒頭", "retrievedAt": "2026-12-11T15:30:00Z" }] }
+        },
+        {
+          "question": "管理者がオフにするとデータは消えますか？",
+          "answer": { "text": "保存されたメモリは削除されず適用が止まるだけです。チャット履歴の詳細は 30 日後に削除されます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locator": "Copilot のメモリ保持期間の管理", "retrievedAt": "2026-12-11T15:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=551195",
+        "learn": [
+          { "title": "Copilot の個人用設定とメモリを管理する", "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-personalization-memory", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
