@@ -502,6 +502,18 @@ function knownJapaneseRoadmapSummary(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/empower erp users with microsoft 365 copilot chat, combining erp and workplace intelligence for fast decisions/.test(text)) {
+    return "Microsoft 365 Copilot Chat が Dynamics 365 Finance and Operations に組み込まれます。ユーザーは自然言語で質問し、ERP データの把握や操作に役立てることができます。";
+  }
+
+  if (/microsoft copilot \(microsoft 365\): ai in sharepoint\nai in sharepoint transforms how teams build solutions/.test(text)) {
+    return "SharePoint の AI を使い、チームは自然言語で意図を伝えて、業務に合ったソリューションの構築、コンテンツの公開、情報の整理を進めることができます。";
+  }
+
+  if (/copilotforce - salesforce plugin launched in microsoft 365 copilot/.test(text)) {
+    return "Salesforce in Microsoft Copilot（Copilotforce）がパブリック プレビューで利用可能になりました。対応する Microsoft Copilot のエクスペリエンスで、最新の Salesforce データを利用できます。";
+  }
+
   if (/microsoft copilot studio: block the use of maker-provided credentials for authentication/.test(text)) {
     return "管理者は AI エージェントによる作成者の資格情報の使用をブロックし、機密システムやデータへの不正アクセスを防止できます。";
   }
@@ -845,6 +857,14 @@ function buildJapaneseFallbackSummary(event) {
 function knownJapaneseRoadmapTitle(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
+
+  if (/empower erp users with microsoft 365 copilot chat, combining erp and workplace intelligence for fast decisions/.test(text)) {
+    return "Microsoft 365 Copilot Chat で ERP と職場の情報を活用し、迅速な意思決定を支援";
+  }
+
+  if (/copilotforce - salesforce plugin launched in microsoft 365 copilot/.test(text)) {
+    return "Microsoft 365 Copilot 向け Salesforce プラグイン「Copilotforce」を提供";
+  }
 
   if (/^microsoft teams:\s*ai-generated meeting memory\b/i.test(event.titleEn || event.title || "")) {
     return "Teams で AI 生成の会議メモリによる情報保持に対応";
