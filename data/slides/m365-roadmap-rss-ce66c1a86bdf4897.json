@@ -3,86 +3,81 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-ce66c1a86bdf4897",
-      "kind": "in-development",
+      "kind": "retirement",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "廃止・終了",
       "title": {
-        "ja": "Viva Insights に Copilot 分析のエージェント ダッシュボードが登場予定",
-        "subtitleJa": "組織でのエージェントの導入状況を、リーダーやアナリストが一か所で把握できます",
+        "ja": "Viva Insights のエージェント ダッシュボード、一般提供を見送り",
+        "subtitleJa": "ロードマップ項目は、現時点では一般提供に進まないと更新されました",
         "en": "Microsoft Viva: Copilot Analytics - Agent Dashboard."
       },
       "meta": {
-        "publishedJst": "2026-10-06",
+        "publishedJst": "2026-12-12",
         "availability": [],
-        "status": "In development",
-        "products": ["Microsoft Viva"],
+        "status": "Retirement",
+        "products": ["Microsoft Viva", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["agents", "viva"],
-        "importance": "normal",
+        "importance": "high",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": ["Web"],
         "productArea": "Microsoft Viva",
         "sourceName": "Microsoft 365 Roadmap"
       },
       "audience": {
-        "who": { "text": "組織のエージェント導入を把握したい**リーダー、代理人、アナリスト**と、管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-        "change": { "text": "エージェントの導入状況を、中心となる場所で確認できるようになる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-        "changeNature": "benefit"
+        "who": { "text": "エージェント ダッシュボードの提供を待っていた**リーダー、代理人、アナリスト**と、管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "ロードマップ項目は、現時点では一般提供に進めないことになった", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "neutral"
       },
       "action": {
         "required": "no",
-        "summary": { "text": "開発中のため対応は不要。管理センターで設定を変更できる点は把握しておく", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "エージェント ダッシュボードへのアクセス方法と設定方法", "retrievedAt": "2026-10-21T15:40:00Z" }] }
+        "summary": { "text": "この項目を前提にした展開計画があれば見直し、導入分析は他のツールを使う", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
       },
       "beforeAfter": {
-        "after": { "text": "Viva Insights の**エージェント ダッシュボード**で、リーダー、代理人、アナリストが組織のエージェント導入状況を把握できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "after": { "text": "原文は「現時点では一般提供に進まないことを決定した」と案内し、お詫びを添えています", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "対象範囲",
+          "id": "impact",
+          "heading": "影響",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "Viva Insights Web アプリで、リーダー・アナリスト・代理人が利用する想定", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "Copilot 分析の 6 つの領域の 1 つとして、導入状況の把握に使う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "冒頭", "retrievedAt": "2026-10-21T15:40:00Z" }] },
-            { "text": "最適化の機会の特定と、時間の経過に伴う導入の追跡に役立つ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/agent-dashboard", "locator": "冒頭", "retrievedAt": "2026-10-21T15:40:00Z" }] }
+            { "text": "対象: Viva Insights のエージェント ダッシュボードの一般提供", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "2026 年 12 月 11 日の更新で、現時点では一般提供に進まないと決定", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提供先は Worldwide（標準マルチテナント）の Web とされていた", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
-          "availability": "present",
-          "priority": "core",
-          "items": [
-            { "text": "ロードマップ上は開発中で、提供時期の月は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "Learn の現行ページでは、Microsoft Copilot ライセンス 50 以上とエージェント アクティビティが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/agent-dashboard", "locator": "ライセンスの要件", "retrievedAt": "2026-10-21T15:40:00Z" }] },
-            { "text": "ロードマップ上の提供先は Worldwide（標準マルチテナント）で、Web が対象", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
-          ]
+          "id": "migration",
+          "heading": "移行先",
+          "availability": "not-stated",
+          "priority": "core"
         },
         {
-          "id": "prepare",
-          "heading": "管理と準備",
+          "id": "action-plan",
+          "heading": "対応計画",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "既定でオン。Microsoft 365 管理センターで有効・無効を切り替えられる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "エージェント ダッシュボードへのアクセス方法と設定方法", "retrievedAt": "2026-10-21T15:40:00Z" }] },
-            { "text": "アクセスは Entra ID データで決まるシニア リーダーが自動で得られ、他のユーザーへ委任もできる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "エージェント ダッシュボードへのアクセス方法と設定方法", "retrievedAt": "2026-10-21T15:40:00Z" }] }
+            { "text": "この項目を根拠にした展開計画や案内があれば見直す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" },
+            { "text": "Copilot の導入分析には、Copilot ダッシュボードや管理センターのレポートを使う", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
           ]
         }
       ],
       "glossary": [
-        { "termKey": "agent-dashboard", "term": "エージェント ダッシュボード", "type": "feature", "oneLine": { "text": "組織のエージェントの採用と使用に関する実用的な洞察を、リーダーやアナリストに提供するダッシュボード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "どのツールをいつ使用すればよいですか?", "retrievedAt": "2026-10-21T15:40:00Z" }] } },
+        { "termKey": "agent-dashboard", "term": "エージェント ダッシュボード", "type": "feature", "oneLine": { "text": "組織のエージェントの採用と使用に関する洞察を、リーダーやアナリストに提供するダッシュボード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "どのツールをいつ使用すればよいですか?", "retrievedAt": "2026-12-12T09:40:00Z" }] } },
         { "termKey": "copilot-analytics", "term": "Copilot 分析", "type": "product", "oneLine": { "text": "従業員が Copilot をどう使っているかについて、組織に深い分析情報を提供する仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "冒頭", "retrievedAt": "2026-10-21T15:40:00Z" }] } },
         { "termKey": "viva-insights", "term": "Viva Insights", "type": "product", "oneLine": { "text": "Copilot 分析の各ダッシュボードを提供する Web アプリを持つ Microsoft Viva の製品。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "Copilot 分析には、次の 6 つの領域があります", "retrievedAt": "2026-10-21T15:40:00Z" }] } },
-        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-retirement", "term": "廃止・終了", "type": "label", "oneLine": { "text": "ロードマップで、項目の削除や提供の見送りを示す段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
-          "question": "コンサンプション ダッシュボードや Copilot ダッシュボードとの違いは？",
-          "answer": { "text": "Copilot ダッシュボードは Copilot の使用状況と影響、エージェント ダッシュボードはエージェントの採用と使用が中心です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "どのツールをいつ使用すればよいですか?", "retrievedAt": "2026-10-21T15:40:00Z" }] }
+          "question": "この機能はいつ提供されますか。",
+          "answer": { "text": "原文では、現時点では一般提供に進まないと決定したと案内されており、提供時期は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
         },
         {
-          "question": "Entra ID を持つエージェントも測定対象ですか？",
-          "answer": { "text": "Copilot 分析の測定対象の母集団には、Entra ID を持つエージェントは含まれないと Learn に記載されています。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "注", "retrievedAt": "2026-10-21T15:40:00Z" }] }
+          "question": "Copilot の利用状況は何で確認できますか。",
+          "answer": { "text": "Learn では、管理センターの準備状況と導入レポートや Copilot ダッシュボードが、導入把握のツールとして案内されています。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/copilot-analytics-introduction", "locator": "どのツールをいつ使用すればよいですか?", "retrievedAt": "2026-12-12T09:40:00Z" }] }
         }
       ],
       "references": {
