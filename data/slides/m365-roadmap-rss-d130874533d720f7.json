@@ -3,21 +3,21 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-d130874533d720f7",
-      "kind": "in-development",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "提供開始",
       "title": {
-        "ja": "Work IQ で REST エンドポイントをエージェントのツールとして利用（開発中）",
-        "subtitleJa": "対応する REST エンドポイントを、ガバナンスの効いた形でエージェントが使えるようになります",
+        "ja": "Work IQ で REST エンドポイントをエージェントのツールとして利用（提供開始）",
+        "subtitleJa": "対応する REST エンドポイントを、ガバナンスの効いた形でエージェントが使えます",
         "en": "Work IQ: REST endpoint tools"
       },
       "meta": {
-        "publishedJst": "2026-10-14",
+        "publishedJst": "2026-12-12",
         "availability": [],
-        "status": "In development",
+        "status": "Launched",
         "products": ["Microsoft Copilot (Microsoft 365)"],
         "categories": ["work-iq"],
-        "importance": "normal",
+        "importance": "notable",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": [],
         "productArea": "Microsoft Copilot",
@@ -37,28 +37,48 @@
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "開発中の範囲",
+          "id": "how-it-works",
+          "heading": "仕組み",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "エージェントが、対応する REST エンドポイントをツールとして使えるようにする", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "Work IQ は、エージェントが組織データやツールにアクセスして推論するためのインテリジェンス レイヤー", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "概要", "retrievedAt": "2026-10-21T15:10:00Z" }] }
+            { "text": "対応する REST エンドポイントを、エージェントのツールとして使える", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Work IQ は、エージェントが組織データやツールにアクセスして推論するためのインテリジェンス レイヤー", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "概要", "retrievedAt": "2026-12-12T09:50:00Z" }] }
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
+          "id": "how-to-start",
+          "heading": "使い始めるには",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "ロードマップ上は開発中の段階で、提供範囲は Worldwide（標準マルチテナント）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "Work IQ API の利用は Microsoft Copilot ライセンスとは無関係で、使用量ベースの課金", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "アクセスと価格", "retrievedAt": "2026-10-21T15:10:00Z" }] }
+            { "text": "Microsoft 365 Copilot ライセンスのユーザーは、Copilot の各エクスペリエンスとエージェントで Work IQ を利用可能", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "アクセスと価格", "retrievedAt": "2026-12-12T09:50:00Z" }] },
+            { "text": "カスタムおよびサード パーティ エージェントは、使用量ベースの課金の対象", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "アクセスと価格", "retrievedAt": "2026-12-12T09:50:00Z" }] }
           ]
         },
         {
-          "id": "prepare",
-          "heading": "準備しておくこと",
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Work IQ API の利用は Microsoft 365 Copilot ライセンスとは独立しており、使用量ベースの課金", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "アクセスと価格", "retrievedAt": "2026-12-12T09:50:00Z" }] },
+            { "text": "提供範囲は Worldwide（標準マルチテナント）", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "関連機能",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Work IQ のエンドポイントには、A2A、リモート MCP サーバー、REST API がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "概要", "retrievedAt": "2026-12-12T09:50:00Z" }] },
+            { "text": "Work IQ MCP は、数百の操作を 10 個の汎用ツールに統合している", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "ツール", "retrievedAt": "2026-12-12T09:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "ガバナンスと管理",
           "availability": "present",
           "priority": "detail",
           "items": [
@@ -71,12 +91,12 @@
         { "termKey": "work-iq", "term": "Work IQ", "type": "feature", "oneLine": { "text": "エージェントが組織データやツールにアクセスして推論できるワークプレイス インテリジェンス レイヤー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "概要", "retrievedAt": "2026-10-21T15:10:00Z" }] } },
         { "termKey": "rest", "term": "REST", "type": "term", "oneLine": { "text": "Work IQ API が対応するプロトコルの 1 つ（A2A、リモート MCP サーバーと並ぶ）。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "概要", "retrievedAt": "2026-10-21T15:10:00Z" }] } },
         { "termKey": "work-iq-mcp", "term": "Work IQ MCP", "type": "feature", "oneLine": { "text": "数百の操作を 10 個の汎用ツールに統合し、Microsoft 365 データへアクセスする仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "ツール", "retrievedAt": "2026-10-21T15:10:00Z" }] } },
-        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
           "question": "Work IQ の利用に Microsoft Copilot ライセンスは必要ですか？",
-          "answer": { "text": "Work IQ API は Copilot ライセンスとは無関係に使用量ベースで利用できます。ライセンスを持つユーザーは、Copilot の各エクスペリエンスとエージェントで Work IQ を利用できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "アクセスと価格", "retrievedAt": "2026-10-21T15:10:00Z" }] }
+          "answer": { "text": "Work IQ API の利用はライセンスとは独立で、使用量ベースの課金です。ライセンスを持つユーザーは、Copilot の各エクスペリエンスとエージェントで Work IQ を利用できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "アクセスと価格", "retrievedAt": "2026-10-21T15:10:00Z" }] }
         },
         {
           "question": "権限の制御はどうなりますか？",
