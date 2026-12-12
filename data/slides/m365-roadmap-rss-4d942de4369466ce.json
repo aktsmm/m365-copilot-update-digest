@@ -3,18 +3,18 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-4d942de4369466ce",
-      "kind": "in-development",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "提供開始",
       "title": {
         "ja": "Work IQ: プロンプト作成時に使える Context IQ を拡張",
         "subtitleJa": "エージェント・スキル・コンテンツ ソースを、プロンプトを書きながら選べるようになります",
         "en": "Work IQ: ExpandedContextIQ"
       },
       "meta": {
-        "publishedJst": "2026-09-30",
+        "publishedJst": "2026-12-12",
         "availability": [],
-        "status": "In development",
+        "status": "Launched",
         "products": ["Microsoft 365 Copilot"],
         "categories": ["work-iq"],
         "importance": "normal",
@@ -30,44 +30,64 @@
       },
       "action": {
         "required": "no",
-        "summary": { "text": "現時点では開発中のため、対応は不要", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "summary": { "text": "提供開始済みで、ユーザー側の必須対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "beforeAfter": {
         "after": { "text": "Context IQ が拡張され、プロンプト作成中に**追加のエージェント・スキル・コンテンツ ソースを探して選択**できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "提供範囲",
+          "id": "how-it-works",
+          "heading": "仕組み",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "対象は Web 版の Microsoft Copilot", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "クラウド: Worldwide (Standard Multi-Tenant)", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "選択できるのは、エージェント・スキル・コンテンツ ソース", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "Context IQ を拡張し、プロンプト作成中に選択肢を提示する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "選択できる対象: 追加のエージェント、スキル、コンテンツ ソース", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Work IQ は組織データ・コンテキスト・ツールにまたがって推論する基盤", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "Work IQ の概要", "retrievedAt": "2026-12-12T09:51:00Z" }] }
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
+          "id": "how-to-start",
+          "heading": "使い始めるには",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "ロードマップ上は開発中の段階で、提供時期の月は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "内容や提供範囲は、今後変更される可能性がある", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+            { "text": "Web 版でプロンプトを作成する画面から利用する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Microsoft 365 Copilot ライセンスがあれば、Work IQ をすべての Copilot エクスペリエンスで利用できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "アクセスと価格", "retrievedAt": "2026-12-12T09:51:00Z" }] }
           ]
         },
         {
-          "id": "prepare",
-          "heading": "準備",
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "提供範囲: Worldwide (Standard Multi-Tenant)", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対応プラットフォーム: Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "関連する機能",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Work IQ はチャット・コンテキスト・ツール・ワークスペースで構成される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "Work IQ の概要", "retrievedAt": "2026-12-12T09:51:00Z" }] },
+            { "text": "Work IQ のデータには、Copilot コネクタ経由の外部システムも含まれる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "Context", "retrievedAt": "2026-12-12T09:51:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "導入のヒント",
           "availability": "not-stated",
           "priority": "detail"
         }
       ],
       "glossary": [
-        { "termKey": "work-iq", "term": "Work IQ", "type": "feature", "oneLine": { "text": "ロードマップ上で、この更新が属する分類（カテゴリ）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
-        { "termKey": "context-iq", "term": "Context IQ", "type": "feature", "oneLine": { "text": "プロンプト作成時に、使うエージェントやコンテンツ ソースを選ぶための仕組み。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
-        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能が開発されている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "work-iq", "term": "Work IQ", "type": "product", "oneLine": { "text": "エージェントが組織データやツールにアクセスして推論できるようにするワークプレイス インテリジェンス レイヤー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locator": "Work IQ の概要", "retrievedAt": "2026-12-12T09:51:00Z" }] } },
+        { "termKey": "context-iq", "term": "Context IQ", "type": "feature", "oneLine": { "text": "Work IQ の機能。プロンプト作成中に選べる対象が拡張された。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
@@ -79,9 +99,9 @@
             "verification": "verified",
             "evidence": [
               {
-                "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq",
-                "locator": "Security, authorization, and governance",
-                "retrievedAt": "2026-10-21T22:15:00Z"
+                "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/",
+                "locator": "セキュリティ、承認、ガバナンス",
+                "retrievedAt": "2026-12-12T09:51:00Z"
               }
             ]
           }
@@ -95,9 +115,9 @@
             "verification": "verified",
             "evidence": [
               {
-                "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq",
-                "locator": "Access and pricing",
-                "retrievedAt": "2026-10-21T22:15:00Z"
+                "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/",
+                "locator": "アクセスと価格",
+                "retrievedAt": "2026-12-12T09:51:00Z"
               }
             ]
           }
@@ -105,7 +125,9 @@
       ],
       "references": {
         "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=570854",
-        "learn": []
+        "learn": [
+          { "title": "Work IQ の概要", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/", "locale": "ja-jp" }
+        ]
       },
       "render": { "continuationRequired": false }
     }
