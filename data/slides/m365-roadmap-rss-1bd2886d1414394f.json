@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-1bd2886d1414394f",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Work IQ で Microsoft 365 のエンタープライズ プロファイルを読み取り可能に",
+        "subtitleJa": "Work IQ MCP が /people パスでリッチなユーザー プロファイルを参照します",
+        "en": "Work IQ: Enterprise profiles in Work IQ"
+      },
+      "meta": {
+        "publishedJst": "2026-12-12",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["work-iq"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Work IQ MCP を使うエージェントの作成者**と、Microsoft 365 の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "Microsoft 365 のプロファイル情報を踏まえた、より豊かな回答や体験が得られる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "現時点で必要な対応はなし。提供開始後に、管理者はパスとポリシーの扱いを確認するとよい", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+      },
+      "beforeAfter": {
+        "after": { "text": "**/people/me・/people/byEmail・/people/byObjectId** の各パスで、Work IQ MCP が Microsoft 365 のリッチなエンタープライズ プロファイルを読み取れます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象は全てのエンタープライズ ユーザーのリッチな Microsoft 365 プロファイル", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "新パスは /people/me、/people/byEmail、/people/byObjectId の 3 つ", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Work IQ MCP はリソース パスで Microsoft 365 のエンティティを識別する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/mcp/entity-model", "locator": "重要な点", "retrievedAt": "2026-12-12T09:58:00Z" }] }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "開発中の段階で、提供時期は公開されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "ロードマップ上の提供範囲は Worldwide（Standard Multi-Tenant）、Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "管理者はポリシーで、テナントで使えるパスと操作を制御できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/mcp/entity-model", "locator": "ガバナンス", "retrievedAt": "2026-12-12T09:58:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "今のうちに確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "ユーザーとプロファイル データは Work IQ MCP の既存のエンティティ カテゴリに含まれる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/mcp/entity-model", "locator": "エンティティとは", "retrievedAt": "2026-12-12T09:58:00Z" }] },
+            { "text": "使えるパスとスキーマは、search_paths と get_schema で実行時に確認できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/mcp/entity-model", "locator": "Schemas", "retrievedAt": "2026-12-12T09:58:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "work-iq-mcp", "term": "Work IQ MCP", "type": "feature", "oneLine": { "text": "Microsoft 365 のエンティティを、リソース パスを操作する少数の汎用ツールで扱えるようにする MCP。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/mcp/entity-model", "locator": "冒頭", "retrievedAt": "2026-12-12T09:58:00Z" }] } },
+        { "termKey": "resource-path", "term": "リソース パス", "type": "term", "oneLine": { "text": "Microsoft 365 または接続先のリソースや操作を識別する、/me/messages のような相対パス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/mcp/entity-model", "locator": "リソース パス", "retrievedAt": "2026-12-12T09:58:00Z" }] } },
+        { "termKey": "entity", "term": "エンティティ", "type": "term", "oneLine": { "text": "エージェントがリソース パスを介して読み取りまたは操作できるリソース。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/mcp/entity-model", "locator": "エンティティとは", "retrievedAt": "2026-12-12T09:58:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、Microsoft が開発を進めている段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "ガバナンスはどう効きますか？",
+          "answer": { "text": "管理者はポリシーで、要求されたパスと操作に基づいてテナントで使える範囲を制御できます。OAuth アクセス許可は広い境界を与えます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/mcp/entity-model", "locator": "ガバナンス", "retrievedAt": "2026-12-12T09:58:00Z" }] }
+        },
+        {
+          "question": "提供はいつ始まりますか？",
+          "answer": { "text": "ロードマップでは開発中で、提供月は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+        "learn": [
+          { "title": "Work IQ MCP エンティティ モデル", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/mcp/entity-model", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
