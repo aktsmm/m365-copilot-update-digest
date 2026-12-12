@@ -3,89 +3,78 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-f4d1f729accfe9cc",
-      "kind": "rolling-out",
+      "kind": "retirement",
       "kindSource": "ring",
-      "label": "展開中",
+      "label": "廃止・終了",
       "title": {
-        "ja": "エージェント ダッシュボードの指標をエクスポート可能に（展開中）",
-        "subtitleJa": "個人を特定しない行レベルのエージェント指標を取り出せます",
+        "ja": "Copilot Analytics のエージェント ダッシュボードからのメトリクス エクスポート、GA 見送り",
+        "subtitleJa": "計画されていた機能は一般提供に進まない方針です",
         "en": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard"
       },
       "meta": {
-        "publishedJst": "2026-12-09",
+        "publishedJst": "2026-12-12",
         "availability": [],
-        "status": "Rolling out",
+        "status": "Retirement",
         "products": ["Microsoft Viva", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["agents", "viva"],
-        "importance": "normal",
+        "importance": "high",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": ["Web"],
         "productArea": "Microsoft Viva",
         "sourceName": "Microsoft 365 Roadmap"
       },
       "audience": {
-        "who": { "text": "**Microsoft Copilot のエージェント利用を分析する管理者**と作成者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-        "change": { "text": "組織全体のエージェント利用状況を、行レベルのデータで詳しく分析できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-        "changeNature": "benefit"
+        "who": { "text": "**エージェント ダッシュボードのデータを分析したい管理者**と、エージェントの作成者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "Roadmap に載っていた行単位のメトリクス エクスポートは、GA に進まない方針になりました", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "neutral"
       },
       "action": {
-        "required": "optional",
-        "summary": { "text": "エクスポートは対象テナントで既定オン。制限したい場合は VFAM で制御する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "管理者の管理", "retrievedAt": "2026-12-09T11:50:00Z" }] }
+        "required": "no",
+        "summary": { "text": "この Roadmap 項目の GA を前提にした計画がある場合は見直す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
       },
       "beforeAfter": {
-        "after": { "text": "エージェント ダッシュボードから、**個人識別子を除いた行レベルのエージェント指標と属性**をエクスポートできます。ユーザー単位のやり取りまで把握できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "after": { "text": "2026年12月11日の更新で、行単位のエージェント メトリクスのエクスポートは GA に進まない方針が示されました", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
-          "id": "how-it-works",
-          "heading": "仕組み",
+          "id": "impact",
+          "heading": "影響",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "行レベルのエージェント指標、メタデータ、個人メタデータをエクスポート", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "冒頭", "retrievedAt": "2026-12-09T11:50:00Z" }] },
-            { "text": "オンデマンド生成のスナップショットを、複数の .csv を含む .zip で提供", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "冒頭", "retrievedAt": "2026-12-09T11:50:00Z" }] },
-            { "text": "日単位（過去 28 日）と週単位（最大で過去 6 か月）から選べる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "日ベースのエクスポートと週レベルのエクスポートの主な相違点", "retrievedAt": "2026-12-09T11:50:00Z" }] }
+            { "text": "計画内容は、個人を特定できない形の行単位のエージェント メトリクスと属性のエクスポート", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "2026年12月11日の更新で、GA に進まない方針が示された", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は Worldwide（Standard Multi-Tenant）の Web 向け", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
           ]
         },
         {
-          "id": "how-to-start",
-          "heading": "使い始めるには",
+          "id": "migration",
+          "heading": "代替・移行先",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "エージェント ダッシュボードで「すべてのエージェント」をオンにする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "データのエクスポート方法", "retrievedAt": "2026-12-09T11:50:00Z" }] },
-            { "text": "「データのエクスポート」で日／週単位を選び「CSV にエクスポート」", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "データのエクスポート方法", "retrievedAt": "2026-12-09T11:50:00Z" }] },
-            { "text": "「以前のエクスポート」からダウンロード（生成に最大 30 分）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "データのエクスポート方法", "retrievedAt": "2026-12-09T11:50:00Z" }] }
+            { "text": "Learn に、エージェント ダッシュボードからのデータ エクスポート（プレビュー）の手順が公開されている", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "冒頭", "retrievedAt": "2026-12-13T00:00:00Z" }] },
+            { "text": "エクスポートは .csv を含む .zip で提供され、日レベルと週レベルを選べる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "データのエクスポート方法", "retrievedAt": "2026-12-13T00:00:00Z" }] },
+            { "text": "プレビュー機能は、広範なリリース前に変更される可能性がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "重要", "retrievedAt": "2026-12-13T00:00:00Z" }] }
           ]
         },
         {
-          "id": "prerequisites-limits",
-          "heading": "前提・制限",
+          "id": "action-plan",
+          "heading": "対応の進め方",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "Copilot ライセンス 50 以上、Agent 365 ライセンス 1 以上、有効なエージェントが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "前提条件", "retrievedAt": "2026-12-09T11:50:00Z" }] },
-            { "text": "グループ マネージャーなど、グローバルでないアクセスの利用者は実行不可", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "前提条件", "retrievedAt": "2026-12-09T11:50:00Z" }] }
+            { "text": "利用には 50 以上の Microsoft Copilot ライセンスと Agent 365 ライセンスなどが前提", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "前提条件", "retrievedAt": "2026-12-13T00:00:00Z" }] },
+            { "text": "GA 前提の運用計画がある場合は、プレビュー機能の変更可能性を踏まえて見直す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
           ]
         },
         {
-          "id": "rollout-scope",
-          "heading": "提供範囲",
+          "id": "admin",
+          "heading": "管理者の制御",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "段階は展開中。対象は Worldwide (Standard Multi-Tenant) の Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "管理者は VFAM でテナント・グループ・ユーザー単位に制御（反映に最大 24 時間）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "よく寄せられる質問", "retrievedAt": "2026-12-09T11:50:00Z" }] }
-          ]
-        },
-        {
-          "id": "use-case",
-          "heading": "活用のヒント",
-          "availability": "present",
-          "priority": "detail",
-          "items": [
-            { "text": "導入・リテンションの分析は週単位、直近の監視は日単位が向く", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "日ベースのエクスポートと週レベルのエクスポートの主な相違点", "retrievedAt": "2026-12-09T11:50:00Z" }] },
-            { "text": "まず管理者がエクスポートし、利用の少ないエージェントの洗い出しに使う", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+            { "text": "エクスポートは VFAM の AgentMetricsExport 設定で制御でき、識別可能なエクスポートは既定でオフ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "管理者の管理", "retrievedAt": "2026-12-13T00:00:00Z" }] }
           ]
         }
       ],
@@ -93,16 +82,16 @@
         { "termKey": "agent-dashboard", "term": "エージェント ダッシュボード", "type": "feature", "oneLine": { "text": "Copilot エージェントと Agent 365 の 2 つのビューを持つ、エージェント利用状況のダッシュボード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "エージェント ダッシュボード ビュー", "retrievedAt": "2026-10-21T07:50:00Z" }] } },
         { "termKey": "vfam", "term": "VFAM", "type": "term", "oneLine": { "text": "Microsoft 365 管理センターで Viva 機能へのアクセスを管理する仕組み（Viva 機能アクセス管理）。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "管理者の管理", "retrievedAt": "2026-10-21T07:50:00Z" }] } },
         { "termKey": "deidentified", "term": "匿名化されたエクスポート", "type": "term", "oneLine": { "text": "直接のユーザー識別子が保護された識別子に置き換えられた出力。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "出力をエクスポートする", "retrievedAt": "2026-10-21T07:50:00Z" }] } },
-        { "termKey": "label-rolling-out", "term": "展開中", "type": "label", "oneLine": { "text": "ロードマップ上で、提供の展開が始まっている段階（Rolling out）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-retirement", "term": "廃止・終了", "type": "label", "oneLine": { "text": "Roadmap で、計画された機能が提供されない、または終了することを示す段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
-          "question": "エクスポートは誰が実行できますか？",
-          "answer": { "text": "関連する Learn では、上級リーダーとその代理人、グローバル Viva Insights アナリスト、全体管理者、Viva Insights AI 管理者が対象です。グローバルでないアクセスのユーザーは実行できません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "前提条件", "retrievedAt": "2026-10-21T07:50:00Z" }] }
+          "question": "代わりにエクスポートする方法はありますか？",
+          "answer": { "text": "Learn に、エージェント ダッシュボードからのデータ エクスポート（プレビュー）の手順があります。プレビュー機能は変更される可能性があります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "冒頭", "retrievedAt": "2026-12-13T00:00:00Z" }] }
         },
         {
-          "question": "エクスポートの形式と所要時間は？",
-          "answer": { "text": "関連する Learn では、複数の .csv ファイルを含む .zip で、日単位か週単位を選べます。生成には最大 30 分かかることがあります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "データのエクスポート方法", "retrievedAt": "2026-10-21T07:50:00Z" }] }
+          "question": "エクスポートできるのは誰ですか？",
+          "answer": { "text": "上級リーダーとその代理人、グローバル Viva Insights アナリスト、Microsoft 365 全体管理者、Viva Insights AI 管理者です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/export-agent-data", "locator": "前提条件", "retrievedAt": "2026-12-13T00:00:00Z" }] }
         }
       ],
       "references": {
