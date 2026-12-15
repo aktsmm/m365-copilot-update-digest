@@ -3,21 +3,21 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-4f0ced93bd6b5686",
-      "kind": "rolling-out",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "展開中",
+      "label": "提供開始",
       "title": {
         "ja": "Teams Rooms on Windows の Facilitator が対面会議の AI ノートに対応",
         "subtitleJa": "会議室のコンソールからワンタップで、メモ・決定事項・アクションを残せます",
         "en": "Microsoft Teams: AI-powered notes for in-person meetings with Facilitator in Teams Rooms on Windows"
       },
       "meta": {
-        "publishedJst": "2026-10-22",
+        "publishedJst": "2026-12-15",
         "availability": [],
-        "status": "Rolling out",
+        "status": "Launched",
         "products": ["Microsoft Teams", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["teams", "edge-windows"],
-        "importance": "normal",
+        "importance": "notable",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)", "GCC"],
         "platforms": [],
         "productArea": "Microsoft Teams",
@@ -31,11 +31,11 @@
       "action": {
         "required": "optional",
         "summary": {
-          "text": "管理者は Teams Rooms Pro 管理ポータルで、ルームごとに Facilitator QR コードをオンにする",
+          "text": "管理者は Pro Management ポータルで、ルームごとに [メモを取る] ボタンの表示を設定できる",
           "origin": "learn",
           "assertion": "fact",
           "verification": "verified",
-          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams Rooms での予定外会議のファシリテーター", "retrievedAt": "2026-10-22T05:00:00Z" }]
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "手順 4", "retrievedAt": "2026-12-15T14:30:00Z" }]
         }
       },
       "beforeAfter": {
@@ -48,8 +48,9 @@
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "会議が始まると文字起こしがオンになり、数分後にルームの画面へ要約メモが表示される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "会議エクスペリエンス", "retrievedAt": "2026-10-22T05:00:00Z" }] },
-            { "text": "メモは会話の進行に合わせて自動更新され、会議は録画されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "会議エクスペリエンス / よく寄せられる質問", "retrievedAt": "2026-10-22T05:00:00Z" }] }
+            { "text": "ディスカッション ポイントとアクション アイテムをキャプチャしてメモを取る", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "冒頭", "retrievedAt": "2026-12-15T14:30:00Z" }] },
+            { "text": "話者属性を含む概要とアクション アイテムの AI ノートを作成する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams Rooms のファシリテーター", "retrievedAt": "2026-12-15T14:30:00Z" }] },
+            { "text": "終了時に [ノートの保存] を選ぶと、後で個人のデバイスから参照できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "エクスペリエンス", "retrievedAt": "2026-12-15T14:30:00Z" }] }
           ]
         },
         {
@@ -58,9 +59,9 @@
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "ディスプレイの QR コードを読み取るか、コンソールのホームで Facilitator を押して招待", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "メモを取るためにファシリテーターを招待する", "retrievedAt": "2026-10-22T05:00:00Z" }] },
-            { "text": "管理者はルームの設定で「ファシリテーター QR コード」をオンにする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams Rooms での予定外会議のファシリテーター", "retrievedAt": "2026-10-22T05:00:00Z" }] },
-            { "text": "会議後のメモは Teams 予定表の「要約」→「メモ」から開ける", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "ノートへのアクセス", "retrievedAt": "2026-10-22T05:00:00Z" }] }
+            { "text": "コンソールまたはタッチ ボードのホーム画面で [メモを取る] をタップ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams Rooms のファシリテーター", "retrievedAt": "2026-12-15T14:30:00Z" }] },
+            { "text": "Teams 管理センターで、会議室のリソース アカウントに Facilitator アプリを有効化", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "手順 1", "retrievedAt": "2026-12-15T14:30:00Z" }] },
+            { "text": "会議の文字起こしと、ルーム アカウントの Loop を有効化", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "手順 2、3", "retrievedAt": "2026-12-15T14:30:00Z" }] }
           ]
         },
         {
@@ -69,18 +70,18 @@
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "リソース アカウントに Teams Rooms Pro ライセンスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams Rooms での予定外会議のファシリテーター", "retrievedAt": "2026-10-22T05:00:00Z" }] },
-            { "text": "開始できるのは同じ組織のユーザーで、フェデレーション・外部ユーザーは対象外", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams Rooms のファシリテーター", "retrievedAt": "2026-10-22T05:00:00Z" }] }
+            { "text": "Teams Rooms デバイスのリソース アカウントごとに Teams Rooms Pro ライセンスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "前提条件", "retrievedAt": "2026-12-15T14:30:00Z" }] },
+            { "text": "未保存のノートは、セッション終了後に削除される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "エクスペリエンス", "retrievedAt": "2026-12-15T14:30:00Z" }] }
           ]
         },
         {
-          "id": "rollout-scope",
-          "heading": "提供範囲",
+          "id": "related-features",
+          "heading": "関連する機能",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "提供範囲は Worldwide (Standard Multi-Tenant) と GCC", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "Learn では Windows が先行で、Android の Teams Rooms は後日の予定と案内", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "よく寄せられる質問", "retrievedAt": "2026-10-22T05:00:00Z" }] }
+            { "text": "スケジュール済み会議では Teams の Facilitator が自動でメモを取り、室内の参加者は閲覧のみ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams のスケジュール済み会議のファシリテーター", "retrievedAt": "2026-12-15T14:30:00Z" }] },
+            { "text": "Windows と Android の Teams Rooms の両方で Facilitator を利用できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "よく寄せられる質問", "retrievedAt": "2026-12-15T14:30:00Z" }] }
           ]
         },
         {
@@ -89,29 +90,29 @@
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "予定外・アドホック・1:1・グループの対面ディスカッションで AI ノートを作成できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams Rooms のファシリテーター", "retrievedAt": "2026-10-22T05:00:00Z" }] },
-            { "text": "QR コードをスキャンした人だけが発言者として特定され、他の参加者は「発表者 1」などと表示される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams Rooms のファシリテーター", "retrievedAt": "2026-10-22T05:00:00Z" }] }
+            { "text": "会議後は Teams の会議チャットの [要約] → [メモ] で AI ノートと文字起こしを確認できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "ノートへのアクセス", "retrievedAt": "2026-12-15T14:30:00Z" }] },
+            { "text": "会議室のマイクをミュートすると、内容はキャプチャされない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "よく寄せられる質問", "retrievedAt": "2026-12-15T14:30:00Z" }] }
           ]
         }
       ],
       "glossary": [
-        { "termKey": "facilitator", "term": "Facilitator", "type": "feature", "oneLine": { "text": "会議中の会話をメモし、要約やアクション項目を作る AI 搭載エージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams のファシリテーター", "retrievedAt": "2026-10-22T05:00:00Z" }] } },
-        { "termKey": "teams-rooms", "term": "Teams Rooms", "type": "product", "oneLine": { "text": "会議室のコンソールやディスプレイから Teams 会議を行うためのデバイス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams Rooms のファシリテーター", "retrievedAt": "2026-10-22T05:00:00Z" }] } },
-        { "termKey": "rooms-pro", "term": "Teams Rooms Pro ライセンス", "type": "term", "oneLine": { "text": "Facilitator を使うルームのリソース アカウントに割り当てるライセンス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams Rooms での予定外会議のファシリテーター", "retrievedAt": "2026-10-22T05:00:00Z" }] } },
-        { "termKey": "label-rolling-out", "term": "展開中（Rolling out）", "type": "label", "oneLine": { "text": "ロードマップ上で、提供の展開が進んでいる段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "facilitator", "term": "Facilitator", "type": "feature", "oneLine": { "text": "Teams の AI 搭載エージェント。会議中の会話を自動でメモし、重要なハイライトを提供する。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "Teams のスケジュール済み会議のファシリテーター", "retrievedAt": "2026-12-15T14:30:00Z" }] } },
+        { "termKey": "teams-rooms", "term": "Teams Rooms", "type": "product", "oneLine": { "text": "会議室に設置して Teams 会議に使うデバイス。Windows 版と Android 版がある。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "よく寄せられる質問", "retrievedAt": "2026-12-15T14:30:00Z" }] } },
+        { "termKey": "rooms-pro", "term": "Teams Rooms Pro ライセンス", "type": "term", "oneLine": { "text": "Facilitator を使うルームのリソース アカウントごとに割り当てるライセンス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "前提条件", "retrievedAt": "2026-12-15T14:30:00Z" }] } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
           "question": "Facilitator は会議を録画しますか？",
-          "answer": { "text": "いいえ。会議中の文字起こしだけを有効にし、録画はしません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "よく寄せられる質問", "retrievedAt": "2026-10-22T05:00:00Z" }] }
+          "answer": { "text": "いいえ。Facilitator は会議中の文字起こしだけを有効にし、会議は記録されません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "よく寄せられる質問", "retrievedAt": "2026-12-15T14:30:00Z" }] }
         },
         {
-          "question": "ディスカッション中に止めたいときは？",
-          "answer": { "text": "ルームのマイクをミュートするか、名簿で Facilitator をタップして削除できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "よく寄せられる質問", "retrievedAt": "2026-10-22T05:00:00Z" }] }
+          "question": "ノートで発言者は識別されますか？",
+          "answer": { "text": "プロファイルを登録していて、セッション開始時に名前を追加した参加者のみが識別され、属性が付きます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "よく寄せられる質問", "retrievedAt": "2026-12-15T14:30:00Z" }] }
         },
         {
-          "question": "Android の Teams Rooms でも使えますか？",
-          "answer": { "text": "Learn では、Windows が先行し、Android は後日リリースの予定と案内されています。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "よく寄せられる質問", "retrievedAt": "2026-10-22T05:00:00Z" }] }
+          "question": "ノートはどこに保存されますか？",
+          "answer": { "text": "テナントの SharePoint Embedded ストレージに Loop ファイルとして保存され、会議のトランスクリプト データとして扱われます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/rooms/facilitator-teams-rooms", "locator": "手順 3", "retrievedAt": "2026-12-15T14:30:00Z" }] }
         }
       ],
       "references": {
