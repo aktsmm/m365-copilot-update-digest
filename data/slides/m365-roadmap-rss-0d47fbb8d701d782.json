@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-0d47fbb8d701d782",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "SharePoint と OneDrive の Copilot で AI モデルと推論の強度を選択可能に（開発中）",
+        "subtitleJa": "Copilot Credits を有効にした組織で、モデルと Light〜Max の強度を選べます",
+        "en": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft 365 Copilot", "OneDrive", "SharePoint"],
+        "categories": ["sharepoint"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "Copilot Credits を有効にした組織で、**SharePoint / OneDrive の Copilot を使う人**と管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "用途に合わせて AI モデルと推論の強度（Light〜Max）を選べる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため対応は不要。Copilot Credits の運用方針は事前に確認しておくとよい", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+      },
+      "beforeAfter": {
+        "before": { "text": "SharePoint の Copilot は Microsoft が管理する OpenAI の推論モデルで動作し、ユーザーがモデルを設定する必要はありません", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locator": "モデル", "retrievedAt": "2026-12-15T21:05:00Z" }] },
+        "after": { "text": "Copilot Credits を有効にした組織のユーザーは、モデルを選び、推論の強度を Light から Max まで設定できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "提供範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "SharePoint と OneDrive の Copilot でモデルと推論の強度を選択", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "推論の強度は Light から Max まで設定可能", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は Web 版、Worldwide（Standard Multi-Tenant）", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象は Copilot Credits を有効にしている組織のユーザー", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "既定の Auto は Microsoft Copilot に含まれる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "特定のモデルを選ぶと、そのチャットでは Copilot Credits を消費", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "事前に確認したいこと",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "SharePoint の Copilot は、日常の生産性向上は Microsoft Copilot ライセンスに含まれ、高度な作業は Copilot Credits を消費する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locator": "ライセンスと Copilot Credits", "retrievedAt": "2026-12-15T21:05:00Z" }] },
+            { "text": "管理者は Microsoft 365 管理センターのコスト管理で支出管理と使用量の監視ができる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/usage-based-billing-overview-copilot-credits", "locator": "冒頭", "retrievedAt": "2026-12-15T21:05:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-credits", "term": "Copilot Credits", "type": "product", "oneLine": { "text": "使用量課金に対応する Microsoft サービスで共通して使われる、利用量の単位。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/usage-based-billing-overview-copilot-credits", "locator": "Copilot Credits について", "retrievedAt": "2026-12-15T21:05:00Z" }] } },
+        { "termKey": "auto", "term": "Auto", "type": "feature", "oneLine": { "text": "既定で使われる選択肢で、Microsoft Copilot に含まれます。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "Microsoft 365 ロードマップ上で、機能がまだ開発段階にあることを示す状態。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップは開発中の段階で、提供時期の月は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "現在の SharePoint の Copilot のモデルは何ですか？",
+          "answer": { "text": "Microsoft が管理する OpenAI の推論モデルで動作し、新しいモデルの採用に応じて変わる場合があります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locator": "モデル", "retrievedAt": "2026-12-15T21:05:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582729",
+        "learn": [
+          { "title": "Copilot in SharePoint の使用を開始する", "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locale": "ja-jp" },
+          { "title": "Copilot Credits の使用量課金とコスト管理", "url": "https://learn.microsoft.com/ja-jp/copilot/plan/usage-based-billing-overview-copilot-credits", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
