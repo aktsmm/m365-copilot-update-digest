@@ -3,22 +3,22 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-40e22e7c178e6e47",
-      "kind": "ga",
+      "kind": "in-development",
       "kindSource": "ring",
-      "label": "提供開始",
+      "label": "開発中",
       "title": {
-        "ja": "Agent 365 Business Analytics エクスペリエンスの提供開始",
-        "subtitleJa": "AI の支出・利用状況・価値を一か所で確認できます",
+        "ja": "Agent 365 の Business Analytics で AI の支出と価値を可視化（開発中）",
+        "subtitleJa": "AI のコスト・利用状況・価値を一か所で確認できます",
         "en": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience"
       },
       "meta": {
-        "publishedJst": "2026-12-05",
+        "publishedJst": "2026-12-15",
         "availability": [],
-        "status": "Launched",
-        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)", "Microsoft Viva"],
         "categories": ["agents", "viva"],
-        "importance": "high",
-        "cloudInstances": ["Worldwide (Standard Multi-Tenant)", "GCC", "GCC High", "DoD"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)", "GCC"],
         "platforms": ["Web"],
         "productArea": "Microsoft 365 Copilot",
         "sourceName": "Microsoft 365 Roadmap"
@@ -37,8 +37,8 @@
       },
       "panels": [
         {
-          "id": "how-it-works",
-          "heading": "仕組み",
+          "id": "scope",
+          "heading": "開発中の範囲",
           "availability": "present",
           "priority": "core",
           "items": [
@@ -48,44 +48,24 @@
           ]
         },
         {
-          "id": "how-to-start",
-          "heading": "使い始めるには",
+          "id": "constraints",
+          "heading": "制約・注意",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "テナントに Copilot ライセンスが 50 以上割り当てられていること", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "前提条件", "retrievedAt": "2026-12-05T09:55:00Z" }] },
-            { "text": "管理者がアクセス管理ページで閲覧権限を割り当てる（Viva Insights のロールを継承）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "前提条件", "retrievedAt": "2026-12-05T09:55:00Z" }] },
-            { "text": "使用量ベースの指標を見るには、管理センターで課金の有効化が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "前提条件", "retrievedAt": "2026-12-05T09:55:00Z" }] }
+            { "text": "現在は開発中で、提供時期や内容は今後変わる可能性がある", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Learn では Frontier プレビュー プログラムの機能として案内されている", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "重要", "retrievedAt": "2026-12-15T20:58:00Z" }] },
+            { "text": "テナントに Copilot ライセンスが 50 以上割り当てられている必要がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "前提条件", "retrievedAt": "2026-12-15T20:58:00Z" }] }
           ]
         },
         {
-          "id": "prerequisites-limits",
-          "heading": "前提・制限",
+          "id": "prepare",
+          "heading": "準備しておくこと",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "最小グループ サイズ未満の集計は表示されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "前提条件", "retrievedAt": "2026-12-05T09:55:00Z" }] },
-            { "text": "コスト・予算の分析情報は、ロールでコンサンプション インサイトがオンの場合のみ表示", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "前提条件", "retrievedAt": "2026-12-05T09:55:00Z" }] }
-          ]
-        },
-        {
-          "id": "related-features",
-          "heading": "コスト & 予測ページ",
-          "availability": "present",
-          "priority": "detail",
-          "items": [
-            { "text": "コスト要因、推移、予測、支出上限の状況を確認できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/a365-business-analytics/cost-forecast", "locator": "Cost & forecast", "retrievedAt": "2026-12-05T09:55:00Z" }] },
-            { "text": "予測は最近の使用量に基づく推定で、将来のコストを保証するものではない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/a365-business-analytics/cost-forecast", "locator": "Data and forecast considerations", "retrievedAt": "2026-12-05T09:55:00Z" }] }
-          ]
-        },
-        {
-          "id": "use-case",
-          "heading": "活用のヒント",
-          "availability": "present",
-          "priority": "detail",
-          "items": [
-            { "text": "コストの大きな割合を占めるサービス・ユース ケース・モデルを特定できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "主な利点", "retrievedAt": "2026-12-05T09:55:00Z" }] },
-            { "text": "まず管理者が権限と課金設定を整え、リーダー層に概要ページを共有する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+            { "text": "支出ポリシーを設定し、管理センターで課金を有効にする（使用量ベースの指標用）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "前提条件", "retrievedAt": "2026-12-15T20:58:00Z" }] },
+            { "text": "管理者がアクセス管理ページで閲覧権限を割り当てる（Viva Insights のロールを継承）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "前提条件", "retrievedAt": "2026-12-15T20:58:00Z" }] }
           ]
         }
       ],
@@ -93,16 +73,12 @@
         { "termKey": "business-analytics", "term": "Business Analytics", "type": "feature", "oneLine": { "text": "組織の Microsoft AI サービスのコストと使用状況を一か所で表示・追跡する専用アプリ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "概要", "retrievedAt": "2026-12-05T09:55:00Z" }] } },
         { "termKey": "usage-based", "term": "使用量ベースのサービス", "type": "term", "oneLine": { "text": "エージェントや GitHub Copilot など、利用量に応じて課金される AI サービス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "概要", "retrievedAt": "2026-12-05T09:55:00Z" }] } },
         { "termKey": "spending-policy", "term": "支出ポリシー", "type": "term", "oneLine": { "text": "使用量ベースのサービスの支出を制御するポリシー。コストの分析情報の取得に設定が必要。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "前提条件", "retrievedAt": "2026-12-05T09:55:00Z" }] } },
-        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-indev", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている提供前の段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
           "question": "誰がこのアプリを見られますか？",
           "answer": { "text": "組織の上位 3 階層と全体管理者はテナント レベルで閲覧できます。最小グループ サイズを満たすチームのマネージャーは自組織の分析情報を閲覧できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locator": "前提条件", "retrievedAt": "2026-12-05T09:55:00Z" }] }
-        },
-        {
-          "question": "Copilot のユーザー ライセンス費用もコストに含まれますか？",
-          "answer": { "text": "コスト & 予測ページは使用量ベースの課金が対象で、ユーザー サブスクリプション ライセンス費用は含まれません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/a365-business-analytics/cost-forecast", "locator": "Note", "retrievedAt": "2026-12-05T09:55:00Z" }] }
         },
         {
           "question": "サードパーティのエージェントのデータも見られますか？",
@@ -112,8 +88,7 @@
       "references": {
         "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=577548",
         "learn": [
-          { "title": "Agent 365 Business Analytics の概要", "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locale": "ja-jp" },
-          { "title": "Agent 365 Business Analytics Cost & forecast page", "url": "https://learn.microsoft.com/en-us/a365-business-analytics/cost-forecast", "locale": "en-us" }
+          { "title": "Agent 365 Business Analytics の概要", "url": "https://learn.microsoft.com/ja-jp/a365-business-analytics/introduction", "locale": "ja-jp" }
         ]
       },
       "render": { "continuationRequired": false }
