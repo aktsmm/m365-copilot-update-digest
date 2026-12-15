@@ -3,21 +3,21 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-009336dd54a760c0",
-      "kind": "rolling-out",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "展開中",
+      "label": "提供開始",
       "title": {
-        "ja": "Planner エージェントで AI によるステータス レポートを作成（展開中）",
-        "subtitleJa": "プランのデータから、関係者向けの報告を数分で作れるようになります",
+        "ja": "Planner エージェントで AI によるステータス レポートを作成",
+        "subtitleJa": "プランのデータから、関係者向けの報告を数分で作れます",
         "en": "Planner: AI-generated Status Reports in Planner Agent"
       },
       "meta": {
-        "publishedJst": "2026-11-07",
+        "publishedJst": "2026-12-15",
         "availability": [],
-        "status": "Rolling out",
+        "status": "Launched",
         "products": ["Planner", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["agents", "office-apps"],
-        "importance": "normal",
+        "importance": "notable",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": ["Desktop", "Web"],
         "productArea": "Planner",
@@ -69,13 +69,13 @@
           ]
         },
         {
-          "id": "rollout-scope",
-          "heading": "提供範囲",
+          "id": "related-features",
+          "heading": "他の機能への影響",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "ロードマップ上は展開中で、Worldwide（標準マルチテナント）の Desktop と Web が対象", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "設定の反映に最大 1 時間かかることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "アクセスを管理する", "retrievedAt": "2026-11-07T08:00:00Z" }] }
+            { "text": "Planner エージェントをオフにすると、Facilitator の文書作成スキルも無効になる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "アクセスを管理する（注）", "retrievedAt": "2026-12-15T14:00:00Z" }] },
+            { "text": "設定の反映に最大 1 時間かかることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "アクセスを管理する", "retrievedAt": "2026-12-15T14:00:00Z" }] }
           ]
         },
         {
@@ -92,7 +92,7 @@
         { "termKey": "planner-agent", "term": "Planner エージェント", "type": "feature", "oneLine": { "text": "チームの計画の作成とタスクの実行を自動化するエージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "概要", "retrievedAt": "2026-10-14T22:10:00Z" }] } },
         { "termKey": "status-report", "term": "ステータス レポート", "type": "term", "oneLine": { "text": "プランの状況・進捗・リスク・次の予定をまとめた報告。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
         { "termKey": "security-group", "term": "セキュリティ グループ", "type": "term", "oneLine": { "text": "Microsoft Entra ID のグループ。入れ子のメンバーも対象になる。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "アクセスを管理する", "retrievedAt": "2026-10-14T22:10:00Z" }] } },
-        { "termKey": "label-rolling-out", "term": "展開中", "type": "label", "oneLine": { "text": "ロードマップ上で、提供の展開が進められている段階（Rolling out）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         { "question": "Loop を無効にしている組織ではどうなりますか？", "answer": { "text": "[レポート] タブは表示されますが、レポートを開いたり生成したりできません。Conditional Access などのポリシーで Loop がブロックされた場合も同様です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/understand-how-disabling-loop-affects-planner", "locator": "Planner エージェントの状態レポート", "retrievedAt": "2026-11-07T08:00:00Z" }] } },
