@@ -502,6 +502,10 @@ function knownJapaneseRoadmapSummary(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/microsoft copilot \(microsoft 365\): create and update crm records from sales agent/.test(text)) {
+    return "営業担当者は Sales Agent の会話から離れることなく、自然言語で CRM レコードの作成、更新、削除ができます。";
+  }
+
   if (/empower erp users with microsoft 365 copilot chat, combining erp and workplace intelligence for fast decisions/.test(text)) {
     return "Microsoft 365 Copilot Chat が Dynamics 365 Finance and Operations に組み込まれます。ユーザーは自然言語で質問し、ERP データの把握や操作に役立てることができます。";
   }

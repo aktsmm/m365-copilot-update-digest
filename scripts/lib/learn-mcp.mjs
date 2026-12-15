@@ -16,6 +16,13 @@ const COMMON_WORDS = new Set([
   "the", "and", "for", "new", "app", "web", "are", "can", "now", "use", "how",
 ]);
 
+function sourceDocumentKey(url) {
+  return urlKey(url).replace(
+    /^learn\.microsoft\.com\/microsoft-365\/copilot\/release-notes$/i,
+    "learn.microsoft.com/copilot/improve/release-notes",
+  );
+}
+
 export function featureTerms(event) {
   const feature = (event.titleEn || event.title).split(":").slice(-1)[0]
     .replace(/\[[^\]]*\]/g, "");
@@ -104,7 +111,7 @@ export async function findByRoadmapId(event, { search, fetchArticle, maxFetches 
   const title = event.titleEn || event.title;
   const feature = title.includes(":") ? title.slice(title.indexOf(":") + 1).trim() : title;
   const queries = [`Roadmap ID ${id} what's new release ${documentationProduct(event)}`.trim(), `${feature} ${id}`];
-  const source = new Set([event.url, event.publicationUrl].filter(Boolean).map(urlKey));
+  const source = new Set([event.url, event.publicationUrl].filter(Boolean).map(sourceDocumentKey));
   const checked = new Set();
   let fetches = 0;
   const adopt = (result, url) => [{
@@ -121,7 +128,7 @@ export async function findByRoadmapId(event, { search, fetchArticle, maxFetches 
       const url = documentUrl(result.contentUrl);
       if (!url || new URL(url).hostname !== "learn.microsoft.com" ||
         isSupplementaryDocument({ ...result, url }) ||
-        source.has(urlKey(url)) || !matchesProduct(event, { ...result, url })) {
+        source.has(sourceDocumentKey(url)) || !matchesProduct(event, { ...result, url })) {
         continue;
       }
       eligible.push({ result, url });
@@ -158,12 +165,12 @@ export async function findByExactTitle(event, { search }) {
   const title = featureTitle(event);
   if (title.length < 25 || title.split(/\s+/).filter(Boolean).length < 4) return [];
   const needle = plainTitle(title);
-  const source = new Set([event.url, event.publicationUrl].filter(Boolean).map(urlKey));
+  const source = new Set([event.url, event.publicationUrl].filter(Boolean).map(sourceDocumentKey));
   // 同じページの断片が複数返るので、先頭の断片に機能名が無くても後ろの断片を見る
   for (const result of await search(`"${title}"`)) {
     const url = documentUrl(result.contentUrl);
     if (!url || new URL(url).hostname !== "learn.microsoft.com" ||
-      isSupplementaryDocument({ ...result, url }) || source.has(urlKey(url))) {
+      isSupplementaryDocument({ ...result, url }) || source.has(sourceDocumentKey(url))) {
       continue;
     }
     if (plainTitle(result.content).includes(needle)) {
@@ -228,16 +235,16 @@ export async function createLearnLookup() {
           throw new Error("Learn MCP search response has no results array");
         }
         const candidates = [];
-        const seen = new Set([event.url, event.publicationUrl].filter(Boolean).map(urlKey));
+        const seen = new Set([event.url, event.publicationUrl].filter(Boolean).map(sourceDocumentKey));
         for (const result of payload.results) {
           const url = documentUrl(result.contentUrl);
           if (!url || new URL(url).hostname !== "learn.microsoft.com" ||
             isSupplementaryDocument({ ...result, url }) ||
-            seen.has(urlKey(url)) || !matchesProduct(event, { ...result, url }) ||
+            seen.has(sourceDocumentKey(url)) || !matchesProduct(event, { ...result, url }) ||
             !matchesFeature(terms, result.content || "")) {
             continue;
           }
-          seen.add(urlKey(url));
+          seen.add(sourceDocumentKey(url));
           candidates.push({ ...result, url });
         }
         const titleScore = (candidate) => terms.filter((term) =>
