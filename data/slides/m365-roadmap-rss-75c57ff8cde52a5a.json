@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-75c57ff8cde52a5a",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Sales エージェントから CRM レコードを作成・更新できるように（開発中）",
+        "subtitleJa": "会話の中で、CRM レコードの作成・更新・削除を自然言語で依頼できます",
+        "en": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Sales エージェントで CRM を使う営業担当者**と、その CRM 管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "別のアプリに切り替えず、会話の中で CRM データを最新に保てる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため、現時点で必要な対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "営業担当者は Sales エージェントで、自然言語の依頼により**新しい CRM レコードの作成、既存情報の更新、不要なレコードの削除**ができます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "自然言語の依頼で、CRM レコードを作成・更新・削除できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象プラットフォームは Web、提供範囲は Worldwide (Standard Multi-Tenant)", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "現在の Sales エージェントは、商談のメモ追加と商談フィールドの更新に対応", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "CRM を更新する", "retrievedAt": "2026-12-15T14:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "開発中の機能のため、内容や時期は変更される可能性がある", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "現行の更新は、保存前に必ずユーザーの確認が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "商談を更新する", "retrievedAt": "2026-12-15T14:50:00Z" }] },
+            { "text": "ロードマップには提供開始の月が示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "今のうちに確認すること",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Sales エージェントの利用には Microsoft Copilot ライセンスと Dynamics 365 Sales または Salesforce へのアクセスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "ライセンス オプション", "retrievedAt": "2026-12-15T14:50:00Z" }] },
+            { "text": "管理者は、Sales エージェントがアクセスする CRM エンティティを設定できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "トラブルシューティング", "retrievedAt": "2026-12-15T14:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "ロードマップを追い、提供開始時に CRM 側の権限と運用ルールを確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "sales-agent", "term": "Sales エージェント", "type": "feature", "oneLine": { "text": "CRM データと Microsoft 365 のデータを使い、自然言語で営業を支援する Microsoft Copilot のエージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "冒頭", "retrievedAt": "2026-12-15T14:50:00Z" }] } },
+        { "termKey": "crm", "term": "CRM", "type": "term", "oneLine": { "text": "顧客や商談の情報を管理するシステム。Sales エージェントは Dynamics 365 Sales や Salesforce に接続する。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/functional-overview", "locator": "冒頭", "retrievedAt": "2026-12-15T14:50:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、まだ提供が始まっていない開発段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "今の Sales エージェントでは CRM を更新できますか？",
+          "answer": { "text": "はい。商談へのメモ追加と、商談の一部フィールドの更新に対応しており、保存前に確認が求められます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "CRM を更新する", "retrievedAt": "2026-12-15T14:50:00Z" }] }
+        },
+        {
+          "question": "利用に Microsoft Copilot ライセンスは必須ですか？",
+          "answer": { "text": "Microsoft 365 Graph のデータも使うには Microsoft Copilot ライセンスが必要です。Dynamics 365 Sales Enterprise または Premium なら、ライセンスなしで CRM データのみ利用できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locator": "ライセンス オプション", "retrievedAt": "2026-12-15T14:50:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=579900",
+        "learn": [
+          { "title": "Microsoft 365 Copilot で Sales エージェントを使用する", "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/use-sales-chat", "locale": "ja-jp" },
+          { "title": "販売エージェントの機能概要", "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/functional-overview", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
