@@ -3,37 +3,37 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-40671db91feb74ab",
-      "kind": "rolling-out",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "展開中",
+      "label": "提供開始",
       "title": {
-        "ja": "政府クラウド向けに PowerPoint の Copilot を展開中",
-        "subtitleJa": "会話でスライドの生成・編集・デザイン調整ができる機能が GCC に展開されています",
+        "ja": "PowerPoint の Copilot が政府機関向けクラウド（GCC）で提供開始",
+        "subtitleJa": "会話だけでスライドの作成・編集・デザイン調整ができます",
         "en": "Microsoft Copilot (Microsoft 365): Copilot in PowerPoint for Government clouds"
       },
       "meta": {
-        "publishedJst": "2026-10-20",
+        "publishedJst": "2026-12-15",
         "availability": [],
-        "status": "Rolling out",
+        "status": "Launched",
         "products": ["Microsoft Copilot (Microsoft 365)", "PowerPoint"],
         "categories": ["office-apps"],
-        "importance": "normal",
+        "importance": "notable",
         "cloudInstances": ["GCC"],
         "platforms": ["Desktop", "Web"],
         "productArea": "Microsoft 365 Copilot",
         "sourceName": "Microsoft 365 Roadmap"
       },
       "audience": {
-        "who": { "text": "**GCC 環境で PowerPoint を使う作成者**と、Microsoft Copilot を管理する管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-        "change": { "text": "プレゼンの新規作成や既存資料の編集を、会話で Copilot に任せられる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "who": { "text": "**GCC テナントで PowerPoint を使う作成者**と、その管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "自然な会話で、スライドの生成・更新・レイアウト改善・デザイン調整ができる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
         "changeNature": "benefit"
       },
       "action": {
         "required": "optional",
-        "summary": { "text": "展開は段階的。政府クラウドでは機能の導入時期が商用環境と異なることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/gov-overview", "locator": "米国政府クラウド環境での Microsoft Copilot", "retrievedAt": "2026-10-18T20:40:00Z" }] }
+        "summary": { "text": "GCC では Web グラウンディングは既定で無効。必要なら管理者が設定を確認する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot", "locator": "機能の可用性 脚注 1", "retrievedAt": "2026-12-15T14:00:00Z" }] }
       },
       "beforeAfter": {
-        "after": { "text": "PowerPoint 内で**自然な会話**により、スライドの生成、内容の更新、レイアウトの改善、デザインの調整ができます。新規作成にも既存プレゼンの編集にも使えます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "after": { "text": "PowerPoint の中で Copilot と会話し、**新規作成も既存資料の改善も**書式を保ったまま進められます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
@@ -42,8 +42,9 @@
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "PowerPoint 内の自然な会話で、新規作成も既存プレゼンの編集もできる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "スライド生成・内容更新・レイアウト改善・デザイン調整を Copilot に依頼", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "新規プレゼンも既存資料も、Copilot への依頼で作成・編集できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "スライド生成、内容更新、レイアウト改善、デザインの仕上げを依頼できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Copilot は GCC のテナント内で動作し、プロンプトや応答は政府機関のクラウドにとどまる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/gov-overview", "locator": "米国政府クラウド環境での Microsoft Copilot", "retrievedAt": "2026-12-15T14:00:00Z" }] }
           ]
         },
         {
@@ -52,8 +53,8 @@
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "Office アプリの Copilot Chat は Microsoft 365 Copilot (Basic) と (Premium) のユーザーが利用できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot", "locator": "機能の可用性 脚注 6", "retrievedAt": "2026-10-21T06:50:00Z" }] },
-            { "text": "Microsoft Copilot は GCC・GCC High・DoD で利用でき、政府クラウド テナント内で動作する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/gov-overview", "locator": "米国政府クラウド環境での Microsoft Copilot", "retrievedAt": "2026-10-21T06:50:00Z" }] }
+            { "text": "対象は Desktop と Web 版の PowerPoint", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Microsoft Copilot の Premium 機能には Microsoft 365 Copilot ライセンスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot", "locator": "機能の可用性 脚注 2", "retrievedAt": "2026-12-15T14:00:00Z" }] }
           ]
         },
         {
@@ -62,17 +63,17 @@
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "「Copilot で編集」（Word・Excel・PowerPoint・OneNote）は GCC で現在利用できない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot", "locator": "機能の可用性", "retrievedAt": "2026-10-21T06:50:00Z" }] }
+            { "text": "政府機関向けクラウドでは機能の提供時期が商用環境より遅れることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/gov-overview", "locator": "Microsoft 365 と米国政府のクラウド環境の違い", "retrievedAt": "2026-12-15T14:00:00Z" }] },
+            { "text": "GCC では Web グラウンディングが既定で有効になっていない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot", "locator": "機能の可用性 脚注 1", "retrievedAt": "2026-12-15T14:00:00Z" }] }
           ]
         },
         {
-          "id": "rollout-scope",
-          "heading": "提供範囲",
+          "id": "related-features",
+          "heading": "関連する機能",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "対象クラウドは GCC。プラットフォームはデスクトップと Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "政府クラウドでは、Copilot 機能が商用環境と異なる時期に導入される場合がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/gov-overview", "locator": "米国政府クラウド環境での Microsoft Copilot", "retrievedAt": "2026-10-21T06:50:00Z" }] }
+            { "text": "Word・Excel・PowerPoint の Copilot Chat は GCC でも利用可能（脚注の条件あり）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot", "locator": "機能の可用性 脚注 5", "retrievedAt": "2026-12-15T14:00:00Z" }] }
           ]
         },
         {
@@ -81,34 +82,30 @@
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "自分のテナントで表示されるか確認し、メッセージ センターで展開状況を把握する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+            { "text": "まず既存資料の見直しや構成案づくりで試し、書式が保たれるか確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
           ]
         }
       ],
       "glossary": [
-        { "termKey": "gcc", "term": "GCC", "type": "term", "oneLine": { "text": "Government Community Cloud。米国のデータ所在地と政府連携コンプライアンスを備えた専用環境。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/gov-overview", "locator": "Microsoft 米国政府クラウド環境の概要", "retrievedAt": "2026-10-18T20:40:00Z" }] } },
-        { "termKey": "gcc-high", "term": "GCC High", "type": "term", "oneLine": { "text": "管理された非機密情報（CUI）を扱う米国国防機関や請負業者向けの、より分離された環境。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/gov-overview", "locator": "Microsoft 米国政府クラウド環境の概要", "retrievedAt": "2026-10-18T20:40:00Z" }] } },
-        { "termKey": "copilot-in-powerpoint", "term": "Copilot in PowerPoint", "type": "feature", "oneLine": { "text": "PowerPoint 内の会話で、スライドの生成・編集・デザイン調整を行う Copilot の機能。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
-        { "termKey": "label-rolling-out", "term": "展開中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能の展開が始まっている段階（Rolling out）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "gcc", "term": "GCC", "type": "term", "oneLine": { "text": "米国のデータ所在地と政府連携コンプライアンスを備えた、専用のクラウド環境。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/gov-overview", "locator": "Microsoft 米国政府クラウド環境の概要", "retrievedAt": "2026-12-15T14:00:00Z" }] } },
+        { "termKey": "web-grounding", "term": "Web グラウンディング", "type": "feature", "oneLine": { "text": "Web のデータを参照して回答を裏付ける機能。政府機関向けクラウドでは既定で無効。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot", "locator": "機能の可用性 脚注 1", "retrievedAt": "2026-12-15T14:00:00Z" }] } },
+        { "termKey": "copilot-in-powerpoint", "term": "PowerPoint の Copilot", "type": "feature", "oneLine": { "text": "会話でプレゼンの作成・編集・デザイン調整を行える機能。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
-          "question": "GCC では今すぐ PowerPoint で Copilot を使えませんか？",
-          "answer": { "text": "PowerPoint の Copilot Chat は GCC で利用できます。今回の更新は、会話による作成・編集の機能を GCC に展開するものです。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot", "locator": "機能の可用性", "retrievedAt": "2026-10-18T20:40:00Z" }] }
+          "question": "GCC では Copilot の機能は商用環境と同時に使えますか？",
+          "answer": { "text": "必ずしも同時ではありません。政府機関向けクラウドでは、リリース時期が通常は商用環境より遅れます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/plan/gov-overview", "locator": "Microsoft 365 と米国政府のクラウド環境の違い", "retrievedAt": "2026-12-15T14:00:00Z" }] }
         },
         {
           "question": "GCC High や DoD でも使えますか？",
-          "answer": { "text": "ロードマップ上の対象クラウドは GCC のみで、他の環境への提供はこのエントリでは示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
-        },
-        {
-          "question": "商用環境と同じ時期に提供されますか？",
-          "answer": { "text": "政府クラウドでは、主権クラウドの要件により、Copilot 機能が商用環境と異なる時期に導入される場合があります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/gov-overview", "locator": "米国政府クラウド環境での Microsoft Copilot", "retrievedAt": "2026-10-18T20:40:00Z" }] }
+          "answer": { "text": "今回のロードマップ項目の提供範囲は GCC です。GCC High / DoD の提供は、別途ロードマップで確認が必要です。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
         }
       ],
       "references": {
         "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=561322",
         "learn": [
-          { "title": "米国政府クラウド環境と Microsoft Copilot", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/gov-overview", "locale": "ja-jp" },
+          { "title": "Microsoft 米国政府クラウド環境を理解する", "url": "https://learn.microsoft.com/ja-jp/copilot/plan/gov-overview", "locale": "ja-jp" },
           { "title": "Microsoft Copilot のサービスの説明（機能の可用性）", "url": "https://learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot", "locale": "ja-jp" }
         ]
       },
