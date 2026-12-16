@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-adcb6146c05d3e78",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "Copilot Analytics: リーダー向けオンボーディング メールを追加",
+        "subtitleJa": "Viva Insights の Copilot ダッシュボードの利用開始を、メールで後押しします",
+        "en": "Copilot Analytics - Onboarding emails for Leaders [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Viva Insights"],
+        "categories": ["viva"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "Copilot ダッシュボードを使う**組織のリーダー**と、Viva Insights の管理者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "Q2 / Copilot ダッシュボードへの自動アクセスの決定方法", "retrievedAt": "2026-12-16T14:45:00Z" }] },
+        "change": { "text": "リーダーの役割に合わせたメールで、Copilot ダッシュボードの存在に気づきやすくなる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "必須の対応はなし。ダッシュボードのアクセス設定は管理者が確認できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "Entra ID データの使用", "retrievedAt": "2026-12-16T14:45:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "リーダー向けに、役割に合わせた**自動のオンボーディング メール**が届き、Viva Insights の Copilot ダッシュボードを見つけやすくなります", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "今回の変更の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象機能: Copilot Analytics（Web）のオンボーディング メール", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "宛先はリーダー。役割に合わせて自動で送られる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "目的は、Viva Insights の Copilot ダッシュボードの発見を促すこと", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "ダッシュボードは組織のリーダー、技術の意思決定者、マネージャー向け", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "Q2", "retrievedAt": "2026-12-16T14:45:00Z" }] },
+            { "text": "Microsoft 365 全体管理者は、ダッシュボードへのアクセスをいつでも無効にできる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "Entra ID データの使用", "retrievedAt": "2026-12-16T14:45:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-dashboard", "term": "Copilot ダッシュボード", "type": "feature", "oneLine": { "text": "Viva Insights で、Copilot の準備、導入、影響、センチメントの指標を確認できるダッシュボード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "冒頭", "retrievedAt": "2026-12-16T14:45:00Z" }] } },
+        { "termKey": "viva-insights", "term": "Viva Insights", "type": "product", "oneLine": { "text": "Copilot ダッシュボードを提供する、組織の働き方や AI 導入の分析情報サービス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "冒頭", "retrievedAt": "2026-12-16T14:45:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された、既存機能への変更や追加。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "メールを受け取るのはどのリーダーですか？",
+          "answer": { "text": "ソースには「リーダー向けの役割に合わせたメール」とあるのみで、対象者の詳細な条件は確認できていません。", "origin": "editorial", "assertion": "inference", "verification": "unverified" }
+        },
+        {
+          "question": "Copilot ダッシュボードの利用に有料ライセンスは必要ですか？",
+          "answer": { "text": "ユーザーは有料の Viva Insights ライセンスや Microsoft Copilot ライセンスを必要としません。ただし、利用できる機能はテナントのライセンス数で異なります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "冒頭 / ライセンスに基づく機能の可用性", "retrievedAt": "2026-12-16T14:45:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [{ "title": "Microsoft Copilot ダッシュボードに接続する（Viva Insights）", "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
