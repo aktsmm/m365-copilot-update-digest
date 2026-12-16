@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-8cc691cbebca5dbe",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "Copilot in SharePoint で個人用スキルを作成可能に",
+        "subtitleJa": "自分のスキルを SharePoint の各サイトや OneDrive で使い回せます",
+        "en": "Personal Skills in Copilot in SharePoint [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["SharePoint", "Microsoft Copilot (Microsoft 365)"],
+        "categories": ["sharepoint"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Copilot in SharePoint を使うユーザー**と、SharePoint・OneDrive の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "サイトごとに作り直さず、自分のスキルをどのサイトでも使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "個人スキル ストレージ", "retrievedAt": "2026-12-16T14:30:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "スキルのオン・オフを切り替える個別の管理者コントロールはない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "ガバナンスとアクセス許可", "retrievedAt": "2026-12-16T14:30:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "**個人用スキル**は所有者の OneDrive に保存され、SharePoint サイト全体で所有者が使えます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "スキルの種類を選択する", "retrievedAt": "2026-12-16T14:30:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "変更の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "個人スキルは、自分の好みや作業方法に基づくワークフロー向け", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "スキルの種類を選択する", "retrievedAt": "2026-12-16T14:30:00Z" }] },
+            { "text": "保存先はユーザーの OneDrive。所有者は本人", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "スキルの種類を選択する", "retrievedAt": "2026-12-16T14:30:00Z" }] },
+            { "text": "Copilot に自然言語で依頼すると、組み込みのスキル作成機能が案内する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "個人用スキルまたはサイト スキルを作成する", "retrievedAt": "2026-12-16T14:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "アクセス権は広がらず、本人が権限を持つサイトとコンテンツでのみ動作", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "ガバナンスとアクセス許可", "retrievedAt": "2026-12-16T14:30:00Z" }] },
+            { "text": "外部システムへの接続やカスタム コードの実行はできない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "スキルができること", "retrievedAt": "2026-12-16T14:30:00Z" }] },
+            { "text": "既定ではファースト パーティの Copilot in SharePoint 内でのみ利用可能", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "ガバナンスとアクセス許可", "retrievedAt": "2026-12-16T14:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "OneDrive の保持・秘密度・監査・ライフサイクル ポリシーの対象になる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "個人用スキルのガバナンス", "retrievedAt": "2026-12-16T14:30:00Z" }] },
+            { "text": "利用には Copilot in SharePoint が使えるサイトへのアクセスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "前提条件", "retrievedAt": "2026-12-16T14:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "vs-site",
+          "heading": "サイト スキルとの違い",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "サイト スキルはサイト管理者が所有し、エージェント アセット ライブラリに保存", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "スキルの種類を選択する", "retrievedAt": "2026-12-16T14:30:00Z" }] },
+            { "text": "サイト スキルは関連サイトでのみ、個人スキルはサイト横断で読み込まれる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "スキルを実行する", "retrievedAt": "2026-12-16T14:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "try",
+          "heading": "試し方",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "チャットで個人スキルの作成を依頼し、下書きを確認して保存する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "個人用スキルまたはサイト スキルを作成する", "retrievedAt": "2026-12-16T14:30:00Z" }] },
+            { "text": "繰り返しの文書レビュー作業から試す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "personal-skill", "term": "個人スキル", "type": "feature", "oneLine": { "text": "個人の好みや作業方法に基づくワークフローを再利用できる、所有者の OneDrive 保存のスキル。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "スキルの種類を選択する", "retrievedAt": "2026-12-16T14:30:00Z" }] } },
+        { "termKey": "site-skill", "term": "サイト スキル", "type": "feature", "oneLine": { "text": "サイト管理者が所有し、サイトのエージェント アセット ライブラリに保存されるスキル。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "スキルの種類を選択する", "retrievedAt": "2026-12-16T14:30:00Z" }] } },
+        { "termKey": "agent-assets", "term": "エージェント アセット", "type": "term", "oneLine": { "text": "サイト スキルの Markdown ファイルを格納するサイトのライブラリ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "スキルが格納されている場所", "retrievedAt": "2026-12-16T14:30:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された、機能追加・変更の更新。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "サイト スキルがすでにある場合、個人スキルとどう使い分けますか？",
+          "answer": { "text": "チームで統一したい手順はサイト スキル、個人の好みの進め方は個人スキルが適しています。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "スキルの種類を選択する", "retrievedAt": "2026-12-16T14:30:00Z" }] }
+        },
+        {
+          "question": "管理者は個人スキルを無効にできますか？",
+          "answer": { "text": "スキルをオン・オフする個別の管理者コントロールはありません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "ガバナンスとアクセス許可", "retrievedAt": "2026-12-16T14:30:00Z" }] }
+        },
+        {
+          "question": "個人スキルで他の人のコンテンツにアクセスできますか？",
+          "answer": { "text": "できません。本人がすでに権限を持つサイトとコンテンツに対してのみ動作します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locator": "ガバナンスとアクセス許可", "retrievedAt": "2026-12-16T14:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [{ "title": "Copilot in SharePoint をスキルで拡張する", "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-skills", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
