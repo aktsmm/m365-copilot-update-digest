@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-587fd53c9873d58e",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "Viva Advanced analysis のカスタム ユーザー クエリで Copilot メトリックが新しく",
+        "subtitleJa": "日単位のクエリとレポートで、2〜3 日前までの利用状況を分析できます",
+        "en": "Fresh Copilot Metrics in Custom Person Queries & Reports - Viva Advanced Analysis [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Viva Insights"],
+        "categories": ["viva"],
+        "importance": "normal",
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "Viva Insights の **Advanced analysis でクエリを作るアナリスト**と管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "Copilot の利用状況を、より新しいデータで分析できる", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Fresh Copilot Metrics in Custom Person Queries & Reports", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "新しい日単位のカスタム ユーザー クエリで Copilot メトリックを選び、鮮度を確認する", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Try this", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "日単位のカスタム ユーザー クエリとレポートの**主要な Copilot メトリックが、現在の日付から 2〜3 日前までの値**になります", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "変更の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象は Viva Advanced analysis の、日単位のカスタム ユーザー クエリとレポート", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "主要な Microsoft 365 Copilot メトリックの値が 2〜3 日前までになる", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "Copilot メトリックは最大 13 か月分の履歴データで利用できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/analyst/person-query", "locator": "データの可用性", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "確認ポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "新しい日単位クエリに Copilot の採用メトリックを含め、鮮度を比較する", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Try this", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "グループ化（日次・週次・月次）は更新頻度ではなく、集計単位を指す", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/analyst/person-query", "locator": "自動更新", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "既存の月次・週次クエリとは別に、日単位クエリで直近の利用状況を確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "advanced-analysis", "term": "Advanced analysis", "type": "product", "oneLine": { "text": "Viva Insights Web アプリで、カスタム クエリを作って分析できる機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/analyst/person-query", "locator": "概要", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "person-query", "term": "カスタム ユーザー クエリ", "type": "feature", "oneLine": { "text": "従業員単位のメトリックを選び、期間やグループ化を設定して作る分析クエリ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/analyst/person-query", "locator": "概要", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "copilot-metrics", "term": "Copilot メトリック", "type": "term", "oneLine": { "text": "従業員が Microsoft Copilot をどう使っているかを示すメトリック。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/analyst/person-query", "locator": "メトリックの追加", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された機能の変更。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "Copilot メトリックの最新データはいつ時点ですか？",
+          "answer": { "text": "現在の日付の最大 2〜3 日前までのデータが利用できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/analyst/person-query", "locator": "データの可用性", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+        },
+        {
+          "question": "どのクエリが対象ですか？",
+          "answer": { "text": "リリース ノートでは、日単位のカスタム ユーザー クエリとレポートが対象です。", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [{ "title": "カスタムのユーザー クエリを作成する", "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/analyst/person-query", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
