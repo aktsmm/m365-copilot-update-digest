@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-16198aa7efbbb619",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "Microsoft Copilot が Trello コネクターでボードとカードに対応",
+        "subtitleJa": "Trello のカードを Copilot と Microsoft Search から探せます",
+        "en": "Customers can connect Microsoft 365 Copilot with Trello to organize boards and cards with Copilot Connector [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft Copilot"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Trello を使うチーム**と、Microsoft 365 の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "Trello のカードを Copilot の回答や Microsoft Search で見つけて使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Trello connector overview", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "使うには、管理者が Trello Enterprise プランと開発者アカウントを用意してコネクターを展開する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "Trello のカードを**Microsoft 365 のアプリを離れずに**検索でき、Copilot の回答にも反映されます。Trello の権限モデルも維持されます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Trello connector overview", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "できること",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Trello ワークスペースの公開カードをインデックスし、セマンティック検索ができる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Trello connector capabilities and limitations", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "カードのタイトル・説明・期限・担当者・ラベルなどが対象", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Data types indexed from Trello", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "Copilot Studio などで作る宣言型エージェントの知識ソースにも使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Build agents with the Trello connector", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "導入前の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "管理者権限、Trello Enterprise プラン、Trello 開発者アカウントが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "Microsoft 365 管理センターの Copilot → コネクターのギャラリーから展開する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-deployment", "locator": "Deploy the connector", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "制限・権限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "コメントはインデックスされず、返されるのはカードの URL のみ（ボード URL は非対応）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Trello connector capabilities and limitations", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "Trello でカードにアクセスできるユーザーだけが、Copilot でそのカードを見られる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Permissions model and access control", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "defaults",
+          "heading": "既定の設定",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "増分クロールは 15 分ごと、フル クロールは毎日", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-deployment", "locator": "Deploy the connector", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "限定したユーザーやグループへの段階的な展開も選べる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-deployment", "locator": "Roll out", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-connector", "term": "Copilot コネクター", "type": "feature", "oneLine": { "text": "外部データのコンテンツをインデックスし、Microsoft 365 の Copilot や検索で使えるようにする仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Trello connector overview", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "trello-connector", "term": "Trello コネクター", "type": "feature", "oneLine": { "text": "Trello のカードをインデックスし、Copilot と Microsoft Search で見つけられるようにするコネクター。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Trello connector overview", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "semantic-search", "term": "セマンティック検索", "type": "term", "oneLine": { "text": "インデックスしたカードの内容を、コンテンツを複製せずに意味で検索する機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Why use the Trello connector to index your data?", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された機能の更新を示す区分。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "どのユーザーにカードが表示されますか？",
+          "answer": { "text": "Trello でそのカードにアクセスできるユーザーだけが、Copilot と Microsoft Search で見られます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Permissions model and access control", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        },
+        {
+          "question": "Trello のコメントも検索できますか？",
+          "answer": { "text": "いいえ。コメントはインデックスされません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locator": "Trello connector capabilities and limitations", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        },
+        {
+          "question": "管理者は事前に何を準備しますか？",
+          "answer": { "text": "Trello Enterprise プラン、Trello 開発者アカウントでのアプリ登録、API キーとシークレットを準備し、管理センターでコネクターを追加します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Trello connector overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview", "locale": "en-us" },
+          { "title": "Deploy the Trello connector", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-deployment", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
