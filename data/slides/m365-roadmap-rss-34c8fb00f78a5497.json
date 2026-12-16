@@ -3,18 +3,18 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-34c8fb00f78a5497",
-      "kind": "in-development",
+      "kind": "rolling-out",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "展開中",
       "title": {
-        "ja": "Copilot Chat のプロンプト カテゴリが強化される予定",
-        "subtitleJa": "利用状況を 13 カテゴリ・41 サブカテゴリで詳しく見られるようになります",
+        "ja": "Copilot Chat のプロンプト カテゴリが 13 分類・41 サブ分類に強化",
+        "subtitleJa": "Copilot Chat の使われ方を、これまでより細かく把握できます",
         "en": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot"
       },
       "meta": {
-        "publishedJst": "2026-12-01",
+        "publishedJst": "2026-12-16",
         "availability": [],
-        "status": "In development",
+        "status": "Rolling out",
         "products": ["Microsoft Copilot (Microsoft 365)"],
         "categories": ["viva"],
         "importance": "notable",
@@ -30,37 +30,45 @@
       },
       "action": {
         "required": "no",
-        "summary": { "text": "開発中のため、現時点で対応は不要", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "summary": { "text": "利用者側の操作は不要。レポートで従来の 4 分類を前提にしている場合は見直す", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "beforeAfter": {
         "after": { "text": "Microsoft Copilot のライセンスを持つユーザーの Copilot Chat プロンプトが、**13 カテゴリ・41 サブカテゴリ**に分類され、仕事での使い方が見えます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "開発中の範囲",
+          "id": "how-it-works",
+          "heading": "仕組み",
           "availability": "present",
           "priority": "core",
           "items": [
             { "text": "Copilot Chat のプロンプトを 13 カテゴリ・41 サブカテゴリに分類", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "強化カテゴリは従来の 4 カテゴリを置き換える", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "使い始めるには",
+          "availability": "present",
+          "priority": "core",
+          "items": [
             { "text": "対象は Microsoft Copilot ライセンスを持つユーザーの Copilot Chat の利用", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
             { "text": "提供範囲は Worldwide（Standard Multi-Tenant）、Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
           "availability": "present",
-          "priority": "core",
+          "priority": "detail",
           "items": [
-            { "text": "現在のカテゴリは 4 つ（質問して検索・最新の状況の確認・下書きとブレーンストーミング・その他）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locator": "Microsoft Copilot メトリック", "retrievedAt": "2026-12-01T02:30:00Z" }] },
-            { "text": "強化カテゴリは従来の 4 カテゴリを置き換える", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "提供開始の時期は、ロードマップでは公開されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "従来のカテゴリは 4 つ（質問して検索・最新の状況の確認・下書きとブレーンストーミング・その他）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locator": "Microsoft Copilot メトリック", "retrievedAt": "2026-12-01T02:30:00Z" }] },
+            { "text": "ロードマップ上のステージは「展開中」で、月単位の提供時期は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
           ]
         },
         {
-          "id": "prepare",
-          "heading": "準備のヒント",
+          "id": "use-case",
+          "heading": "活用のヒント",
           "availability": "present",
           "priority": "detail",
           "items": [
@@ -72,7 +80,7 @@
         { "termKey": "copilot-chat", "term": "Copilot Chat", "type": "feature", "oneLine": { "text": "Teams、Outlook、Word、Excel、PowerPoint、Edge などから使える Copilot のチャット。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locator": "提出された Copilot Chat プロンプト", "retrievedAt": "2026-12-01T02:30:00Z" }] } },
         { "termKey": "prompt-category", "term": "プロンプト カテゴリ", "type": "term", "oneLine": { "text": "Copilot Chat に送られたプロンプトを、用途ごとに分類したもの。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locator": "Copilot Chat の各プロンプト メトリック", "retrievedAt": "2026-12-01T02:30:00Z" }] } },
         { "termKey": "viva-insights", "term": "Viva Insights", "type": "product", "oneLine": { "text": "Copilot の利用状況などを分析するメトリックを提供する分析サービス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/advanced/reference/metrics", "locator": "冒頭", "retrievedAt": "2026-12-01T02:30:00Z" }] } },
-        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-rolling-out", "term": "展開中", "type": "label", "oneLine": { "text": "ロードマップ上で、提供の展開が進んでいる段階（Rolling out）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
@@ -87,7 +95,7 @@
         },
         {
           "question": "いつ使えるようになりますか？",
-          "answer": { "text": "ロードマップでは開発中の段階で、提供時期は示されていません。更新があればロードマップで確認できます。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          "answer": { "text": "ロードマップのステージは「展開中」です。月単位の提供時期は示されていないため、ロードマップの更新で確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
         }
       ],
       "references": {
