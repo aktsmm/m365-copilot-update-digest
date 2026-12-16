@@ -3,18 +3,18 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-2d8e1e6add105764",
-      "kind": "in-development",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "提供開始",
       "title": {
-        "ja": "Sales Agent で Dataverse のビジネス スキルを利用可能に（開発中）",
-        "subtitleJa": "自社の業務手順を自然言語で書いて、Sales Agent に守らせられます",
+        "ja": "Sales agent で Dataverse のビジネス スキルが利用可能に",
+        "subtitleJa": "自社の業務プロセスを自然言語で教え、Sales agent に実行させられます",
         "en": "Microsoft Copilot (Microsoft 365): Use Dataverse Business Skills in Sales Agent"
       },
       "meta": {
-        "publishedJst": "2026-10-03",
+        "publishedJst": "2026-12-16",
         "availability": [],
-        "status": "In development",
+        "status": "Launched",
         "products": ["Microsoft Copilot (Microsoft 365)"],
         "categories": ["agents", "work-iq"],
         "importance": "normal",
@@ -24,75 +24,75 @@
         "sourceName": "Microsoft 365 Roadmap"
       },
       "audience": {
-        "who": { "text": "**Sales Agent の作成者・管理者**と、Dynamics 365 Sales の営業担当者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "前提条件", "retrievedAt": "2026-10-22T00:00:00Z" }] },
-        "change": { "text": "組織の業務プロセスやルールに沿った動きを、Sales Agent にさせられる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "who": { "text": "**Sales agent を使う営業チーム**と、ビジネス スキルを作成する作成者・管理者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "前提条件", "retrievedAt": "2026-10-22T00:00:00Z" }] },
+        "change": { "text": "自社の業務プロセスに沿った手順を Sales agent に守らせられる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
         "changeNature": "benefit"
       },
       "action": {
         "required": "optional",
-        "summary": { "text": "試すなら Power Platform 管理センターでの環境設定が先に必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "Dataverse でビジネス スキルを有効にする", "retrievedAt": "2026-10-22T00:00:00Z" }] }
+        "summary": { "text": "利用するには、管理者が Power Platform 管理センターで環境の機能を有効にする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "Dataverse でビジネス スキルを有効にする", "retrievedAt": "2026-10-22T00:00:00Z" }] }
       },
       "beforeAfter": {
-        "after": { "text": "ビジネス スキルは Dataverse に保存する自然言語の指示で、**組織ごとの仕事の進め方を Sales Agent に教えます**", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "after": { "text": "Dataverse に保存した**ビジネス スキル（自然言語の指示）**を、Sales agent が MCP サーバー経由で見つけて業務に活用できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "対象範囲",
+          "id": "how-it-works",
+          "heading": "仕組み",
           "availability": "present",
           "priority": "core",
           "items": [
             { "text": "ビジネス スキル: エージェントが組織の手順やポリシーに従うための自然言語の指示", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "冒頭", "retrievedAt": "2026-10-22T00:00:00Z" }] },
             { "text": "各スキルに、必要なステップ・情報・ビジネス ルールを定義する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "冒頭", "retrievedAt": "2026-10-22T00:00:00Z" }] },
-            { "text": "Sales Agent は Dataverse MCP サーバー経由でスキルを見つけて使う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "冒頭", "retrievedAt": "2026-10-22T00:00:00Z" }] }
+            { "text": "Sales agent は Dataverse MCP サーバー経由でスキルを見つけて使う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "冒頭", "retrievedAt": "2026-10-22T00:00:00Z" }] }
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
+          "id": "how-to-start",
+          "heading": "使い始めるには",
           "availability": "present",
           "priority": "core",
           "items": [
-            { "text": "Learn の手順書はプレビュー版で、運用環境での使用を想定していない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "Important", "retrievedAt": "2026-10-22T00:00:00Z" }] },
-            { "text": "ユーザーには Microsoft 365 Copilot と Dynamics 365 Sales のライセンスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "前提条件", "retrievedAt": "2026-10-22T00:00:00Z" }] },
-            { "text": "組織レベルのスキルを見るには、環境で Basic User 以上のロールが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "前提条件", "retrievedAt": "2026-10-22T00:00:00Z" }] }
+            { "text": "管理センターの環境「機能」で Work IQ のビジネス アプリケーションと Dataverse MCP を有効にする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "Dataverse でビジネス スキルを習得する", "retrievedAt": "2026-12-16T08:50:00Z" }] },
+            { "text": "簡単なスキルを作り、Sales agent に「どのようなビジネス スキルがありますか？」と尋ねて確認", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "販売エージェントを接続し、設定を確認する", "retrievedAt": "2026-12-16T08:50:00Z" }] }
           ]
         },
         {
-          "id": "prepare",
-          "heading": "準備すること",
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "環境の機能ページで「Work IQ のビジネス アプリケーション」をオンにする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "Dataverse でビジネス スキルを有効にする", "retrievedAt": "2026-10-22T00:00:00Z" }] },
-            { "text": "Enterprise Copilot Platform の MCP クライアントが有効か確認する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "手順 9", "retrievedAt": "2026-10-22T00:00:00Z" }] }
+            { "text": "利用者は Basic User 以上のロールと、Microsoft 365 Copilot・Dynamics 365 Sales のライセンスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "Prerequisites", "retrievedAt": "2026-12-16T08:50:00Z" }] },
+            { "text": "モバイルの Sales agent ではビジネス スキルはサポートされない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "Note", "retrievedAt": "2026-12-16T08:50:00Z" }] }
           ]
         },
         {
-          "id": "admin-controls",
-          "heading": "管理者による制御",
+          "id": "related-features",
+          "heading": "管理・無効化",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "環境の WorkIQ 設定をオフにすると、環境内でビジネス スキルを使えなくなる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "ビジネススキルまたはMCPアクセスを無効にしてください", "retrievedAt": "2026-10-22T00:00:00Z" }] },
-            { "text": "変更は新しい操作から適用され、既存セッションは更新が必要な場合がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "Note", "retrievedAt": "2026-10-22T00:00:00Z" }] }
+            { "text": "Enterprise Copilot Platform クライアントを無効にすると、Sales agent の MCP アクセスだけを止められる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "ビジネススキルまたはMCPアクセスを無効にしてください", "retrievedAt": "2026-12-16T08:50:00Z" }] },
+            { "text": "変更は新しい対話に適用され、既存セッションは更新が必要な場合がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "Note", "retrievedAt": "2026-12-16T08:50:00Z" }] }
           ]
         },
         {
-          "id": "next",
-          "heading": "次の一歩",
+          "id": "use-case",
+          "heading": "活用例",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "まず読み取り専用の簡単なスキルを作り、Sales Agent に一覧を尋ねて接続を確認する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "ビジネス スキルを作成する", "retrievedAt": "2026-10-22T00:00:00Z" }] }
+            { "text": "パイプラインのレビュー、商談プレイブックの作成、アカウント ブリーフの作成が例として紹介されている", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "販売エージェントを接続し、設定を確認する", "retrievedAt": "2026-12-16T08:50:00Z" }] },
+            { "text": "まず小さな読み取りスキルで接続を確認してから、業務シナリオ向けに広げる", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
           ]
         }
       ],
       "glossary": [
         { "termKey": "business-skills", "term": "ビジネス スキル", "type": "feature", "oneLine": { "text": "エージェントが組織のプロセスやポリシーに従ってタスクを行うための自然言語の指示。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "冒頭", "retrievedAt": "2026-10-22T00:00:00Z" }] } },
-        { "termKey": "dataverse", "term": "Dataverse", "type": "product", "oneLine": { "text": "ビジネス スキルを保存するデータ基盤で、Sales Agent の接続先になる。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "dataverse", "term": "Dataverse", "type": "product", "oneLine": { "text": "Dynamics 365 や Power Platform のデータを保存する基盤で、ここにビジネス スキルが保存される。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
         { "termKey": "mcp", "term": "MCP", "type": "term", "oneLine": { "text": "エージェントがツールやデータにつながるための仕組み（Model Context Protocol）。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "冒頭", "retrievedAt": "2026-10-22T00:00:00Z" }] } },
-        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-ga", "term": "提供開始（Launched）", "type": "label", "oneLine": { "text": "ロードマップ上で、提供が始まった段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
@@ -102,12 +102,17 @@
         {
           "question": "スキルを作れる人は誰ですか？",
           "answer": { "text": "環境の System Administrator、System Customizer、Environment Maker、Power Platform Administrator のいずれかの権限を持つ人です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locator": "前提条件", "retrievedAt": "2026-10-22T00:00:00Z" }] }
+        },
+        {
+          "question": "スキルを他の環境へ移せますか？",
+          "answer": { "text": "はい。スキルはソリューション対応で、有効なバージョンをソリューションに追加して環境間を移行できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-business-skills", "locator": "Add business skills to a solution", "retrievedAt": "2026-12-16T08:50:00Z" }] }
         }
       ],
       "references": {
         "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=571394",
         "learn": [
-          { "title": "Dataverse for Sales agent でビジネス スキルを有効にする（プレビュー）", "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locale": "ja-jp" }
+          { "title": "Sales agent 向けに Dataverse でビジネス スキルを有効にする", "url": "https://learn.microsoft.com/ja-jp/microsoft-sales-copilot/business-skills-dataverse", "locale": "ja-jp" },
+          { "title": "Create and use business skills", "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-business-skills", "locale": "en-us" }
         ]
       },
       "render": { "continuationRequired": false }
