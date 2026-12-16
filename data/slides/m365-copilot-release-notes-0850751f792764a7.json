@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-0850751f792764a7",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "Microsoft Edge の Copilot 新しいタブ ページがアップグレード",
+        "subtitleJa": "検索・チャット・仕事のコンテンツを 1 つの入口から使えます",
+        "en": "Microsoft Edge: Upgraded Copilot new tab page [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft Copilot"],
+        "categories": ["edge-windows"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Edge で Copilot の新しいタブ ページを使うユーザー**と、Edge の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "検索・チャット・仕事のコンテンツを、新しいタブ ページの入口から使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "冒頭", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "管理者は Edge 管理サービスで、グループ単位に有効・無効を設定できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "Enabling the Copilot new tab page in the Edge management service", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "**検索・Copilot チャット・仕事のコンテンツ**を新しいタブ ページの 1 つの入口にまとめ、提案アクションですぐ作業を始められます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "冒頭", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "対象範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Copilot の新しいタブ ページを有効にした組織のユーザーが対象", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "Scope", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "有効にしていないユーザーは、従来の新しいタブ ページのまま", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "Scope", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "有効・無効は CopilotNewTabPageEnabled ポリシーで制御", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "Scope", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "管理者は Edge 管理サービスの Copilot タブで、有効化と対象グループを設定", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "Configuration steps", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "対象デバイスへの反映に最大 90 分かかることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "Verifying that the Copilot new tab page is enabled", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "user-view",
+          "heading": "ユーザーに見える変化",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "仕事のカード、アプリ ランチャー、クイック リンク、更新された検索ボックスを表示", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "What your users see", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "サイド レールからチャット、エージェント、タスク、Cowork を利用できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "What your users see", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "notes",
+          "heading": "注意点",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Edge 153 以降、Discover フィードとフィード切り替えの機能は限定される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "Important", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "対応外の言語・市場では、仕事のフィードなどが表示されないことがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "Important", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "tip",
+          "heading": "進め方のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "まず特定のセキュリティ グループだけで有効にして、表示と反映を確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-ntp", "term": "Copilot 新しいタブ ページ", "type": "feature", "oneLine": { "text": "Microsoft 365 Copilot のチャット、Web 検索、仕事のコンテンツを 1 つの入口にまとめた Edge の開始画面。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "冒頭", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "work-cards", "term": "仕事のカード", "type": "feature", "oneLine": { "text": "ファイルや予定表の予定など、組織のコンテンツを先回りして表示するカード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "冒頭", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "edge-mgmt", "term": "Edge 管理サービス", "type": "term", "oneLine": { "text": "Microsoft 365 管理センター内で Edge の構成ポリシーを設定する管理画面。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "Configuration steps", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された、既存機能の更新を示す区分。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "ユーザーが自分でオフにできますか？",
+          "answer": { "text": "組織の設定によっては可能です。新しいタブ ページの設定から edge://settings/ai を開き、Copilot 新しいタブ ページをオフにします。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "How do I turn off this experience?", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        },
+        {
+          "question": "仕事のカードにエラーが出るときは？",
+          "answer": { "text": "Edge にサインインし、プロファイルの同期がオンか確認します。解消しない場合は、サインインし直すか Edge を再起動します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "I see errors on Work cards", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        },
+        {
+          "question": "組織のロゴはどこで設定しますか？",
+          "answer": { "text": "Microsoft 365 管理センターの組織プロファイルで既定のロゴを設定します。反映に最大 24 時間かかることがあります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locator": "organization logo", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Configure the Copilot new tab page", "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
