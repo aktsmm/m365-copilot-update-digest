@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-40ea0ab0edad9e95",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "検索結果を Copilot Workspaces の参照として追加可能に",
+        "subtitleJa": "Microsoft Copilot アプリの検索から、直接 Workspace に追加できます",
+        "en": "Add Search results as references to your Copilot Workspaces in the Microsoft 365 Copilot app [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["copilot-chat"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Microsoft Copilot アプリで検索し、Copilot Workspaces を使う人**", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Add Search results as references to your Copilot Workspaces", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+        "change": { "text": "検索画面を離れずに、関連コンテンツを Workspace の参照として追加できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Why this matters", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "利用者が検索結果のメニューから追加する操作のみ。管理者の作業は示されていない", "origin": "editorial", "assertion": "inference", "verification": "unverified" }
+      },
+      "beforeAfter": {
+        "before": { "text": "これまでは、関連コンテンツを Workspace の外で手作業で集めて整理する必要があった", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+        "after": { "text": "検索結果の「…」から**「追加先」→「Workspaces」**を選び、参照として Workspace に追加できます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "変更の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象は Microsoft Copilot アプリ（Web）の検索結果", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Add Search results as references to your Copilot Workspaces", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "検索結果の「…」→ Add to > Workspaces で、追加先の Workspace を選ぶ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Try this", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "参照を追加したことを確認して完了", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Try this", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "チームは共有ワークフローの補足情報を、より一貫して整理できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Business impact", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "個人は情報のコピーや追跡の手間を減らせる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Personal impact", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "使いどころ",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "調査テーマごとに Workspace を作り、検索で見つけた資料を順に追加する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-workspaces", "term": "Copilot Workspaces", "type": "feature", "oneLine": { "text": "参照コンテンツを集めて、作業の文脈として整理する Microsoft Copilot アプリの機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Why", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "copilot-search", "term": "Copilot 検索", "type": "feature", "oneLine": { "text": "組織から関連する結果を見つけやすくする、AI 搭載のユニバーサル検索。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-search-overview", "locator": "冒頭", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "reference", "term": "参照", "type": "term", "oneLine": { "text": "Workspace に追加して、作業の元情報として整理しておく検索結果などのコンテンツ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Why", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された、既存機能への変更。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "Copilot 検索を使うのに追加の設定は必要ですか？",
+          "answer": { "text": "管理者・ユーザーとも、Copilot 検索のための設定は不要です。対象の Microsoft Copilot ライセンスがあれば、アプリのタブとして表示されます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-search-overview", "locator": "アクセスと適格性", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        },
+        {
+          "question": "以前との違いは何ですか？",
+          "answer": { "text": "以前は関連コンテンツを Workspace の外で手作業で集める必要がありました。今回は検索結果から直接追加できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Microsoft Copilot 検索", "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-search-overview", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
