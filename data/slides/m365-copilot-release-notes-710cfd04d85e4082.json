@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-710cfd04d85e4082",
+      "kind": "update",
+      "label": "アップデート",
+      "title": {
+        "ja": "Copilot Cowork で営業スキルを利用可能に",
+        "subtitleJa": "Dynamics 365 Sales プラグインで、顧客・商談の状況把握と次の一手を支援します",
+        "en": "Use Sales skills in Copilot Cowork [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**営業担当者（セラー）**と、Copilot Cowork を管理する管理者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "前提条件", "retrievedAt": "2026-12-16T14:00:00Z" }] },
+        "change": { "text": "CRM・メール・会議を行き来せず、顧客や商談の状況と次の行動を Cowork で把握できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "利用には、管理センターでのブロック解除と Dataverse MCP サーバーの有効化などが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "前提条件", "retrievedAt": "2026-12-16T14:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "Copilot Cowork に **Dynamics 365 Sales プラグイン**が既定で入り、顧客・商談・リード・アカウント・パイプラインの文脈を使った支援を受けられます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "更新の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Cowork に Dynamics 365 Sales スキルを含むプラグインが追加された", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "リスク、エンゲージメント傾向、成果の推移、次の推奨アクションを確認できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "営業の質問をすれば、有効なプラグインのスキルが自動で使われる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "Cowork で営業スキルを使用する", "retrievedAt": "2026-12-16T14:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "導入前の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "利用者は Sales Enterprise または Sales Premium ライセンスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "前提条件", "retrievedAt": "2026-12-16T14:00:00Z" }] },
+            { "text": "管理者は Dataverse MCP サーバーの有効化と、プラグインがブロックされていないことを確認", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "前提条件", "retrievedAt": "2026-12-16T14:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "usage-notes",
+          "heading": "利用時の注意",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Cowork は利用量ベースで課金され、固定ライセンスの料金には含まれない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "Important", "retrievedAt": "2026-12-16T14:00:00Z" }] },
+            { "text": "レコード更新やメール送信などの前に、Cowork が確認を求める", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "Cowork で営業スキルを使用する", "retrievedAt": "2026-12-16T14:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "no-crm",
+          "heading": "CRM がない場合",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "CRM ライセンスがなければ、CRM に依存しない Sales for Cowork を有効化できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "Cowork で Sales プラグインを有効にする", "retrievedAt": "2026-12-16T14:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "try",
+          "heading": "試し方",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "商談やアカウントの要約、パイプラインのリスク確認、次の推奨アクションを依頼する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "まず少人数の営業チームで試し、課金の傾向を確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-cowork", "term": "Copilot Cowork", "type": "product", "oneLine": { "text": "営業データと Microsoft 365 の文脈をまたぐ多段階のタスクを調整して進める Copilot の機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "コーパイロット・コワーク", "retrievedAt": "2026-12-16T14:00:00Z" }] } },
+        { "termKey": "sales-plugin", "term": "Sales プラグイン", "type": "feature", "oneLine": { "text": "Dynamics 365 Sales のすべてのスキルを含み、Cowork から使えるプラグイン。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "前提条件", "retrievedAt": "2026-12-16T14:00:00Z" }] } },
+        { "termKey": "sales-for-cowork", "term": "Sales for Cowork", "type": "feature", "oneLine": { "text": "CRM ライセンスがなくても使える、CRM に依存しない営業スキルのプラグイン。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "Cowork で Sales プラグインを有効にする", "retrievedAt": "2026-12-16T14:00:00Z" }] } },
+        { "termKey": "dataverse-mcp", "term": "Dataverse MCP サーバー", "type": "term", "oneLine": { "text": "Sales プラグインが Dynamics 365 Sales のデータにアクセスするために使うサーバー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "前提条件", "retrievedAt": "2026-12-16T14:00:00Z" }] } }
+      ],
+      "qa": [
+        {
+          "question": "この機能を使うために管理者がすることはありますか？",
+          "answer": { "text": "Dataverse MCP サーバーの有効化、Sales プラグインと Dynamics 365 Sales MCP がブロックされていないことの確認、Sales エージェント設定のトグル有効化が必要です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "前提条件", "retrievedAt": "2026-12-16T14:00:00Z" }] }
+        },
+        {
+          "question": "CRM ライセンスがなくても使えますか？",
+          "answer": { "text": "Sales プラグインには Sales Enterprise または Premium が必要です。CRM がない場合は、CRM に依存しない Sales for Cowork を有効にできます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "前提条件", "retrievedAt": "2026-12-16T14:00:00Z" }] }
+        },
+        {
+          "question": "料金はどうなりますか？",
+          "answer": { "text": "Cowork は利用量ベースの課金で、トークン使用量に応じて変動します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locator": "Important", "retrievedAt": "2026-12-16T14:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Copilot Cowork で営業スキルを活用する", "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/use-copilot-cowork-sales-skills", "locale": "ja-jp" },
+          { "title": "Copilot Cowork で使用可能なプラグイン", "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/cowork-available-plugins", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
