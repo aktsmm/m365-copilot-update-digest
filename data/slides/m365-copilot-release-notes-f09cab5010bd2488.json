@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-f09cab5010bd2488",
+      "kind": "update",
+      "kindSource": "tags",
+      "label": "アップデート",
+      "title": {
+        "ja": "Salesforce CRM コネクタでカスタム フィールドを管理できるように",
+        "subtitleJa": "接続した Salesforce データの取り込み項目を、管理者が選べます",
+        "en": "Manage Salesforce custom fields in Salesforce CRM connector [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft Copilot"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Microsoft 365 管理者**と、Salesforce のデータを Microsoft Copilot で活用したい人", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+        "change": { "text": "カスタム フィールドや既定外の標準フィールドを、検索や Copilot の回答に使えるようになる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-deployment", "locator": "Add properties", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "追加したい項目がある場合のみ、管理センターで設定", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-deployment", "locator": "Customize settings (optional)", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "**カスタム フィールド**（__c で終わる項目）を選んで取り込み、Copilot の質問で使えます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-overview", "locator": "Salesforce CRM connector capabilities and limitations", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "変更の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "管理者がカスタム フィールドと既定外の標準フィールドを選択可能", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-overview", "locator": "Supports custom fields", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "全文検索用の内容として取り込むか、スキーマ プロパティに昇格するかを選べる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-deployment", "locator": "Add properties", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "Microsoft 365 管理センターの「Custom setup」から設定", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-deployment", "locator": "Customize settings (optional)", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響確認のポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "プロパティ数には上限があり、注釈を選ぶと上限の消費対象になる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-deployment", "locator": "Add properties", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "FLS 制限項目は既定で除外。取り込むと FLS が適用されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-overview", "locator": "Limitations", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "prerequisites",
+          "heading": "前提条件",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Microsoft 365 管理者権限と Salesforce の OAuth 2.0 接続アプリが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "必要な項目を Salesforce 管理者と洗い出し、FLS の扱いを確認してから追加する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "salesforce-crm-connector", "term": "Salesforce CRM コネクタ", "type": "feature", "oneLine": { "text": "Salesforce の CRM データを Microsoft 365 に取り込み、Copilot や検索で使えるようにするコネクタ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-overview", "locator": "冒頭", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "custom-field", "term": "カスタム フィールド", "type": "term", "oneLine": { "text": "組織が作成する、API 名が __c で終わる Salesforce の項目。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-deployment", "locator": "Add properties", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "fls", "term": "FLS（項目レベル セキュリティ）", "type": "term", "oneLine": { "text": "Salesforce で特定のプロファイルや権限セットから項目を非表示にする仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-deployment", "locator": "Include FLS-restricted fields", "retrievedAt": "2026-12-17T00:00:00Z" }] } }
+      ],
+      "qa": [
+        {
+          "question": "追加した項目は誰に見えますか？",
+          "answer": { "text": "既定ではレコードにアクセスできる人だけが見られます。「Everyone」を選ぶとテナント内の全員が検索できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-overview", "locator": "Permissions model and access control", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+        },
+        {
+          "question": "コネクタが対応していないオブジェクトを使うには？",
+          "answer": { "text": "Copilot コネクタ API で、カスタムの同期コネクタを構築できます。参考実装が GitHub に公開されています。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-overview", "locator": "Limitations", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-overview#salesforce-crm-connector-capabilities-and-limitations",
+        "learn": [
+          { "title": "Salesforce CRM コネクタの概要", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-overview", "locale": "en-us" },
+          { "title": "Salesforce CRM コネクタのデプロイ", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-crm-deployment", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
