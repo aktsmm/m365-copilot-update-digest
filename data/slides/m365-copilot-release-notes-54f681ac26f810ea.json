@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-54f681ac26f810ea",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "SharePoint で Word テンプレートからフォームを作り、ドキュメントを自動生成",
+        "subtitleJa": "構造化ドキュメント生成（フォーム連携）で、標準化された文書を大規模に作成できます",
+        "en": "Structured Document Generation with Forms [Windows, Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 SharePoint"],
+        "categories": ["office-apps"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": {
+          "text": "契約書や発注書などを定期的に作る部門と、**SharePoint のテンプレート管理者**",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "冒頭", "retrievedAt": "2026-12-16T13:50:00Z" }]
+        },
+        "change": {
+          "text": "フォーム送信だけで、承認済みレイアウトを保った文書が毎回生成される",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "構造化ドキュメント生成のしくみ", "retrievedAt": "2026-12-16T13:50:00Z" }]
+        },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "試すなら、作成者に Microsoft Copilot ライセンスと編集権限が必要",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "前提条件", "retrievedAt": "2026-12-16T13:50:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "Word テンプレートを **AI を利用したフォーム**に変換でき、送信された値が各フィールドにマージされた新しい文書が自動生成されます",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "冒頭", "retrievedAt": "2026-12-16T13:50:00Z" }]
+        }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "アップデートの範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "テンプレート作成者がフォームを作り、送信者が入力して文書を生成", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "構造化ドキュメント生成のしくみ", "retrievedAt": "2026-12-16T13:50:00Z" }] },
+            { "text": "SharePoint の Copilot が構造を分析し、名前・日付などのフィールドを提案", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "ドキュメントからフォームを作成する", "retrievedAt": "2026-12-16T13:50:00Z" }] },
+            { "text": "条件付きセクションで、入力値に応じて文書の内容を出し分け可能", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "条件付きセクションの設定", "retrievedAt": "2026-12-16T13:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "フォーム作成者に Microsoft Copilot ライセンスとライブラリの編集権限が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "前提条件", "retrievedAt": "2026-12-16T13:50:00Z" }] },
+            { "text": "元文書は .docx のみ。出力は Word または PDF を選べる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "前提条件 / テーマと設定", "retrievedAt": "2026-12-16T13:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "制限・注意",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Word for the web では、生成後に値を変えても条件付きセクションは更新されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "条件付きセクションの設定", "retrievedAt": "2026-12-16T13:50:00Z" }] },
+            { "text": "Power Automate は条件付きフィールド表示を適用しない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "検証と必須フィールド", "retrievedAt": "2026-12-16T13:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "活用シーン",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "契約・NDA、発注書・請求書、雇用証明書、提案書などの標準文書", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "冒頭", "retrievedAt": "2026-12-16T13:50:00Z" }] },
+            { "text": "{} や [] のプレースホルダー入りの文書だと結果が良くなる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "ドキュメントからフォームを作成する", "retrievedAt": "2026-12-16T13:50:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "structured-doc-gen", "term": "構造化ドキュメントの生成", "type": "feature", "oneLine": { "text": "Word テンプレートを AI を利用したフォームに変換し、送信値をマージして文書を自動生成する機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "冒頭", "retrievedAt": "2026-12-16T13:50:00Z" }] } },
+        { "termKey": "content-manager", "term": "コンテンツ マネージャー", "type": "term", "oneLine": { "text": "テンプレートとフォームを作成・管理し、構造や必須フィールド、条件付きルールを定義する役割。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "構造化ドキュメント生成のしくみ", "retrievedAt": "2026-12-16T13:50:00Z" }] } },
+        { "termKey": "conditional-section", "term": "条件付きセクション", "type": "feature", "oneLine": { "text": "フォームの入力値に基づき、生成文書に含める部分を制御するルール。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "条件付きセクションの設定", "retrievedAt": "2026-12-16T13:50:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された既存機能の更新を示す段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "コンテンツ コンシューマー（フォーム送信者）にもライセンスは必要ですか？",
+          "answer": {
+            "text": "Learn が前提として明記しているのは、フォームを作成・構成するユーザーの Microsoft Copilot ライセンスです。送信者側の要件は明記されていません。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "前提条件", "retrievedAt": "2026-12-16T13:50:00Z" }]
+          }
+        },
+        {
+          "question": "複数のフォームで同じ列を使えますか？",
+          "answer": {
+            "text": "はい。同じライブラリ内で既存の列を再利用でき、重複列を避けられます。共有列の名前とデータ型はロックされ、SharePoint の列設定からのみ変更できます。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locator": "フォーム全体でフィールドを再利用する", "retrievedAt": "2026-12-16T13:50:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "SharePoint ドキュメント ライブラリで構造化ドキュメントを生成する", "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-structured-document-generation", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
