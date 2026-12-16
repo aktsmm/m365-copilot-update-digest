@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-94320222bd084761",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "SharePoint の Copilot にプロンプト ギャラリーが登場予定",
+        "subtitleJa": "サイト・ページ・リスト・ライブラリ向けのプロンプトから、すぐに使い始められます",
+        "en": "SharePoint: Prompt Gallery in Copilot"
+      },
+      "meta": {
+        "publishedJst": "2026-12-16",
+        "availability": [],
+        "status": "In development",
+        "products": ["SharePoint", "Microsoft Copilot (Microsoft 365)"],
+        "categories": ["sharepoint"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "SharePoint",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "SharePoint で Copilot を使う**コンテンツ作成者**", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "SharePoint の定番タスク向けプロンプトから始められ、Copilot でできることを見つけやすくなる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため、現時点で必要な対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "SharePoint の Copilot ボタンから**プロンプト ギャラリー**を開き、すぐ使えるプロンプトを選んで自分用に調整できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "提供予定の内容",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "SharePoint の一般的なタスク向けに、すぐ使えるプロンプトを用意", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "サイト・ページ・リスト・ライブラリで Copilot にできることを見つけられる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "プロンプトは自分のニーズに合わせてカスタマイズできる", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "提供範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上の段階は「開発中」で、提供時期は未定", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は Web 版、クラウドは Worldwide (Standard Multi-Tenant)", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "関連する既存機能",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Microsoft Copilot 全体には、Microsoft が作成したプロンプトを集めたプロンプト ギャラリーがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-prompt-gallery", "locator": "概要", "retrievedAt": "2026-12-16T09:30:00Z" }] },
+            { "text": "ユーザーはプロンプトを保存し、チームと共有できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-prompt-gallery", "locator": "概要", "retrievedAt": "2026-12-16T09:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "prompt-gallery", "term": "プロンプト ギャラリー", "type": "feature", "oneLine": { "text": "Microsoft が作成したプロンプトや、ユーザー・チームが保存したプロンプトを集めた場所。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-prompt-gallery", "locator": "概要", "retrievedAt": "2026-12-16T09:30:00Z" }] } },
+        { "termKey": "copilot-in-sharepoint", "term": "Copilot in SharePoint", "type": "feature", "oneLine": { "text": "SharePoint のサイト・ページ・リスト・ライブラリで使える Copilot。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能の開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつから使えますか？",
+          "answer": { "text": "ロードマップでは開発中の段階で、提供月は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "既存のプロンプト ギャラリーとの違いは？",
+          "answer": { "text": "今回は SharePoint の Copilot ボタンから開く、SharePoint のタスク向けのギャラリーです。既存のものは Microsoft Copilot 全体向けです。", "origin": "mrc", "assertion": "inference", "verification": "unverified" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583101",
+        "learn": [{ "title": "Copilot のプロンプト ギャラリーを理解する", "url": "https://learn.microsoft.com/ja-jp/copilot/manage/copilot-prompt-gallery", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
