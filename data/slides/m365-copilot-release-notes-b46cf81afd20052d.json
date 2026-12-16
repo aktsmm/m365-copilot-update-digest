@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-b46cf81afd20052d",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "人材エンゲージメント管理: 送信済みの評価を修正・上書き（Web）",
+        "subtitleJa": "完了した評価でも、品質マネージャーが回答を編集して再送信できます",
+        "en": "Workforce engagement management - Modify and override submitted evaluations [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft Copilot"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "Dynamics 365 の品質管理で評価を担当する**品質マネージャー・品質管理者**", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "送信された評価を編集する", "retrievedAt": "2026-12-16T00:00:00Z" }] },
+        "change": { "text": "完了した評価に食い違いがあっても、回答を修正して再送信できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "利用するには、品質管理者/品質マネージャー ロールか上書き特権の付与が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "前提条件", "retrievedAt": "2026-12-16T00:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "送信済みの評価は読み取り専用ですが、**[編集] で回答を更新し再送信**できます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "送信された評価を編集する", "retrievedAt": "2026-12-16T00:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "更新の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "完了した評価は読み取り専用で開き、[編集] で編集モードに切り替わる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "送信された評価を編集する", "retrievedAt": "2026-12-16T00:00:00Z" }] },
+            { "text": "回答を更新して [送信] を選ぶまで、変更は有効にならない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "送信された評価を編集する", "retrievedAt": "2026-12-16T00:00:00Z" }] },
+            { "text": "送信後、評価は送信済み（読み取り専用）の状態に戻る", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "送信された評価を編集する", "retrievedAt": "2026-12-16T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "必要な権限: 品質管理者・品質マネージャー、または「提出済みの評価の上書き」特権", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "前提条件", "retrievedAt": "2026-12-16T00:00:00Z" }] },
+            { "text": "進行中の評価は編集できず、[編集] は無効のまま", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "送信された評価を編集する", "retrievedAt": "2026-12-16T00:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "evaluation", "term": "評価", "type": "feature", "oneLine": { "text": "ケースや会話の品質を評価し、改善するための記録。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "冒頭", "retrievedAt": "2026-12-16T00:00:00Z" }] } },
+        { "termKey": "override-priv", "term": "提出済みの評価の上書き", "type": "term", "oneLine": { "text": "送信済みの評価を編集するためにロールへ追加できる特権（prvOverrideSubmittedEval）。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "前提条件", "retrievedAt": "2026-12-16T00:00:00Z" }] } },
+        { "termKey": "evaluator-status", "term": "エバリュエーターの状態", "type": "term", "oneLine": { "text": "評価の進捗を示す状態。保留中・進行中・完了・期限切れ・適用なしがある。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "評価の状況", "retrievedAt": "2026-12-16T00:00:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された、機能の更新情報。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "編集した内容はすぐに反映されますか？",
+          "answer": { "text": "いいえ。[送信] を選ぶまで変更は有効になりません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "送信された評価を編集する", "retrievedAt": "2026-12-16T00:00:00Z" }] }
+        },
+        {
+          "question": "編集後、評価の要約は更新されますか？",
+          "answer": { "text": "回答を更新すると、システムは提出時の最終評価を反映する要約を再生成します。変更がなければ再生成はスキップされます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locator": "評価要約の再生成", "retrievedAt": "2026-12-16T00:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "評価を使用する", "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/use/use-evaluations", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
