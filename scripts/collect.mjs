@@ -1935,6 +1935,10 @@ function buildJapaneseFallbackTitle(event) {
 
 function roadmapProductArea(title, categories, source) {
   const text = `${title}\n${categories.join("\n")}`.toLowerCase();
+  if (/^microsoft agent 365:/.test(text)) {
+    return "Microsoft Agent 365";
+  }
+
   if (/security copilot|copilot for security/.test(text)) {
     return "Security Copilot";
   }
