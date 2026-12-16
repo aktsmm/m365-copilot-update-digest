@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-baaf367220267868",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "ServiceNow コネクタの URL プロパティを既存の接続でも編集可能に",
+        "subtitleJa": "新しい接続を作らずに、既定の URL 式を定義できます",
+        "en": "Edit capability for URL property for ServiceNow connectors [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["agents", "admin"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "ServiceNow Catalog コネクタを運用する**管理者**とコネクタの作成者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-troubleshooting", "locator": "Change the URL of the catalog item", "retrievedAt": "2026-12-16T20:30:00Z" }] },
+        "change": { "text": "既存の接続でも AccessURL の既定の式を編集でき、接続の作り直しが不要になる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Set a default expression for AccessURL", "retrievedAt": "2026-12-16T20:30:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "URL を変えたい場合のみ、プロパティの管理から AccessURL を編集する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Set a default expression for AccessURL", "retrievedAt": "2026-12-16T20:30:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "新規・既存どちらの ServiceNow Catalog 接続でも、**AccessURL** プロパティの URL をカスタマイズできます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Note", "retrievedAt": "2026-12-16T20:30:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "アップデートの範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象は ServiceNow Catalog コネクタのカタログ項目の URL（AccessURL）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-troubleshooting", "locator": "Change the URL of the catalog item", "retrievedAt": "2026-12-16T20:30:00Z" }] },
+            { "text": "新規接続・既存接続の両方で URL をカスタマイズでき、新しい接続の作成は不要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Note", "retrievedAt": "2026-12-16T20:30:00Z" }] },
+            { "text": "式には ${PropertyName} 形式で動的な値を指定できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Set a default expression for AccessURL", "retrievedAt": "2026-12-16T20:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "設定手順",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "コンテンツ タブ → プロパティの管理 → AccessURL → 新しい既定の式を入力して保存", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Set a default expression for AccessURL", "retrievedAt": "2026-12-16T20:30:00Z" }] },
+            { "text": "「データのプレビュー」で、カスタマイズ後の値を確認できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Set a default expression for AccessURL", "retrievedAt": "2026-12-16T20:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "rules",
+          "heading": "条件付きの式",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "プロパティのフィルターに基づくルールで、特定の項目だけ既定の式を上書きできる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Add rules for conditional expressions", "retrievedAt": "2026-12-16T20:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "servicenow-catalog-connector", "term": "ServiceNow Catalog コネクタ", "type": "product", "oneLine": { "text": "ServiceNow のカタログ項目を Microsoft Graph にインデックスし、Copilot などから検索できるようにするコネクタ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-troubleshooting", "locator": "冒頭", "retrievedAt": "2026-12-16T20:30:00Z" }] } },
+        { "termKey": "accessurl", "term": "AccessURL", "type": "feature", "oneLine": { "text": "カタログ項目の URL を表すプロパティで、既定の式を定義してカスタマイズできる。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Set a default expression for AccessURL", "retrievedAt": "2026-12-16T20:30:00Z" }] } },
+        { "termKey": "default-expression", "term": "既定の式", "type": "term", "oneLine": { "text": "${PropertyName} 形式で動的な値を組み込める、プロパティの既定値を決める式。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Set a default expression for AccessURL", "retrievedAt": "2026-12-16T20:30:00Z" }] } }
+      ],
+      "qa": [
+        { "question": "既存の接続を作り直す必要はありますか？", "answer": { "text": "いいえ。新規・既存どちらの接続でも URL をカスタマイズでき、新しい接続を作る必要はありません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Note", "retrievedAt": "2026-12-16T20:30:00Z" }] } },
+        { "question": "特定のカタログ項目だけ URL を変えられますか？", "answer": { "text": "はい。プロパティのフィルターに基づくルールを追加すると、特定の項目の既定の式を上書きできます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment", "locator": "Add rules for conditional expressions", "retrievedAt": "2026-12-16T20:30:00Z" }] } }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Deploy the ServiceNow Catalog connector", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment#set-a-default-expression-for-accessurl", "locale": "en-us" },
+          { "title": "Troubleshoot issues with the ServiceNow Catalog connector", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-troubleshooting#change-the-url-of-the-catalog-item", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
