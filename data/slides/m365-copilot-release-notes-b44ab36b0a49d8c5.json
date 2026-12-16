@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-b44ab36b0a49d8c5",
+      "kind": "update",
+      "kindSource": "tags",
+      "label": "アップデート",
+      "title": {
+        "ja": "ワークフローで MCP 対応ツールを利用可能に",
+        "subtitleJa": "社内システムやカスタム アクションを、エージェントのワークフローにつなげます",
+        "en": "Use MCP-compliant tools in workflows [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot Studio"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Copilot Studio でワークフローを作る人**", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Try this", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+        "change": { "text": "独自システムや動的なナレッジ、カスタム アクションを、ワークフローに組み込める", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "MCP 対応ツールを使いたい作成者は、Copilot Studio のワークフローで試せる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Try this", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "ワークフローが **MCP 対応ツール**に対応し、連携を複数のエージェントやワークフローで再利用しやすくなります", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "変更の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ワークフローで MCP 対応ツールを使い、独自システムやナレッジ、アクションを統合", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "連携の重複実装を減らし、複数のエージェントやワークフローで再利用", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Why", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "リリース ノート上の対象プラットフォームは Web", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "見出し", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Copilot Studio でワークフローを編集し、MCP 対応ツールを追加して動作を確認", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Try this", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "MCP サーバーは信頼できるものだけに接続し、公開されるツールを事前に確認", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agent-extend-action-mcp", "locator": "信頼できるMCPサーバーを使用する", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "mcp", "term": "MCP", "type": "term", "oneLine": { "text": "エージェントを既存のデータソースやツールにつなげるための共通プロトコル（Model Context Protocol）。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agent-extend-action-mcp", "locator": "モデル コンテキスト プロトコルとは?", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "mcp-tool", "term": "MCP ツール", "type": "feature", "oneLine": { "text": "言語モデルがアクションを実行するために呼び出せる、MCP サーバーの関数。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agent-extend-action-mcp", "locator": "モデル コンテキスト プロトコルとは?", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "workflow", "term": "ワークフロー", "type": "feature", "oneLine": { "text": "Copilot Studio で作る、複数手順の自動化プロセス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/tools-available", "locator": "Workflows", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "既存機能に対する更新の段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "MCP サーバー側のツール変更はどう反映されますか？",
+          "answer": { "text": "サーバー側でツールやリソースを更新・削除すると、Copilot Studio に動的に反映されます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agent-extend-action-mcp", "locator": "MCP のしくみ", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+        },
+        {
+          "question": "接続先の MCP サーバーで注意することは？",
+          "answer": { "text": "信頼できるサーバーにのみ接続し、公開されるツールやリソースを事前に確認してください。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agent-extend-action-mcp", "locator": "信頼できるMCPサーバーを使用する", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "モデル コンテキスト プロトコルを使用してエージェントを拡張する", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agent-extend-action-mcp", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
