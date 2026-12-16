@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-2c83a51063a31f5f",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "ServiceNow ナレッジ コネクタで権限の同期が高速化",
+        "subtitleJa": "グループ メンバーシップの変更を、日次の全クロールを待たずに反映できます",
+        "en": "Frequent update of group memberships for faster permission sync in ServiceNow KB sync connector [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**ServiceNow ナレッジ コネクタを管理する管理者**と、コネクタを作成する人", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "ユーザーやグループの変更が、数時間以内にインデックス済み項目の権限へ反映される", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "Advanced flow の接続では、ServiceNow 側に user_changes リソースの追加が必要",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "Set up REST API for incremental identity sync", "retrievedAt": "2026-12-16T13:20:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "ユーザーやグループが変わると、インデックス済み項目の**許可・拒否のアクセス権限が数時間以内に更新**されます。日次の全クロールを待つ必要がありません",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "更新の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "増分 ID 同期が、全クロールの合間にユーザー・ロール・グループの変更を反映", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "Set up REST API for incremental identity sync", "retrievedAt": "2026-12-16T13:20:00Z" }] },
+            { "text": "対象は Advanced flow の接続のみ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "Set up REST API for incremental identity sync", "retrievedAt": "2026-12-16T13:20:00Z" }] },
+            { "text": "変更の検出に ServiceNow の監査（auditing）が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "Set up REST API for incremental identity sync", "retrievedAt": "2026-12-16T13:20:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "既存の Scripted REST API に、2 つ目のリソース user_changes（GET）を追加する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "Set up REST API for incremental identity sync", "retrievedAt": "2026-12-16T13:20:00Z" }] },
+            { "text": "新しい Scripted REST API や API 名前空間を作る必要はない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "Set up REST API for incremental identity sync", "retrievedAt": "2026-12-16T13:20:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "servicenow-kb-connector", "term": "ServiceNow Knowledge コネクタ", "type": "feature", "oneLine": { "text": "ServiceNow のナレッジ ベース記事を Microsoft Copilot と検索にインデックスするコネクタ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "冒頭", "retrievedAt": "2026-12-16T13:20:00Z" }] } },
+        { "termKey": "incremental-identity-sync", "term": "増分 ID 同期", "type": "feature", "oneLine": { "text": "全クロールの合間に、ユーザー・ロール・グループ メンバーシップなどの ID の変更を最新に保つ仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "Set up REST API for incremental identity sync", "retrievedAt": "2026-12-16T13:20:00Z" }] } },
+        { "termKey": "advanced-flow", "term": "Advanced flow", "type": "term", "oneLine": { "text": "ServiceNow に Scripted REST API を設定して接続する方式。増分 ID 同期はこの方式のみが対象。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "Set up REST API for incremental identity sync", "retrievedAt": "2026-12-16T13:20:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "既存機能の改善を知らせる、リリース ノート上の更新。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "この高速化を使うには何が必要ですか？",
+          "answer": {
+            "text": "Advanced flow の接続で、ServiceNow の監査を有効にし、既存の Scripted REST API に user_changes リソースを追加します。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "Set up REST API for incremental identity sync", "retrievedAt": "2026-12-16T13:20:00Z" }]
+          }
+        },
+        {
+          "question": "どの変更が増分で同期されますか？",
+          "answer": {
+            "text": "ユーザーの追加・削除、ロールの割り当て、グループ メンバーシップ、ユーザー条件の定義が対象です。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locator": "Set up REST API for incremental identity sync", "retrievedAt": "2026-12-16T13:20:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup#set-up-rest-api-for-incremental-identity-sync",
+        "learn": [
+          { "title": "Set up the ServiceNow service for ServiceNow Knowledge connector ingestion", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup", "locale": "en-us" },
+          { "title": "ServiceNow Knowledge Copilot connector overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-overview", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
