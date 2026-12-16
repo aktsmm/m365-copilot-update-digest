@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-ac7a5d4750a4c3e8",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "Project Operations が Field Service の承認済み時間を WBS 進捗に反映",
+        "subtitleJa": "現場の作業実績が、プロジェクトの進捗と見通しに反映されます",
+        "en": "Track real project progress from field execution [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Dynamics 365 Project Operations と Field Service を連携して使う組織**のプロジェクト管理者・作成者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "現場で承認された作業時間が、WBS のタスク進捗と予測に反映される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/field-service/project-operations-integration-time", "locator": "プロジェクトタスクの進捗", "retrievedAt": "2026-12-16T14:40:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "unknown",
+        "summary": { "text": "連携を有効にしている場合に対象。承認者の権限設定を確認する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/field-service/project-operations-integration-time", "locator": "タイムエントリーの承認", "retrievedAt": "2026-12-16T14:40:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "Field Service の**承認済み時間**が WBS の進捗に含まれ、進捗・予測・スケジュールの見通しが改善します",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "更新の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "連携を有効にした場合、承認済みの Field Service 時間が WBS の追跡に含まれる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "承認時に残りの工数が減り、完了工数・完了率・完了時の見積もりを再計算", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/field-service/project-operations-integration-time", "locator": "プロジェクトタスクの進捗", "retrievedAt": "2026-12-16T14:40:00Z" }] },
+            { "text": "計画工数は変わらず、予定ではなく実際の作業量が進捗に反映される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/field-service/project-operations-integration-time", "locator": "プロジェクトタスクの進捗", "retrievedAt": "2026-12-16T14:40:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "承認には、プロジェクトのチーム メンバーで Project Approver Admin が Yes であることが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/field-service/project-operations-integration-time", "locator": "タイムエントリーの承認", "retrievedAt": "2026-12-16T14:40:00Z" }] },
+            { "text": "未承認の時間エントリは進捗や財務実績に反映されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/field-service/project-operations-integration-time", "locator": "タイムエントリーの承認", "retrievedAt": "2026-12-16T14:40:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "wbs", "term": "作業分解構造（WBS）", "type": "term", "oneLine": { "text": "プロジェクトの作業をタスクに分解した構造。Project Operations でタスクの実行進捗を追跡する。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/field-service/project-operations-integration-time", "locator": "プロジェクトタスクの進捗", "retrievedAt": "2026-12-16T14:40:00Z" }] } },
+        { "termKey": "project-operations", "term": "Project Operations", "type": "feature", "oneLine": { "text": "プロジェクト計画と財務処理（見積もり、実績、承認、請求）を管理する Dynamics 365 のアプリ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/project-operations-integration", "locator": "Key components", "retrievedAt": "2026-12-16T14:40:00Z" }] } },
+        { "termKey": "field-service", "term": "Field Service", "type": "feature", "oneLine": { "text": "作業指示書、スケジュール、技術者の作業を管理する Dynamics 365 のアプリ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/project-operations-integration", "locator": "Key components", "retrievedAt": "2026-12-16T14:40:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された既存機能の更新。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "未承認の時間は進捗に反映されますか？",
+          "answer": { "text": "いいえ。承認済みの時間エントリだけが財務実績を生成し、タスクの進捗を更新します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/field-service/project-operations-integration-time", "locator": "タイムエントリーの承認", "retrievedAt": "2026-12-16T14:40:00Z" }] }
+        },
+        {
+          "question": "時間エントリはどこで承認できますか？",
+          "answer": { "text": "Field Service または Project Operations のどちらでも承認できます。承認状態は Field Service に同期されます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/field-service/project-operations-integration-time", "locator": "タイムエントリーの承認", "retrievedAt": "2026-12-16T14:40:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Field Service と Project Operations 間のタイムエントリー フロー", "url": "https://learn.microsoft.com/ja-jp/dynamics365/field-service/project-operations-integration-time", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
