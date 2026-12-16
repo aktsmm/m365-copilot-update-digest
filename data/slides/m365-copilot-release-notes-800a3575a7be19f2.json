@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-800a3575a7be19f2",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "Microsoft Copilot と Zendesk Tickets を接続し、問い合わせの対応に活用",
+        "subtitleJa": "Copilot コネクターで Zendesk のチケット情報を Copilot から参照できます",
+        "en": "Customers can connect Microsoft 365 Copilot with Zendesk Tickets to triage and resolve customer issues with Copilot Connector [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": {
+          "text": "Zendesk を使うサポート部門と、コネクターを構成する**Microsoft 365 AI 管理者**",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-16T14:15:00Z" }]
+        },
+        "change": {
+          "text": "ツールを切り替えず、Copilot でチケットを検索・要約して問い合わせの切り分けに使える",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-overview", "locator": "Why use the Zendesk Ticket connector", "retrievedAt": "2026-12-16T14:15:00Z" }]
+        },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "利用する場合のみ、AI 管理者が管理センターでコネクターを追加する",
+          "origin": "editorial",
+          "assertion": "recommendation",
+          "verification": "unverified",
+          "evidence": []
+        }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "Zendesk のチケットを **Copilot から検索・要約**でき、サポート対応で複数ツールを行き来する手間が減ります",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-overview", "locator": "Common use cases", "retrievedAt": "2026-12-16T14:15:00Z" }]
+        }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "できること",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            {
+              "text": "Zendesk のチケットをインデックス化し、Copilot や Microsoft Search から自然言語で検索できる",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-overview", "locator": "Capabilities", "retrievedAt": "2026-12-16T14:15:00Z" }]
+            },
+            {
+              "text": "チケットの詳細を取得し、Copilot で要約してレポートや判断に使える",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-overview", "locator": "Common use cases", "retrievedAt": "2026-12-16T14:15:00Z" }]
+            },
+            {
+              "text": "Zendesk のアクセス許可が検索結果にも適用される。エージェントの知識ソースにも使える",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-overview", "locator": "Build agents with the Zendesk Ticket connector", "retrievedAt": "2026-12-16T14:15:00Z" }]
+            }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "導入前の確認事項",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            {
+              "text": "Microsoft 365 AI 管理者の権限、Zendesk のインスタンス URL、Admin ロールのサービス アカウントが必要",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-16T14:15:00Z" }]
+            },
+            {
+              "text": "添付ファイルはインデックス化されない。接続 1 つにつきサブドメインは 1 つのみ",
+              "origin": "learn",
+              "assertion": "fact",
+              "verification": "verified",
+              "evidence": [
+                { "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-overview", "locator": "capabilities and limitations", "retrievedAt": "2026-12-16T14:15:00Z" },
+                { "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-deployment", "locator": "Set instance URL", "retrievedAt": "2026-12-16T14:15:00Z" }
+              ]
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "termKey": "copilot-connector",
+          "term": "Copilot コネクター",
+          "type": "feature",
+          "oneLine": {
+            "text": "外部データ ソースのコンテンツをインデックス化し、Copilot や検索で使えるようにする仕組み。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-overview", "locator": "冒頭", "retrievedAt": "2026-12-16T14:15:00Z" }]
+          }
+        },
+        {
+          "termKey": "zendesk-ticket",
+          "term": "Zendesk チケット",
+          "type": "term",
+          "oneLine": {
+            "text": "複数チャネルからの顧客の問い合わせを 1 件ずつ管理するための Zendesk の単位。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-overview", "locator": "冒頭", "retrievedAt": "2026-12-16T14:15:00Z" }]
+          }
+        },
+        {
+          "termKey": "crawl",
+          "term": "クロール",
+          "type": "term",
+          "oneLine": {
+            "text": "データ ソースの内容をインデックスへ同期する処理。既定では増分が 15 分ごと、フル クロールが毎日。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-deployment", "locator": "Roll out", "retrievedAt": "2026-12-16T14:15:00Z" }]
+          }
+        }
+      ],
+      "qa": [
+        {
+          "question": "チケットの閲覧権限はどう扱われますか？",
+          "answer": {
+            "text": "既定は「データ ソースへのアクセス権を持つユーザーのみ」で、Zendesk のユーザーは Microsoft Entra ID に対応付けられます。Zendesk のメール アドレスが UPN またはメールと異なる場合は、非 Entra ID の対応付けを選びます。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-deployment", "locator": "Map identities", "retrievedAt": "2026-12-16T14:15:00Z" }]
+          }
+        },
+        {
+          "question": "一部のユーザーだけで試せますか？",
+          "answer": {
+            "text": "作成時に「限定された対象ユーザーへのロールアウト」を有効にして、ユーザーやグループを指定できます。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-deployment", "locator": "Roll out", "retrievedAt": "2026-12-16T14:15:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Zendesk Ticket コネクターの概要", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-overview", "locale": "ja-jp" },
+          { "title": "Zendesk Ticket コネクターのデプロイ", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/connectors/zendesk-ticket-deployment", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
