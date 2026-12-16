@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-4cb448cede5b15b4",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "Microsoft Copilot アプリの Chat 画面に組織のブランド フッターを表示",
+        "subtitleJa": "管理者が承認した組織のロゴとラベルを、Chat 画面の下部に出せます",
+        "en": "Branded footer in the Microsoft Copilot app [Windows, Web, Android, iOS, Mac]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot app"],
+        "categories": ["copilot-chat"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Microsoft 365 管理センターでテーマを管理する管理者**と、Microsoft Copilot アプリの Chat を使うユーザー", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "Copilot Chat: ブランド フッターを追加する", "retrievedAt": "2026-12-16T13:40:00Z" }] },
+        "change": { "text": "組織のロゴとラベルで、信頼できる作業管理 Copilot エクスペリエンスを見分けやすくなる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "Copilot Chat: ブランド フッターを追加する", "retrievedAt": "2026-12-16T13:40:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "使う場合のみ、管理者が既定のテーマでフッターをオンにする（既定はオフ）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "Copilot Chat: ブランド フッターを追加する", "retrievedAt": "2026-12-16T13:40:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "既定のテーマのロゴを使い、**Chat 画面の下部に組織のブランド フッター**を表示できます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "Copilot Chat: ブランド フッターを追加する", "retrievedAt": "2026-12-16T13:40:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "提供内容と設定",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Chat 画面の下部に、組織のロゴとオプションのラベルを表示", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "Copilot Chat: ブランド フッターを追加する", "retrievedAt": "2026-12-16T13:40:00Z" }] },
+            { "text": "ラベルは「ラベルなし」「承認者」「提供元」「管理者」から選択", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "Copilot Chat: ブランド フッターを追加する", "retrievedAt": "2026-12-16T13:40:00Z" }] },
+            { "text": "既定ではオフ。既定のテーマのロゴを使い、他のテーマ設定は適用されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "Copilot Chat: ブランド フッターを追加する", "retrievedAt": "2026-12-16T13:40:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "確認ポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "既定のテーマに、HTTPS で匿名アクセスできるロゴの設定が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "ロゴ: テーマのロゴを指定する", "retrievedAt": "2026-12-16T13:40:00Z" }] },
+            { "text": "全ユーザーに適用され、グループごとに異なるロゴは指定できない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "Copilot Chat: ブランド フッターを追加する", "retrievedAt": "2026-12-16T13:40:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "branded-footer", "term": "ブランド フッター", "type": "feature", "oneLine": { "text": "Chat 画面の下部に表示される、組織のロゴとオプションのラベル。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "Copilot Chat: ブランド フッターを追加する", "retrievedAt": "2026-12-16T13:40:00Z" }] } },
+        { "termKey": "default-theme", "term": "既定のテーマ", "type": "term", "oneLine": { "text": "組織内のすべてのユーザーに適用され、名前を変更できないテーマ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "既定のテーマを更新する", "retrievedAt": "2026-12-16T13:40:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された機能変更の区分。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "フッターを特定のグループだけに表示できますか？",
+          "answer": { "text": "いいえ。組織の既定のテーマを使い、すべてのユーザーに適用されます。グループごとに異なるロゴは現時点で指定できません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "Copilot Chat: ブランド フッターを追加する", "retrievedAt": "2026-12-16T13:40:00Z" }] }
+        },
+        {
+          "question": "フッターはどこで設定しますか？",
+          "answer": { "text": "管理センターの [設定] > [組織の設定] > [組織プロファイル] > [カスタム テーマ] で既定のテーマを開き、[Copilot Chat] ページでオンにします。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme", "locator": "organization's theme を追加または更新する", "retrievedAt": "2026-12-16T13:40:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Microsoft 365 の組織テーマをカスタマイズする", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/setup/customize-your-organization-theme#copilot-chat-add-a-branded-footer", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
