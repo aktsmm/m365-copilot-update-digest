@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-3c0252e4f40274bc",
+      "kind": "update",
+      "label": "アップデート",
+      "title": {
+        "ja": "Microsoft 365 プロファイル データのデータ品質レポート",
+        "subtitleJa": "人物属性の網羅性と品質を、管理者が一覧で確認できます",
+        "en": "Data Quality Report for Microsoft 365 Profile Data [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["admin"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**組織データ管理者・People 管理者・AI 管理者**", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "人物属性の欠落や不足を把握し、Copilot などの体験に使われるデータを改善できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "対象の管理者は、レポートで属性のデータ ギャップを確認できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Microsoft 365 Organizational Data Service で、**人物プロファイル属性の完全性と品質**を組織全体で確認できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "更新の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象: 組織データ管理者、People 管理者、AI 管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "測定対象は、マネージャー階層と各ユーザー属性の正常性", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/manage/data-quality-metrics", "locator": "冒頭", "retrievedAt": "2026-12-16T13:30:00Z" }] },
+            { "text": "People Card や Org Explorer の発見性と、Copilot の有効性の向上が狙い", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "確認ポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "階層の完全性: 解決済みのマネージャー チェーンを持つ従業員の割合", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/manage/data-quality-metrics", "locator": "階層の完全性", "retrievedAt": "2026-12-16T13:30:00Z" }] },
+            { "text": "属性カバレッジ: 属性に値を持つユーザーの割合", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/manage/data-quality-metrics", "locator": "属性カバレッジ", "retrievedAt": "2026-12-16T13:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "how-to-fix",
+          "heading": "改善の進め方",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "レポートは問題を示すが、値を提供したソースは特定しない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/manage/data-quality-metrics", "locator": "データ品質を向上させる方法", "retrievedAt": "2026-12-16T13:30:00Z" }] },
+            { "text": "修正は属性の信頼できるソースで行い、データ所有チームに相談する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/manage/data-quality-metrics", "locator": "データ品質を向上させる方法", "retrievedAt": "2026-12-16T13:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "org-data-service", "term": "Organizational Data Service", "type": "feature", "oneLine": { "text": "Microsoft 365 アプリが組織データの品質を測定するために使うサービス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/manage/data-quality-metrics", "locator": "冒頭", "retrievedAt": "2026-12-16T13:30:00Z" }] } },
+        { "termKey": "manager-hierarchy", "term": "マネージャー階層", "type": "term", "oneLine": { "text": "各人の上司との関係から組織の形を表すツリー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/manage/data-quality-metrics", "locator": "マネージャー階層", "retrievedAt": "2026-12-16T13:30:00Z" }] } },
+        { "termKey": "attribute-coverage", "term": "属性カバレッジ", "type": "term", "oneLine": { "text": "属性に値を持つユーザーの割合。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/manage/data-quality-metrics", "locator": "属性カバレッジ", "retrievedAt": "2026-12-16T13:30:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "既存の提供範囲に対する機能の追加や更新を示す区分。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "レポートで問題が見つかった場合、どこで修正しますか？",
+          "answer": { "text": "レポートは問題の種類を示しますが、値の提供元は特定しません。属性を提供する信頼できるソースで修正し、データを所有するチームに相談します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/manage/data-quality-metrics", "locator": "データ品質を向上させる方法", "retrievedAt": "2026-12-16T13:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "データ品質メトリックを理解し改善する方法", "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/manage/data-quality-metrics", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
