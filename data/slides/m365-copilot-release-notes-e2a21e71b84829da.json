@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-e2a21e71b84829da",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "ServiceNow Tickets コネクタで既存接続のロール別アクセス許可を編集可能に",
+        "subtitleJa": "新しい接続を作らずに、取り込むテーブルごとのロールを後から変更できます",
+        "en": "Edit capability for defining permissions in ServiceNow Tickets Connector [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["agents", "admin"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**ServiceNow Tickets コネクタを管理する管理者**とコネクタの作成者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "既存の接続を編集して、選択したテーブルのロールに基づくアクセス許可を定義できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "ロール別の権限を使いたい既存接続がある場合に、接続を編集して設定する", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "既存の接続を**編集して、取り込み対象テーブルごとにロールで権限を定義**できます。新しい接続を作り直す必要はありません", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "アップデートの範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Users タブで「このデータ ソースにアクセスできるユーザーのみ」を選び、テーブルごとにルールを追加する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-deployment", "locator": "Customize user settings", "retrievedAt": "2026-12-16T15:30:00Z" }] },
+            { "text": "ユーザー フィールド（Assigned to など）に加え、ロール名でもテーブルへのアクセスを与えられる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-deployment", "locator": "Access permissions", "retrievedAt": "2026-12-16T15:30:00Z" }] },
+            { "text": "ロール名は ServiceNow 上と同じ表記で指定する（例: itil）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-deployment", "locator": "Access permissions", "retrievedAt": "2026-12-16T15:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "「Everyone」の指定はサポートされない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-deployment", "locator": "Access permissions", "retrievedAt": "2026-12-16T15:30:00Z" }] },
+            { "text": "取り込む全テーブルに、少なくとも 1 つのルールが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-deployment", "locator": "Access permissions", "retrievedAt": "2026-12-16T15:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "servicenow-tickets", "term": "ServiceNow Tickets コネクタ", "type": "feature", "oneLine": { "text": "ServiceNow のチケット レコードを取り込み、Microsoft Copilot や Microsoft Search で検索できるようにするコネクタ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-deployment", "locator": "冒頭", "retrievedAt": "2026-12-16T15:30:00Z" }] } },
+        { "termKey": "itil", "term": "itil ロール", "type": "term", "oneLine": { "text": "IT 担当者や対応者向けの一般的なロールで、Incident などの主要な ITSM テーブルへのアクセスを与える。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-deployment", "locator": "Access permissions", "retrievedAt": "2026-12-16T15:30:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "既存機能に変更や改善が加わったことを示すリリース ノート上の区分。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "ロールで指定する際の注意点は？",
+          "answer": { "text": "ロール名は ServiceNow 上のテーブル名と同じ表記で入力します。ルールを追加したら、テーブルごとに保存します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-deployment", "locator": "Access permissions", "retrievedAt": "2026-12-16T15:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Deploy the ServiceNow Tickets Copilot connector", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-deployment", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
