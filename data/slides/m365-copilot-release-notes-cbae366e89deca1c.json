@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-cbae366e89deca1c",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "Basic プランで PMA の状態レポートが利用可能に",
+        "subtitleJa": "Project Manager エージェントが、プランの進捗レポートを自動で作成します",
+        "en": "PMA status report for basic plans [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft Copilot"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Planner の Basic プランでプランを管理する人**と、Planner の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "進捗・マイルストーン・今後のタスクをまとめた状態レポートを手早く作れる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "管理者は、PowerShell で Planner エージェントの利用範囲を制御できる",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "Planner エージェントおよび Planner エージェント チャットへのアクセスを管理する", "retrievedAt": "2026-12-16T20:30:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": { "text": "Project Manager エージェントが、**プランの状態レポートを自動で作成**します。作成後は表示・修正・共有もできます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "アップデートの範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Project Manager エージェントの新機能: プランの状態レポートを自動作成", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "レポートは進捗、主なマイルストーン、今後のタスクに基づく", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は Basic プラン（Web 版）", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "利用には Microsoft Copilot ライセンスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "前提条件とライセンス", "retrievedAt": "2026-12-16T20:30:00Z" }] },
+            { "text": "Basic・Premium 両プランでの状態レポートも、同じ設定でアクセスを制限できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "注", "retrievedAt": "2026-12-16T20:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "pma", "term": "Project Manager エージェント（PMA）", "type": "feature", "oneLine": { "text": "プランの状態レポートなどを自動化する、Planner のエージェント。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "planner-agent", "term": "Planner エージェント", "type": "feature", "oneLine": { "text": "チームの計画の作成とタスクの実行を自動化するエージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "概要", "retrievedAt": "2026-12-16T20:30:00Z" }] } },
+        { "termKey": "basic-plan", "term": "Basic プラン", "type": "term", "oneLine": { "text": "Planner の標準的なプラン。Premium プランと区別される。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "注", "retrievedAt": "2026-12-16T20:30:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに載った、既存機能への更新の区分。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "この機能を使うのに必要なライセンスは？",
+          "answer": {
+            "text": "Planner エージェントの利用には、ユーザーに Microsoft Copilot ライセンスが必要です。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "前提条件とライセンス", "retrievedAt": "2026-12-16T20:30:00Z" }]
+          }
+        },
+        {
+          "question": "管理者は利用を止められますか？",
+          "answer": {
+            "text": "はい。Set-PlannerConfiguration の -AllowPlannerCopilot で、全体または特定のセキュリティ グループ単位で制御できます。反映には最大 1 時間かかることがあります。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locator": "動作マトリックス", "retrievedAt": "2026-12-16T20:30:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [{ "title": "Planner エージェントと Planner エージェント チャットへのアクセスをオフまたは制限する", "url": "https://learn.microsoft.com/ja-jp/planner/turn-off-planner-agent", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
