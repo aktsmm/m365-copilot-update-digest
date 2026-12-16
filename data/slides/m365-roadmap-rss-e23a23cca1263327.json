@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-e23a23cca1263327",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Contact Center：自然言語プレイブックで会話の振り分けを制御",
+        "subtitleJa": "会話の状況変化に応じて、優先度やオーバーフローを自動で管理できます",
+        "en": "Dynamics 365 Contact Center: Orchestrate conversation distribution with natural language playbooks"
+      },
+      "meta": {
+        "publishedJst": "2026-12-16",
+        "availability": [],
+        "status": "In development",
+        "products": ["Dynamics 365 Contact Center", "Microsoft Copilot (Microsoft 365)"],
+        "categories": ["dynamics"],
+        "importance": "normal",
+        "cloudInstances": ["GCC"],
+        "platforms": ["Web"],
+        "productArea": "Dynamics 365 Contact Center",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Dynamics 365 Contact Center の管理者**（GCC 環境）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "待ち時間やキューの状況に応じた会話の割り当てを、自然言語で定義できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-16T09:30:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため、現時点で必須の対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "会話オーケストレーションが**会話を開始から解決まで監視**し、条件の変化に応じてプレイブックのアクションを自動で実行します", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-16T09:30:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "提供範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上は Web、GCC が対象", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象チャネルは音声とメッセージのみ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-16T09:30:00Z" }] },
+            { "text": "動的な優先順位付け、オーバーフロー処理、専門家への割り当て、ブルズアイ ルーティングのテンプレートがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "サポートされているシナリオ", "retrievedAt": "2026-12-16T09:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "プレイブックを公開した場合にのみ Copilot クレジットを消費（下書き保存では消費しない）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "Important", "retrievedAt": "2026-12-16T09:30:00Z" }] },
+            { "text": "条件は最大 10 個、各条件に含められるコンテキスト変数は最大 2 つ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "プレイブックを理解する", "retrievedAt": "2026-12-16T09:30:00Z" }] },
+            { "text": "動的優先順位付けは、カスタム優先度ルールを持つキューには適用されない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "サポートされているシナリオ", "retrievedAt": "2026-12-16T09:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "準備しておくこと",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "統合ルーティングの有効化と、音声またはメッセージのキュー・ワークストリーム・チャネルの構成が前提", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "前提条件", "retrievedAt": "2026-12-16T09:30:00Z" }] },
+            { "text": "システム管理者またはオムニチャネル管理者ロールと、消費に基づく請求の設定が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "前提条件", "retrievedAt": "2026-12-16T09:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "conversation-orchestration", "term": "会話オーケストレーション", "type": "feature", "oneLine": { "text": "会話を開始から解決まで監視し、条件の変化に応じてプレイブックのアクションを実行する機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-16T09:30:00Z" }] } },
+        { "termKey": "playbook", "term": "自然言語プレイブック", "type": "feature", "oneLine": { "text": "トリガー イベントと、実行する条件・アクションを自然言語で定義したもの。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "プレイブックを理解する", "retrievedAt": "2026-12-16T09:30:00Z" }] } },
+        { "termKey": "overflow", "term": "オーバーフロー", "type": "term", "oneLine": { "text": "営業時間外や待ち時間の長さなど、キューの状況が変化したときに実行する代替アクション。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "サポートされているシナリオ", "retrievedAt": "2026-12-16T09:30:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能の開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "どのチャネルで使えますか？",
+          "answer": { "text": "音声とメッセージのチャネルのみで利用できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "冒頭", "retrievedAt": "2026-12-16T09:30:00Z" }] }
+        },
+        {
+          "question": "プレイブックの状態は何がありますか？",
+          "answer": { "text": "「下書き」と「アクティブ」があります。下書きは保存のみで有効にならず、公開するとアクティブになり会話が調整されます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locator": "プレイブックを理解する", "retrievedAt": "2026-12-16T09:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=582055",
+        "learn": [{ "title": "自然言語プレイブックを使って会話オーケストレーションを設定する", "url": "https://learn.microsoft.com/ja-jp/dynamics365/contact-center/administer/configure-conversation-orchestration", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
