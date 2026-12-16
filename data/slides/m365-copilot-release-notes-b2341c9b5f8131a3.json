@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-b2341c9b5f8131a3",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "SharePoint のリストとライブラリで、Copilot がライブ カスタム ビューを作成",
+        "subtitleJa": "見たい内容を言葉で伝えるだけで、データの変更に追従するビューができます",
+        "en": "Create live custom list views with Copilot [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 SharePoint"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": {
+          "text": "SharePoint のリストやドキュメント ライブラリを使う**作成者**と、その**管理者**",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        },
+        "change": {
+          "text": "手作業で設定せずに、ダッシュボードやタイムラインなどのビューを作れる",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "December 15, 2026 / Create live custom list views with Copilot", "retrievedAt": "2026-12-16T20:00:00Z" }]
+        },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": {
+          "text": "必須の対応はなし。Web 版の SharePoint で Copilot を開いて試せる",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Try this", "retrievedAt": "2026-12-16T20:00:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "リストやライブラリで**見たい内容を文章で伝える**と、Copilot がライブ ビューを作り、元データの変更に合わせて**自動で更新**します",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-16T20:00:00Z" }]
+        }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "アップデートの内容",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "SharePoint のリストとドキュメント ライブラリが対象（Web）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-16T20:00:00Z" }] },
+            { "text": "既存のリスト データや文書から、ダッシュボードやタイムラインを生成", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-16T20:00:00Z" }] },
+            { "text": "元のコンテンツが変わると、生成したビューも自動で更新される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-16T20:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "試し方と影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "リストまたはライブラリで Copilot に見たいビューを説明し、生成後に更新されるか確認", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Try this", "retrievedAt": "2026-12-16T20:00:00Z" }] },
+            { "text": "ライブラリで Copilot が作る従来のビューは、全員に見えるパブリック ビューで保存される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-create-views", "locator": "変更の保存 / 要件と制限事項", "retrievedAt": "2026-12-16T20:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "termKey": "copilot-in-sharepoint",
+          "term": "Copilot in SharePoint",
+          "type": "product",
+          "oneLine": { "text": "SharePoint のリストやライブラリで、チャットからビューなどを作成できる Copilot の機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-create-views", "locator": "冒頭", "retrievedAt": "2026-12-16T20:00:00Z" }] }
+        },
+        {
+          "termKey": "custom-view",
+          "term": "カスタム ビュー",
+          "type": "feature",
+          "oneLine": { "text": "列の表示・非表示、並べ替え、フィルター、グループ化で、必要な情報を見やすくした表示。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-create-views", "locator": "冒頭 / 要件と制限事項", "retrievedAt": "2026-12-16T20:00:00Z" }] }
+        },
+        {
+          "termKey": "label-update",
+          "term": "アップデート",
+          "type": "label",
+          "oneLine": { "text": "リリース ノートに掲載された、Microsoft Copilot の機能改善の一つ。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "qa": [
+        {
+          "question": "ライブ ビューとは何ですか？",
+          "answer": {
+            "text": "元のコンテンツが変わると自動で更新されるビューです。ビューを作り直す手間を減らせるとリリース ノートに書かれています。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed / Why", "retrievedAt": "2026-12-16T20:00:00Z" }]
+          }
+        },
+        {
+          "question": "作成したビューは自分だけに表示されますか？",
+          "answer": {
+            "text": "ドキュメント ライブラリの既存の Copilot ビュー作成では、個人用ビューは未対応で、全員に見えるパブリック ビューになります。ライブ ビューでの共有範囲は、リリース ノートでは説明されていません。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-create-views", "locator": "要件と制限事項", "retrievedAt": "2026-12-16T20:00:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "SharePoint ドキュメント ライブラリでビューを作成する", "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-create-views", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
