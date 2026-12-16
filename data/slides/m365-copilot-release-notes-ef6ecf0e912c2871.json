@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-ef6ecf0e912c2871",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "Copilot in SharePoint でも、Copilot のプラグインを共通で使えるように",
+        "subtitleJa": "一度インストールしたプラグインが、Copilot アプリ間で使えます",
+        "en": "Extend Copilot in SharePoint with Plugin [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Copilot in SharePoint"],
+        "categories": ["agents", "sharepoint"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Copilot in SharePoint を使う人**と、プラグインを管理する管理者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "December 15, 2026", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+        "change": { "text": "Copilot や Copilot Cowork で入れたプラグインを、SharePoint でも設定し直さず使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Personal impact", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "プラグインは会社のプラグイン レジストリから提供され、Microsoft 365 の管理者コントロールで引き続き管理される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "プラグインを**一度インストールすれば、Copilot・Copilot Cowork・Copilot in SharePoint のすべてで使えます**。アプリごとの個別設定は不要です", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Why / Why this matters", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "更新の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Copilot、Copilot Cowork、Copilot in SharePoint でプラグインの動作が共通化", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "December 15, 2026", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "Copilot で入れたプラグインは、SharePoint の「プラグイン」パネルでオンにできる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "SharePoint から入れたプラグインも、Copilot と Copilot Cowork で使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "確認ポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "コネクタを使うプラグインは、SharePoint を離れずにサインインできる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Try this", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "プラグインはスキル・MCP サーバー・コネクタなどを束ねたパッケージ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/plugins/overview", "locator": "プラグインには何を含めることができますか?", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "try-this",
+          "heading": "試す手順",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "SharePoint サイトで Copilot を開き、チャットの「…」メニューから「プラグイン」パネルを開く", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Try this", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "インストール済みのプラグインをオンにするか、会社のプラグイン レジストリから新規インストールする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Try this", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "governance",
+          "heading": "管理者の視点",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "管理者はプラグインを一度承認すれば、複数の Copilot アプリで同じ統制で使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "Business impact", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "プラグインの管理と MCP サーバーの管理は別々に行う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers", "locator": "Important", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "plugin", "term": "プラグイン", "type": "feature", "oneLine": { "text": "Copilot に新しい機能を追加する、インストール可能なパッケージ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/plugins/overview", "locator": "冒頭", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "plugin-registry", "term": "プラグイン レジストリ", "type": "term", "oneLine": { "text": "選択した対象ユーザーと公開または共有されるプラグインの宛先。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/plugins/overview", "locator": "主な用語", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "mcp", "term": "MCP サーバー", "type": "term", "oneLine": { "text": "プラグインに含められる、アプリやデータにつながるツールを提供するサーバー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/plugins/overview", "locator": "プラグインには何を含めることができますか?", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノートに掲載された機能の更新。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "SharePoint で入れたプラグインは他のアプリでも使えますか？",
+          "answer": { "text": "はい。SharePoint から入れたプラグインは、Copilot と Copilot Cowork でも使えます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all", "locator": "What changed", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+        },
+        {
+          "question": "管理者はプラグインの利用範囲を制御できますか？",
+          "answer": { "text": "はい。Microsoft 365 管理センターでプラグインを管理できます。MCP サーバーの管理は別の設定です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers", "locator": "Important", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Microsoft 365 Copilot プラグインとは何ですか?", "url": "https://learn.microsoft.com/ja-jp/plugins/overview", "locale": "ja-jp" },
+          { "title": "プラグイン、スキル、MCP サーバーを管理する", "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
