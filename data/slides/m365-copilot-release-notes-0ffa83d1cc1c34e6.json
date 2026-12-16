@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-0ffa83d1cc1c34e6",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "SharePoint / OneDrive サイトへのエージェント アクセスをヒートマップで可視化",
+        "subtitleJa": "エージェントがどのコンテンツを使っているかを、管理者がひと目で把握できます",
+        "en": "Agent Access Insights heatmap for SharePoint and OneDrive sites [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 SharePoint"],
+        "categories": ["agents", "sharepoint"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "SharePoint 管理者・AI 管理者などの**テナント管理者**と、エージェントの作成者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "前提条件", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+        "change": { "text": "エージェント アクティビティの傾向や偏り、通常と異なるアクセスを素早く見つけられる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "使うには SharePoint 管理センターでデータ収集をオンにし、レポートを生成する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "開始する", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "エージェントの**アクセス状況を色の濃淡**で表示し、サイト単位の確認や対処まで画面内で進められます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "冒頭 / 主な概念", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "対象範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "SharePoint サイト・OneDrive・Teams 接続サイトでのエージェント活動が対象", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "ヒートマップでカバーする内容", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "宣言型・Agent 365・Entra ID 登録のサードパーティ製エージェントを含む", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "ヒートマップでカバーする内容", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "ビジネス グループ別・秘密度ラベル別に、読み取りや更新などの操作を確認", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "ヒートマップが回答に役立つ質問", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Microsoft Agent 365 または Microsoft 365 E7 ライセンスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "前提条件", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "SharePoint 管理者ロールまたは AI 管理者ロールが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "前提条件", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "制限・注意",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "選択した期間のレポートで、リアルタイム監視ではない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "ヒートマップでカバーする内容", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "監査ログ分析の代わりにはならず、エンドユーザー ID も表示しない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "ヒートマップでカバーする内容", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "usage",
+          "heading": "使い方の流れ",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "エージェント ガバナンス → エージェント アクセス ヒートマップでデータ収集をオン", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "開始する", "retrievedAt": "2026-12-16T13:00:00Z" }] },
+            { "text": "必要な期間のレポートを生成し、サイトにドリルダウンして確認", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "開始する", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "agent-access-heatmap", "term": "エージェント アクセス ヒートマップ", "type": "feature", "oneLine": { "text": "エージェントがアクセスしたサイトやアカウントを、プラットフォーム別に色の濃淡で示すコンテンツ優先のビュー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "主な概念", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "agent-governance", "term": "エージェント ガバナンス", "type": "feature", "oneLine": { "text": "SharePoint 管理センターでエージェントのコンテンツ アクセスを把握し管理するためのノード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "冒頭", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "agent-365", "term": "Microsoft Agent 365", "type": "product", "oneLine": { "text": "組織内のエージェントを監視・管理・保護するためのコントロール プレーン。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "ヒートマップを Microsoft Agent 365 に適合させる方法", "retrievedAt": "2026-12-16T13:00:00Z" }] } },
+        { "termKey": "sensitivity-label", "term": "秘密度ラベル", "type": "term", "oneLine": { "text": "サイトに適用してコンテンツの機密性を示すラベルで、秘密度ビューの分類に使われる。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "ヒートマップが回答に役立つ質問", "retrievedAt": "2026-12-16T13:00:00Z" }] } }
+      ],
+      "qa": [
+        {
+          "question": "ヒートマップで取れる対処にはどんなものがありますか？",
+          "answer": { "text": "コンテンツ検出の制限やサイト アクセスの制限など、ヒートマップから直接サイトに対して実行できるガバナンス アクションがあります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "主な概念", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        },
+        {
+          "question": "ビジネス グループ別や秘密度別の表示には事前準備が必要ですか？",
+          "answer": { "text": "サイトへの秘密度ラベル適用とカタログ管理のビジネス グループ設定が前提で、両方使うとヒートマップを最大限に活用できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "開始する", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        },
+        {
+          "question": "従来のエージェント アクセス インサイト レポートは使えなくなりますか？",
+          "answer": { "text": "いいえ。レポート > エージェントのインサイトのレポートは引き続き使用できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locator": "ヒートマップでカバーする内容", "retrievedAt": "2026-12-16T13:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "エージェント アクセス ヒートマップの概要", "url": "https://learn.microsoft.com/ja-jp/sharepoint/agent-access-heatmap-overview", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
