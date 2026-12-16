@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-8b480d648ead4a77",
+      "kind": "update",
+      "kindSource": "ring",
+      "label": "アップデート",
+      "title": {
+        "ja": "顧客とのやり取りを CRM に紐付け、更新を提案（データ強化）",
+        "subtitleJa": "メールや Teams 会議から、連絡先・リードなどの更新案を出典付きで確認できます",
+        "en": "Link customer conversations and suggest CRM updates for accounts, contacts, and leads [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["other"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "**Dynamics 365 Sales を使う営業担当者・マネージャー**と、その管理者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "冒頭", "retrievedAt": "2026-12-16T14:20:00Z" }] },
+        "change": { "text": "手入力を減らし、更新案を確認して 1 クリックで適用できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "しくみ 5", "retrievedAt": "2026-12-16T14:20:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "管理者がエージェントを作成・設定すると使える。Outlook や Teams の利用には権限付与が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-configure", "locator": "Configure permissions", "retrievedAt": "2026-12-16T14:20:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "エージェントが**メールや Teams 会議、CRM メモを分析**し、対応するレコードへの紐付けと項目更新を提案します。更新は 1 クリックで適用できます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "冒頭 / しくみ", "retrievedAt": "2026-12-16T14:20:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "対象と動き方",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "営業案件・リードは、有効なデータソースから項目の更新案を作成", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "レコードタイプ別の濃縮挙動", "retrievedAt": "2026-12-16T14:20:00Z" }] },
+            { "text": "連絡先は固定 5 項目のみ。アカウントは更新案なしで活動に関連付け", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "レコードタイプ別の濃縮挙動", "retrievedAt": "2026-12-16T14:20:00Z" }] },
+            { "text": "CRM メモは 5 分ごと、Outlook と Teams は 6 時間ごとに分析", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "しくみ", "retrievedAt": "2026-12-16T14:20:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "導入前の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Outlook または Teams を有効にするなら Dataverse 検索が必須", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-configure", "locator": "Configure permissions", "retrievedAt": "2026-12-16T14:20:00Z" }] },
+            { "text": "容量はエージェントが処理するメールや会議の数に応じてクレジットを消費", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "容量の使用量", "retrievedAt": "2026-12-16T14:20:00Z" }] }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "自動キャプチャとの関係",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "両方有効なら、未追跡のメール・会議の提案はデータ強化のみが提供", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "Note", "retrievedAt": "2026-12-16T14:20:00Z" }] }
+          ]
+        },
+        {
+          "id": "usage-note",
+          "heading": "運用のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "自動更新を有効にしても、営業担当者は変更を確認して元に戻せる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "しくみ 5", "retrievedAt": "2026-12-16T14:20:00Z" }] },
+            { "text": "まず提案のみの設定で、精度を確認してから自動更新を検討する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "data-enrichment", "term": "データ強化（Data Enrichment）", "type": "feature", "oneLine": { "text": "メール・Teams 会議・CRM メモを分析し、レコードの更新を提案または実行する Sales のエージェント機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "冒頭", "retrievedAt": "2026-12-16T14:20:00Z" }] } },
+        { "termKey": "auto-capture", "term": "自動キャプチャ", "type": "feature", "oneLine": { "text": "未追跡のメールや会議をタイムライン上で提案する機能。データ強化が有効だとそちらが優先される。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locator": "Note", "retrievedAt": "2026-12-16T14:20:00Z" }] } },
+        { "termKey": "dataverse-search", "term": "Dataverse 検索", "type": "term", "oneLine": { "text": "Outlook や Teams をデータソースにする場合に必要な検索機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-configure", "locator": "Dataverse search", "retrievedAt": "2026-12-16T14:20:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "リリース ノート上で、既存機能の更新として掲載された段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "メールの内容は Dynamics 365 に保存されますか？",
+          "answer": { "text": "エージェントは Exchange のメールを Dynamics 365 に保存せずに読み取ります。Teams 会議データも同様に保存されません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-configure", "locator": "Microsoft 365 Services / Microsoft Teams meetings", "retrievedAt": "2026-12-16T14:20:00Z" }] }
+        },
+        {
+          "question": "営業担当者が利用を止めることはできますか？",
+          "answer": { "text": "はい。メールや Teams 会議データを読み取らせたくない場合、営業担当者は提案を無効にできます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-configure", "locator": "Microsoft 365 Services", "retrievedAt": "2026-12-16T14:20:00Z" }] }
+        },
+        {
+          "question": "初期設定はどうなっていますか？",
+          "answer": { "text": "推奨設定は、プレミアム ユーザー全員が対象、直近 30 日に作成された有効なレコードが対象、毎日実行です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-configure", "locator": "Create the agent", "retrievedAt": "2026-12-16T14:20:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-overview",
+        "learn": [
+          { "title": "接触、機会、リード、アカウント記録のための AI 搭載のデータ強化", "url": "https://learn.microsoft.com/ja-jp/dynamics365/sales/data-enrichment-agent-overview", "locale": "ja-jp" },
+          { "title": "Set up and configure AI-powered Data Enrichment", "url": "https://learn.microsoft.com/en-us/dynamics365/sales/data-enrichment-agent-configure", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
