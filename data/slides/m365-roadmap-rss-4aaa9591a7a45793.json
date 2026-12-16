@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-4aaa9591a7a45793",
+      "kind": "ga",
+      "kindSource": "ring",
+      "label": "提供開始",
+      "title": {
+        "ja": "Dataverse エージェント ユーザーを Microsoft Entra エージェント ID で作成可能に",
+        "subtitleJa": "AI エージェントを最小権限で Dataverse データに接続できます",
+        "en": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account"
+      },
+      "meta": {
+        "publishedJst": "2026-12-16",
+        "availability": [],
+        "status": "Launched",
+        "products": ["Microsoft Dataverse", "Microsoft Copilot (Microsoft 365)"],
+        "categories": ["agents", "work-iq"],
+        "importance": "notable",
+        "cloudInstances": ["GCC", "GCC High", "DoD"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft Dataverse",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Dataverse 環境の管理者**と、エージェントの作成者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "企業管理の Entra エージェント ID で、エージェントに専用の最小権限ロールを割り当てられる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "利用する場合は、Power Platform 管理センターでエージェント ユーザーを追加しロールを割り当てる",
+          "origin": "learn", "assertion": "fact", "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "エージェント ユーザーの作成", "retrievedAt": "2026-12-16T09:00:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": { "text": "Entra のエージェント アプリケーションを、**専用のセキュリティ ロールを持つ Dataverse エージェント アプリケーション ユーザー**として登録でき、AI エージェントが安全に Dataverse データへアクセスできます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "how-it-works", "heading": "仕組み", "availability": "present", "priority": "core",
+          "items": [
+            { "text": "エージェント ユーザーは Entra エージェント ID のエージェント アイデンティティを持つ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "エージェントユーザー", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "データアクセスを得るために Dataverse 環境へ追加される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "エージェントユーザー", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "セキュリティ ロールにより、必要最小限の権限だけを付与できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "how-to-start", "heading": "使い始めるには", "availability": "present", "priority": "core",
+          "items": [
+            { "text": "Power Platform 管理センターで環境を選び、設定 > ユーザー + 権限 > エージェントを開く", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "エージェント ユーザーの作成", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "「+ エージェントの追加」で検索リストからエージェント ユーザーを選んで追加する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "エージェント ユーザーの作成", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "セキュリティ ロールの管理ページでロールを選び、保存する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "エージェント ユーザーの作成", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "prerequisites-limits", "heading": "前提・制限", "availability": "present", "priority": "detail",
+          "items": [
+            { "text": "エージェント ID は Entra 側で別途作成しておく（手順は Entra のドキュメントを参照）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "エージェント ユーザーの作成", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "ロードマップ上の提供範囲は GCC / GCC High / DoD", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "related-features", "heading": "他のユーザー種別との違い", "availability": "present", "priority": "detail",
+          "items": [
+            { "text": "通常の同期ユーザーは Microsoft Entra ID から同期される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "ユーザーの種類", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "アプリケーション ユーザーは ApplicationId 属性で識別される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "アプリケーション ユーザー", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case", "heading": "導入のヒント", "availability": "present", "priority": "detail",
+          "items": [
+            { "text": "まず検証用の環境で、読み取り中心のロールを割り当てて試す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "agent-user", "term": "エージェント ユーザー", "type": "feature", "oneLine": { "text": "Entra のエージェント アイデンティティを持ち、Dataverse 環境に追加されるユーザー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "エージェントユーザー", "retrievedAt": "2026-12-16T09:00:00Z" }] } },
+        { "termKey": "agent-id", "term": "Microsoft Entra エージェント ID", "type": "product", "oneLine": { "text": "AI エージェントにアイデンティティを与える Microsoft Entra の仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "エージェントユーザー", "retrievedAt": "2026-12-16T09:00:00Z" }] } },
+        { "termKey": "dataverse", "term": "Dataverse", "type": "product", "oneLine": { "text": "エージェントがアクセスするデータの格納先となる Power Platform のデータ基盤。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "エージェント ユーザーはどこで追加しますか？",
+          "answer": { "text": "Power Platform 管理センターで環境を選び、設定の「ユーザー + 権限」にある「エージェント」から追加します。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "エージェント ユーザーの作成", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+        },
+        {
+          "question": "通常のユーザーとの違いは何ですか？",
+          "answer": { "text": "エージェント ユーザーは Entra エージェント ID のエージェント アイデンティティを持ち、通常の同期ユーザーは Entra ID から同期されます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users", "locator": "ユーザーの種類", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=581894",
+        "learn": [
+          { "title": "ユーザーの作成", "url": "https://learn.microsoft.com/ja-jp/power-platform/admin/create-users#agent-users-preview", "locale": "ja-jp" }
+        ]
+      }
+    }
+  ]
+}
