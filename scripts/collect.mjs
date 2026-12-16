@@ -502,6 +502,26 @@ function knownJapaneseRoadmapSummary(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/finops - agent value metrics/.test(text)) {
+    return "Microsoft 365 管理センターのエージェント レジストリと詳細画面の新しいコスト タブで、AI の価値やタスク完了率を確認し、エージェントのコストと成果を比較できます。";
+  }
+
+  if (/learning agent personalization updates/.test(text)) {
+    return "Learning Agent は Teams のチャット、メール、会議の文字起こしなどのメモリに基づき、ユーザーごとにホームページと学習体験をパーソナライズします。";
+  }
+
+  if (/^microsoft dataverse: create dataverse agent users with microsoft entra agent 's user account(?:\n|$)/.test(text)) {
+    return "Microsoft Entra のエージェント ID を使って Dataverse のエージェント アプリケーション ユーザーを作成し、最小限の権限を持つセキュリティ ロールでデータにアクセスできます。";
+  }
+
+  if (/^dynamics 365 contact center: orchestrate conversation distribution with natural language playbooks(?:\n|$)/.test(text)) {
+    return "Dynamics 365 Contact Center で自然言語のプレイブックを使い、会話の開始から解決まで状況の変化に応じて会話の配分を管理します。";
+  }
+
+  if (/sharepoint: prompt gallery in copilot/.test(text)) {
+    return "SharePoint の Copilot に、サイト、ページ、リスト、ライブラリで使えるプロンプト ギャラリーを追加します。用意されたプロンプトを選び、必要に応じてカスタマイズできます。";
+  }
+
   if (/microsoft copilot \(microsoft 365\): create and update crm records from sales agent/.test(text)) {
     return "営業担当者は Sales Agent の会話から離れることなく、自然言語で CRM レコードの作成、更新、削除ができます。";
   }
@@ -861,6 +881,26 @@ function buildJapaneseFallbackSummary(event) {
 function knownJapaneseRoadmapTitle(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
+
+  if (/finops - agent value metrics/.test(text)) {
+    return "Microsoft Agent 365 のエージェント価値指標";
+  }
+
+  if (/learning agent personalization updates/.test(text)) {
+    return "Learning Agent のパーソナライズを強化";
+  }
+
+  if (/^microsoft dataverse: create dataverse agent users with microsoft entra agent 's user account(?:\n|$)/.test(text)) {
+    return "Microsoft Entra のエージェント ID で Dataverse エージェント ユーザーを作成";
+  }
+
+  if (/^dynamics 365 contact center: orchestrate conversation distribution with natural language playbooks(?:\n|$)/.test(text)) {
+    return "自然言語のプレイブックで会話の配分を管理";
+  }
+
+  if (/sharepoint: prompt gallery in copilot/.test(text)) {
+    return "SharePoint の Copilot にプロンプト ギャラリーを追加";
+  }
 
   if (/empower erp users with microsoft 365 copilot chat, combining erp and workplace intelligence for fast decisions/.test(text)) {
     return "Microsoft 365 Copilot Chat で ERP と職場の情報を活用し、迅速な意思決定を支援";
