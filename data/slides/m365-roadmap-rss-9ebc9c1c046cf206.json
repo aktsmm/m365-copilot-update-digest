@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-9ebc9c1c046cf206",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Agent 365 の FinOps：エージェントの価値メトリックを管理センターに追加",
+        "subtitleJa": "エージェントのコストと完了した仕事を見比べられます",
+        "en": "Microsoft Agent 365: FinOps - Agent value metrics"
+      },
+      "meta": {
+        "publishedJst": "2026-12-16",
+        "availability": [],
+        "status": "In development",
+        "products": ["Copilot Studio", "Microsoft Copilot (Microsoft 365)", "Microsoft Agent 365"],
+        "categories": ["copilot-studio", "agents", "admin"],
+        "importance": "high",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Copilot Studio",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Microsoft 365 管理センターでエージェントを管理する管理者**と、エージェントの作成者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "エージェントのコストと、完了した仕事の量を並べて比べられる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため、現時点で必要な対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "管理者は、エージェント レジストリと詳細画面の**新しい Cost タブ**で、AI 値とタスク完了率のメトリックを確認できます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Microsoft 365 管理センターで、エージェントの AI 値とタスク完了率を表示", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "メトリックはエージェント レジストリと、詳細画面の新しい Cost タブに表示", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "エージェントのコストと、完了した仕事を比較する用途", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ロードマップ上は開発中で、提供時期は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "対象は Worldwide (Standard Multi-Tenant)、Web での提供", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "関連する Business Analytics のメトリックは、現在 Frontier プレビュー プログラムの一部", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/business-analytics/reference/metrics", "locator": "冒頭の重要", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "関連する既存メトリック",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "完了率は、エージェントが要求されたユース ケースを完了したセッションの割合", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/business-analytics/reference/metrics", "locator": "ユース ケースと価値", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "AI 値は、ユーザーが作業を完了するのに必要だった時間の推定値", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/business-analytics/reference/metrics", "locator": "ユース ケースと価値", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "cost-metrics",
+          "heading": "コスト関連の定義",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "総コストは、使用量ベースのサービスとエージェントのコストを指す", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/business-analytics/reference/metrics", "locator": "コスト、クレジット、予算", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "リソース請求コストは、Copilot Studio エージェントなどのリソースに請求されるコスト", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/business-analytics/reference/metrics", "locator": "コスト、クレジット、予算", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "next",
+          "heading": "次の一歩",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "まず既存の Business Analytics メトリックの定義を確認しておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "agent-365", "term": "Microsoft Agent 365", "type": "product", "oneLine": { "text": "ロードマップ上で、管理センターのエージェント管理に関わる製品として挙げられている。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "ai-value", "term": "AI 値", "type": "term", "oneLine": { "text": "ユーザーがエージェントやサービスの行った作業を完了するのに必要だった時間の推定値。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/business-analytics/reference/metrics", "locator": "ユース ケースと価値", "retrievedAt": "2026-12-16T09:00:00Z" }] } },
+        { "termKey": "completion-rate", "term": "完了率", "type": "term", "oneLine": { "text": "エージェントが要求されたユース ケースを完了したセッションの割合。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/business-analytics/reference/metrics", "locator": "ユース ケースと価値", "retrievedAt": "2026-12-16T09:00:00Z" }] } },
+        { "termKey": "label-dev", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、まだ提供が始まっていない開発段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつから使えますか？",
+          "answer": { "text": "ロードマップは開発中で、提供時期は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "既存の Business Analytics とは何が違いますか？",
+          "answer": { "text": "Business Analytics にはコストや完了率のメトリックがあります。今回の更新は、管理センターのレジストリと Cost タブに価値メトリックを表示するものです。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/business-analytics/reference/metrics", "locator": "ユース ケースと価値", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
+        "learn": [{ "title": "Agent 365 Business Analytics メトリック (Frontier)", "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/business-analytics/reference/metrics", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
