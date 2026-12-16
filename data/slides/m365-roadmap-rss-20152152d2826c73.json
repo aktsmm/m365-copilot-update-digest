@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-20152152d2826c73",
+      "kind": "ga",
+      "kindSource": "ring",
+      "label": "提供開始",
+      "title": {
+        "ja": "Teams の通訳エージェントで逐次通訳が提供開始",
+        "subtitleJa": "話者が話し終えるたびに通訳され、2 言語での会話が進めやすくなります",
+        "en": "Microsoft Teams: Consecutive interpretation in Interpreter"
+      },
+      "meta": {
+        "publishedJst": "2026-12-16",
+        "availability": [],
+        "status": "Launched",
+        "products": ["Microsoft Teams", "Microsoft Copilot (Microsoft 365)"],
+        "categories": ["teams"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Android", "Desktop", "iOS", "Mac"],
+        "productArea": "Microsoft Teams",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**多言語の Teams 会議を開催する人**と、参加者、Teams 管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "話者の発言後に通訳が入るため、2 言語での対話的な議論を進めやすくなる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": {
+          "text": "管理者は、会議ポリシーの -AIInterpreter で通訳の有効・無効を制御できる（既定は有効）",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "インタープリターのオンとオフを切り替える", "retrievedAt": "2026-12-16T09:00:00Z" }]
+        }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "会議の全員向けに、**話者が話し終えてから通訳する逐次通訳**が使えます。対話的な議論を 2 言語で進められます",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        }
+      },
+      "panels": [
+        {
+          "id": "how-it-works",
+          "heading": "仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "各話者の発言後に通訳するターン制で、全参加者に提供される", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "開催者が共有会話用に 2 つの言語を選択する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "逐次通訳:会議とクライアントの要件", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "使い始めるには",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Teams デスクトップで、会議の開催者が逐次通訳をオンにする", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "逐次通訳:会議とクライアントの要件", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "開催者に Microsoft Copilot (Premium) と Copilot クレジットの支出ポリシーが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "前提条件とライセンス - 逐次通訳", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "会議のみ対応で通話は非対応。モバイル参加者は聞くことのみ可能", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "逐次通訳:会議とクライアントの要件", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "最大 50 人の小グループ向け（10〜15 人が理想）", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "逐次通訳:会議とクライアントの要件", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "同時通訳との違い",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "同時通訳は Copilot ライセンスを持つ参加者が選んだ言語で聞く方式で、月 20 時間が含まれる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "前提条件とライセンス - 同時通訳", "retrievedAt": "2026-12-16T09:00:00Z" }] },
+            { "text": "逐次通訳は別モードで、使用量ベースで別途請求される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "前提条件とライセンス - 逐次通訳", "retrievedAt": "2026-12-16T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "活用のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "2 言語の少人数ミーティングで、まず試して課金の見え方を確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "consecutive-interpretation", "term": "逐次通訳", "type": "feature", "oneLine": { "text": "Teams 会議で、会議の全員に向けて 2 言語間のバイリンガルな会話を共有できる通訳モード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "逐次通訳:会議とクライアントの要件", "retrievedAt": "2026-12-16T09:00:00Z" }] } },
+        { "termKey": "simultaneous-interpretation", "term": "同時通訳", "type": "feature", "oneLine": { "text": "Copilot ライセンスを持つ参加者が、選択した言語で会議をリアルタイムに聞けるモード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "冒頭", "retrievedAt": "2026-12-16T09:00:00Z" }] } },
+        { "termKey": "copilot-credits", "term": "Copilot クレジット", "type": "term", "oneLine": { "text": "逐次通訳の使用量ベースの課金に使われる単位。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "逐次通訳", "retrievedAt": "2026-12-16T09:00:00Z" }] } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "逐次通訳を聞くのに Copilot ライセンスは必要ですか？",
+          "answer": {
+            "text": "開催者が要件を満たしてオンにすれば、Copilot ライセンスの有無にかかわらず全参加者に提供されます。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "前提条件とライセンス - 逐次通訳", "retrievedAt": "2026-12-16T09:00:00Z" }]
+          }
+        },
+        {
+          "question": "管理者は通訳機能を止められますか？",
+          "answer": {
+            "text": "はい。Set-CsTeamsMeetingPolicy の -AIInterpreter で有効・無効を切り替えられ、同時通訳と逐次通訳の両方に適用されます。ただしポリシーを有効にしても、課金の前提条件は置き換わりません。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locator": "インタープリターのオンとオフを切り替える", "retrievedAt": "2026-12-16T09:00:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=557180",
+        "learn": [
+          { "title": "組織の通訳エージェントを管理する", "url": "https://learn.microsoft.com/ja-jp/microsoftteams/interpreter-agent-teams", "locale": "ja-jp" }
+        ]
+      }
+    }
+  ]
+}
