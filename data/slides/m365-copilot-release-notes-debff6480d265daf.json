@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-debff6480d265daf",
+      "kind": "update",
+      "kindSource": "tags",
+      "label": "アップデート",
+      "title": {
+        "ja": "Copilot ダッシュボードに Copilot の満足度メトリックが追加",
+        "subtitleJa": "Copilot の応答への評価（サムアップ／サムダウン）から、ユーザーの受け止め方を確認できます",
+        "en": "Satisfaction Rate Metric for Microsoft 365 Copilot in Copilot Dashboard [Web]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Viva Insights", "Microsoft Copilot"],
+        "categories": ["viva"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "Copilot の導入効果を把握したい**管理者**と、導入推進担当者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "評価の内訳を時系列やグループ別に見て、Copilot の価値を測れる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "対応は不要。ダッシュボードで確認できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "Copilot の応答に対する**サムアップ／サムダウンの割合**を、傾向やグループ別に確認できます",
+          "origin": "mrc",
+          "assertion": "fact",
+          "verification": "source-only"
+        }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "変更の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Microsoft 365 アプリ全体の Copilot 応答への評価のうち、サムアップの割合と数を表示", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "満足度", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "28 日単位で計算し、過去 6 か月の推移を週単位のグラフで確認できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "満足度 / 影響タブ", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "メトリックの選択から、特定のグループ別の傾向も確認できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "影響タブ", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "影響の確認",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "28 日以内に 5 人以上のユーザーから 30 件以上のフィードバックがある場合のみ表示", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "満足度の使用方法と解釈方法の詳細", "retrievedAt": "2026-12-17T00:00:00Z" }] },
+            { "text": "使用率が高く満足度が低いグループは、イネーブルメント候補になる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "満足度の使用方法と解釈方法の詳細", "retrievedAt": "2026-12-17T00:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-dashboard", "term": "Microsoft Copilot ダッシュボード", "type": "feature", "oneLine": { "text": "Viva Insights で Copilot の導入状況や影響を確認できるダッシュボード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "冒頭", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "satisfaction", "term": "満足度", "type": "feature", "oneLine": { "text": "Copilot の応答へのリアクションのうち、サムアップが占める割合を示すカード。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "満足度", "retrievedAt": "2026-12-17T00:00:00Z" }] } },
+        { "termKey": "label-update", "term": "アップデート", "type": "label", "oneLine": { "text": "既存機能への追加や変更を示す、リリースノート上の区分。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "満足度が表示されない場合は、どうしてですか？",
+          "answer": {
+            "text": "28 日以内に 5 人以上の一意のユーザーから 30 件以上のフィードバックがないと表示されず、カードにはフィードバック不足と示されます。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "満足度の使用方法と解釈方法の詳細", "retrievedAt": "2026-12-17T00:00:00Z" }]
+          }
+        },
+        {
+          "question": "満足度はどのように活用できますか？",
+          "answer": {
+            "text": "使用状況データと併せて見ると有効です。組織や職務で絞り込み、介入後の傾向を追うことで、イネーブルメントの効果も確認できます。",
+            "origin": "learn",
+            "assertion": "fact",
+            "verification": "verified",
+            "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locator": "満足度の使用方法と解釈方法の詳細", "retrievedAt": "2026-12-17T00:00:00Z" }]
+          }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Microsoft 365 の顧客向けの Microsoft Copilot ダッシュボードに接続する", "url": "https://learn.microsoft.com/ja-jp/viva/insights/org-team-insights/copilot-dashboard", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
