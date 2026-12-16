@@ -510,11 +510,11 @@ function knownJapaneseRoadmapSummary(event) {
     return "Learning Agent は Teams のチャット、メール、会議の文字起こしなどのメモリに基づき、ユーザーごとにホームページと学習体験をパーソナライズします。";
   }
 
-  if (/create dataverse agent users with microsoft entra agent/.test(text)) {
+  if (/^microsoft dataverse: create dataverse agent users with microsoft entra agent 's user account(?:\n|$)/.test(text)) {
     return "Microsoft Entra のエージェント ID を使って Dataverse のエージェント アプリケーション ユーザーを作成し、最小限の権限を持つセキュリティ ロールでデータにアクセスできます。";
   }
 
-  if (/orchestrate conversation distribution with natural language playbooks/.test(text)) {
+  if (/^dynamics 365 contact center: orchestrate conversation distribution with natural language playbooks(?:\n|$)/.test(text)) {
     return "Dynamics 365 Contact Center で自然言語のプレイブックを使い、会話の開始から解決まで状況の変化に応じて会話の配分を管理します。";
   }
 
@@ -890,11 +890,11 @@ function knownJapaneseRoadmapTitle(event) {
     return "Learning Agent のパーソナライズを強化";
   }
 
-  if (/create dataverse agent users with microsoft entra agent/.test(text)) {
+  if (/^microsoft dataverse: create dataverse agent users with microsoft entra agent 's user account(?:\n|$)/.test(text)) {
     return "Microsoft Entra のエージェント ID で Dataverse エージェント ユーザーを作成";
   }
 
-  if (/orchestrate conversation distribution with natural language playbooks/.test(text)) {
+  if (/^dynamics 365 contact center: orchestrate conversation distribution with natural language playbooks(?:\n|$)/.test(text)) {
     return "自然言語のプレイブックで会話の配分を管理";
   }
 
