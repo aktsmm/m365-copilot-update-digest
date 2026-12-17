@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-copilot-release-notes-f0f45130c225958b",
+      "kind": "update",
+      "kindSource": "manual",
+      "label": "アップデート",
+      "title": {
+        "ja": "Teams と LMS の課題で Copilot のスタータープロンプトを提供",
+        "subtitleJa": "教員が設定したプロンプトが、学生の Copilot チャットに最初から入ります",
+        "en": "Provide a Copilot starter prompt in Teams and LMS Assignments [Windows, Web, Android, iOS, Mac]"
+      },
+      "meta": {
+        "publishedJst": "2026-12-15",
+        "availability": [],
+        "status": "Update",
+        "products": ["Microsoft 365 Copilot"],
+        "categories": ["teams"],
+        "importance": "normal",
+        "cloudInstances": [],
+        "platforms": [],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Copilot release notes"
+      },
+      "audience": {
+        "who": { "text": "課題を作成する**教員**と、課題で Microsoft Copilot を使う学生", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Provide a Copilot starter prompt in Teams and LMS Assignments", "retrievedAt": "2026-12-17T06:00:00Z" }] },
+        "change": { "text": "課題に沿った指示が入った状態で Copilot を開始でき、プロンプト作成の手間が減る", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Personal impact", "retrievedAt": "2026-12-17T06:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "使うかどうかは教員が課題ごとに選べる", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Try this", "retrievedAt": "2026-12-17T06:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "教員が Student AI Guidelines からスタータープロンプトを提供すると、学生が Copilot を開いたときチャットにそのプロンプトが入っています", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-17T06:00:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "変更の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Teams と学習管理システム（LMS）の課題で、スタータープロンプトを提供できる", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-17T06:00:00Z" }] },
+            { "text": "学生が Copilot を開くと、教員のプロンプトがチャットに入った状態になる", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-17T06:00:00Z" }] },
+            { "text": "対象は Windows・Web・Android・iOS・Mac", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "見出しのプラットフォーム表記", "retrievedAt": "2026-12-17T06:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "impact-check",
+          "heading": "試す手順と影響",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "課題を開き Student AI Guidelines のプロンプトを追加 → 公開 → 学生画面で確認", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "Try this", "retrievedAt": "2026-12-17T06:00:00Z" }] },
+            { "text": "ガイドラインは情報提供であり、学生による AI 利用を技術的に禁止するものではない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/training/modules/guide-assessment-copilot-microsoft-teams/set-ai-guidelines-learners-teams-assignments", "locator": "Define AI use levels", "retrievedAt": "2026-12-17T06:00:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "student-ai-guidelines", "term": "Student AI Guidelines", "type": "feature", "oneLine": { "text": "課題ごとに AI 利用の期待を教員が定め、学生の課題画面に表示する Teams の機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/training/modules/guide-assessment-copilot-microsoft-teams/set-ai-guidelines-learners-teams-assignments", "locator": "冒頭", "retrievedAt": "2026-12-17T06:00:00Z" }] } },
+        { "termKey": "starter-prompt", "term": "スタータープロンプト", "type": "feature", "oneLine": { "text": "教員が用意し、学生が Copilot を開いたときチャットに入っている事前定義のプロンプト。", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-17T06:00:00Z" }] } },
+        { "termKey": "lms", "term": "LMS", "type": "term", "oneLine": { "text": "Learning Management System（学習管理システム）の略で、課題を配布・管理する仕組み。", "origin": "mrc", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15", "locator": "What changed", "retrievedAt": "2026-12-17T06:00:00Z" }] } }
+      ],
+      "qa": [
+        {
+          "question": "「AI を使わない」設定の課題でも Copilot は起動できますか？",
+          "answer": { "text": "Learn では、No AI use allowed を選ぶと学生画面に Copilot の起動オプションは表示されないとされています。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/training/modules/guide-assessment-copilot-microsoft-teams/set-ai-guidelines-learners-teams-assignments", "locator": "Learner view of a Teams assignment", "retrievedAt": "2026-12-17T06:00:00Z" }] }
+        },
+        {
+          "question": "AI ガイドラインの既定値は課題ごとに変えられますか？",
+          "answer": { "text": "既定レベルを設定でき、課題ごとに上書きできます。設定は Class Team ごとに保存され、Import Settings で他クラスへ複製できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/training/modules/guide-assessment-copilot-microsoft-teams/set-ai-guidelines-learners-teams-assignments", "locator": "Set default student AI use guidelines", "retrievedAt": "2026-12-17T06:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?tabs=all#2026-12-15",
+        "learn": [
+          { "title": "Teams の課題で学生向け AI ガイドラインを設定する", "url": "https://learn.microsoft.com/ja-jp/training/modules/guide-assessment-copilot-microsoft-teams/set-ai-guidelines-learners-teams-assignments", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
