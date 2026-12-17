@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-3e7b58de359f572d",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Microsoft Copilot の回答を Edge の閲覧データでパーソナライズ",
+        "subtitleJa": "Edge で見たページを手がかりに、より的確な回答を得られるようになります",
+        "en": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data"
+      },
+      "meta": {
+        "publishedJst": "2026-12-17",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Edge", "Microsoft Copilot (Microsoft 365)"],
+        "categories": ["copilot-chat", "edge-windows"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft Edge",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Microsoft Edge と Microsoft Copilot を使うユーザー**と、その管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "Edge で閲覧したページを Copilot に探してもらうなど、個人に合った回答を得られる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "unknown",
+        "summary": { "text": "管理者は、関連する既存ポリシー EdgeEntraCopilotPageContext の設定を確認しておける", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/edgeentracopilotpagecontext", "locator": "説明", "retrievedAt": "2026-12-17T06:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "Copilot が **Edge の閲覧データ（ページ内容を含む）** を使い、より関連性の高い回答を返します。例: 先週読んだ記事や、トラブル対応で見たページを探せます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Edge の閲覧データ（ページ内容を含む）を Copilot の回答に活用", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "例: 先週読んだ記事や、問題解決に使ったページを Copilot に尋ねる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "ロードマップ上の対象は Worldwide（標準マルチテナント）・Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "現在は開発中の段階で、提供月はロードマップに示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "既存の Edge サイド ペインの Copilot は、DLP で保護されたページの内容にアクセスできない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/edgeentracopilotpagecontext", "locator": "説明", "retrievedAt": "2026-12-17T06:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "事前準備",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "管理者: EdgeEntraCopilotPageContext でページ内容・閲覧履歴へのアクセスを制御できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/edgeentracopilotpagecontext", "locator": "説明", "retrievedAt": "2026-12-17T06:00:00Z" }] },
+            { "text": "提供前に、組織の Edge ポリシーと閲覧データの扱い方針を確認しておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "edge-browsing-data", "term": "Edge の閲覧データ", "type": "term", "oneLine": { "text": "Microsoft Edge で閲覧したページの内容など。Copilot の回答の手がかりになる。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "edge-entra-page-context", "term": "EdgeEntraCopilotPageContext", "type": "term", "oneLine": { "text": "Edge サイド ペインの Copilot によるページ内容・閲覧履歴などへのアクセスを制御するポリシー。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/edgeentracopilotpagecontext", "locator": "説明", "retrievedAt": "2026-12-17T06:00:00Z" }] } },
+        { "termKey": "dlp", "term": "データ損失防止（DLP）", "type": "term", "oneLine": { "text": "DLP ポリシーで保護されたページの内容には、Edge サイド ペインの Copilot はアクセスできない。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/edgeentracopilotpagecontext", "locator": "説明", "retrievedAt": "2026-12-17T06:00:00Z" }] } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能の開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップには提供月が示されていません。ロードマップ ID 583238 の更新を確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "管理者は閲覧データへのアクセスを制御できますか？",
+          "answer": { "text": "現行のサイド ペインの Copilot では、EdgeEntraCopilotPageContext ポリシーでページ内容・閲覧履歴へのアクセスを制御できます。この新機能に同じ設定が適用されるかは確認できていません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/edgeentracopilotpagecontext", "locator": "説明", "retrievedAt": "2026-12-17T06:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+        "learn": [
+          { "title": "EdgeEntraCopilotPageContext ポリシー", "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/edgeentracopilotpagecontext", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
