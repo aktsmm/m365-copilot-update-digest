@@ -3,18 +3,18 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-27474759111f8f42",
-      "kind": "in-development",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "開発中",
+      "label": "提供開始",
       "title": {
-        "ja": "Chat のモデル選択で従量課金（UBB）モデルが利用可能に（開発中）",
-        "subtitleJa": "管理者が割り当てたクレジットで、UBB が必要なモデルを選べるようになります",
+        "ja": "Chat のモデル セレクターから UBB モデルを利用可能に（提供開始）",
+        "subtitleJa": "管理者が割り当てたクレジットで、UBB が必要なモデルを選べます",
         "en": "Microsoft Copilot (Microsoft 365): Chat: Access to UBB models via the model selector"
       },
       "meta": {
-        "publishedJst": "2026-10-03",
+        "publishedJst": "2026-12-19",
         "availability": [],
-        "status": "In development",
+        "status": "Launched",
         "products": ["Microsoft Copilot (Microsoft 365)"],
         "categories": ["other"],
         "importance": "high",
@@ -25,26 +25,20 @@
       },
       "audience": {
         "who": { "text": "**Microsoft Copilot の Chat を使うユーザー**と、テナント管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-        "change": { "text": "使用量ベース課金（UBB）が必要なモデルを、Chat のモデル セレクターから選べるようになる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "使用量ベース課金（UBB）が必要なモデルを、Chat のモデル セレクターから選べる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
         "changeNature": "benefit"
       },
       "action": {
-        "required": "optional",
-        "summary": {
-          "text": "管理者は、使用量ベース課金と支出ポリシーを事前に確認しておくとよい",
-          "origin": "learn",
-          "assertion": "fact",
-          "verification": "verified",
-          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/usage-based-billing-overview-copilot-credits", "locator": "Microsoft 365 管理センターで使用量ベースの課金を管理する", "retrievedAt": "2026-10-15T15:50:00Z" }]
-        }
+        "required": "yes",
+        "summary": { "text": "ユーザーが UBB モデルを使うには、管理者によるクレジットの割り当てが必要", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "beforeAfter": {
-        "after": { "text": "Chat の**モデル セレクター**から UBB モデルを利用できます。管理者がクレジットを割り当てることで使えるようになります", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        "after": { "text": "Chat の**モデル セレクター**から UBB モデルを利用できます。管理者がクレジットを割り当てることで使えます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
       },
       "panels": [
         {
-          "id": "scope",
-          "heading": "開発中の範囲",
+          "id": "how-it-works",
+          "heading": "仕組み",
           "availability": "present",
           "priority": "core",
           "items": [
@@ -54,8 +48,8 @@
           ]
         },
         {
-          "id": "constraints",
-          "heading": "制約・注意",
+          "id": "how-to-start",
+          "heading": "使い始めるには",
           "availability": "present",
           "priority": "core",
           "items": [
@@ -63,8 +57,8 @@
           ]
         },
         {
-          "id": "prepare",
-          "heading": "準備しておくこと",
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
           "availability": "present",
           "priority": "detail",
           "items": [
@@ -77,7 +71,7 @@
         { "termKey": "ubb", "term": "使用量ベース課金（UBB）", "type": "term", "oneLine": { "text": "Copilot クレジットで測定される実際の使用量に基づいて課金されるモデル。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/usage-based-billing-overview-copilot-credits", "locator": "冒頭", "retrievedAt": "2026-10-15T15:50:00Z" }] } },
         { "termKey": "copilot-credits", "term": "Copilot クレジット", "type": "term", "oneLine": { "text": "使用量ベース課金が適用される対象サービスの共通通貨。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/usage-based-billing-overview-copilot-credits", "locator": "Copilot クレジットを理解する", "retrievedAt": "2026-10-15T15:50:00Z" }] } },
         { "termKey": "spending-policy", "term": "支出ポリシー", "type": "feature", "oneLine": { "text": "Copilot クレジットを使えるユーザーや支出制限を管理者が設定する仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/usage-based-billing-overview-copilot-credits", "locator": "コスト管理ダッシュボードを使用する", "retrievedAt": "2026-10-15T15:50:00Z" }] } },
-        { "termKey": "label-in-dev", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能の開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
