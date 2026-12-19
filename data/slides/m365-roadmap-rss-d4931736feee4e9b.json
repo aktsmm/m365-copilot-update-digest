@@ -3,21 +3,21 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-d4931736feee4e9b",
-      "kind": "rolling-out",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "展開中",
+      "label": "提供開始",
       "title": {
-        "ja": "SharePoint で HTML ページの展開が開始",
+        "ja": "SharePoint で HTML ページの作成・表示が可能に（提供開始）",
         "subtitleJa": "Copilot で作成、または持ち込んだ HTML を、ページとして表示・編集・共有できます",
         "en": "SharePoint: HTML pages"
       },
       "meta": {
-        "publishedJst": "2026-11-11",
+        "publishedJst": "2026-12-19",
         "availability": [],
-        "status": "Rolling out",
+        "status": "Launched",
         "products": ["SharePoint", "Microsoft Copilot (Microsoft 365)"],
         "categories": ["sharepoint"],
-        "importance": "normal",
+        "importance": "notable",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": ["Web"],
         "productArea": "SharePoint",
@@ -68,13 +68,13 @@
           ]
         },
         {
-          "id": "rollout-scope",
-          "heading": "展開範囲",
+          "id": "related-features",
+          "heading": "関連機能との違い",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "提供範囲は Worldwide（標準マルチテナント）", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
-            { "text": "ロードマップ上は Targeted Release のタグがあり、提供月は示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+            { "text": "既存の ASPX ページに加わる、新しい表現方法という位置付け", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提供範囲は Worldwide（標準マルチテナント）", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
           ]
         },
         {
@@ -92,12 +92,12 @@
         { "termKey": "copilot-in-sharepoint", "term": "Copilot in SharePoint", "type": "product", "oneLine": { "text": "自然言語で質問やワークフロー実行、サイト・ページ・Office ファイルの作成ができる SharePoint の Copilot。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/sharepoint/copilot-in-sharepoint-get-started", "locator": "冒頭", "retrievedAt": "2026-10-23T10:30:00Z" }] } },
         { "termKey": "html-page", "term": "HTML ページ", "type": "feature", "oneLine": { "text": "ページ ライブラリに保存した HTML を、SharePoint のページとして表示できる機能。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
         { "termKey": "aspx-page", "term": "ASPX ページ", "type": "term", "oneLine": { "text": "SharePoint の既存のページ形式。HTML ページはこれと並んで使える。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
-        { "termKey": "label-rollout", "term": "展開中", "type": "label", "oneLine": { "text": "ロードマップ上で、提供の展開が始まっている状態（Rolling out）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         {
           "question": "いつから使えるようになりますか？",
-          "answer": { "text": "ロードマップに提供月は示されておらず、展開中の段階です。反映時期は Roadmap の更新で確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          "answer": { "text": "ロードマップ上のステータスは提供開始（Launched）で、提供月は示されていません。提供範囲は Worldwide（標準マルチテナント）です。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
         },
         {
           "question": "利用にライセンスは必要ですか？",
