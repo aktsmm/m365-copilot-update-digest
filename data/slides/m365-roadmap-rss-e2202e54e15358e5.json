@@ -3,21 +3,21 @@
   "slides": [
     {
       "key": "m365-roadmap-rss-e2202e54e15358e5",
-      "kind": "rolling-out",
+      "kind": "ga",
       "kindSource": "ring",
-      "label": "展開中",
+      "label": "提供開始",
       "title": {
-        "ja": "管理センターに Copilot コネクタの使用状況レポートが登場（展開中）",
+        "ja": "管理センターに Copilot コネクタの使用状況レポートが登場",
         "subtitleJa": "コネクタが Microsoft Copilot でどれだけ使われているかを把握できます",
         "en": "Microsoft 365 admin center: Usage reports – Microsoft 365 Copilot Connectors"
       },
       "meta": {
-        "publishedJst": "2026-11-05",
+        "publishedJst": "2026-12-19",
         "availability": [],
-        "status": "Rolling out",
-        "products": ["Microsoft 365 Copilot"],
+        "status": "Launched",
+        "products": ["Microsoft 365 Copilot", "Microsoft Copilot (Microsoft 365)", "Microsoft 365 admin center"],
         "categories": ["agents", "admin"],
-        "importance": "notable",
+        "importance": "high",
         "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
         "platforms": ["Android", "Desktop", "iOS", "Mac", "Web"],
         "productArea": "Microsoft 365 Copilot",
@@ -68,12 +68,12 @@
           ]
         },
         {
-          "id": "rollout-scope",
-          "heading": "展開範囲",
+          "id": "related-features",
+          "heading": "提供範囲",
           "availability": "present",
           "priority": "detail",
           "items": [
-            { "text": "Worldwide（Standard Multi-Tenant）で展開中。Android / iOS / Mac / Web / Desktop が対象", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Worldwide（Standard Multi-Tenant）で提供。Android / iOS / Mac / Web / Desktop が対象", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
             { "text": "データはユーザーの操作から 1 時間以内に更新される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/activity-reports/microsoft-365-copilot-connectors-usage", "locator": "冒頭", "retrievedAt": "2026-11-05T06:50:00Z" }] }
           ]
         },
@@ -91,7 +91,7 @@
       "glossary": [
         { "termKey": "copilot-connectors", "term": "Copilot Connectors", "type": "feature", "oneLine": { "text": "組織のコンテンツに基づく Copilot の応答（引用付き）を可能にするコネクタ。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/activity-reports/microsoft-365-copilot-connectors-usage", "locator": "レポートを解釈する", "retrievedAt": "2026-10-18T00:00:00Z" }] } },
         { "termKey": "usage-report", "term": "使用状況レポート", "type": "feature", "oneLine": { "text": "Microsoft 365 管理センターで、組織内のサービス利用状況を確認できるレポート。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/activity-reports/microsoft-365-copilot-connectors-usage", "locator": "冒頭", "retrievedAt": "2026-10-18T00:00:00Z" }] } },
-        { "termKey": "label-rolling-out", "term": "展開中", "type": "label", "oneLine": { "text": "ロードマップ上で、提供の展開が進んでいる段階（Rolling out）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+        { "termKey": "label-ga", "term": "提供開始", "type": "label", "oneLine": { "text": "ロードマップ上で、提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
       ],
       "qa": [
         { "question": "アクティブな使用としてカウントされる操作は？", "answer": { "text": "Microsoft Copilot ライセンスを持つユーザーがプロンプトを送り、コネクタに基づく応答を受け取った場合です。アプリを開くだけではカウントされません。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/activity-reports/microsoft-365-copilot-connectors-usage", "locator": "FAQ", "retrievedAt": "2026-10-18T00:00:00Z" }] } },
