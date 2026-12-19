@@ -502,6 +502,11 @@ function knownJapaneseRoadmapSummary(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/^microsoft 365 admin center:\s*usage reports?\s*[–—-]\s*microsoft 365 copilot connectors\n/.test(text) &&
+      /connector powered(?:\.\.\.|…)\s*$/.test(text)) {
+    return "Microsoft 365 管理センターに Copilot コネクタの利用状況レポートが追加されます。組織は Microsoft 365 Copilot でのコネクタの詳細な利用状況や、コネクタ全体の活動状況を把握できます。";
+  }
+
   if (/finops - agent value metrics/.test(text)) {
     return "Microsoft 365 管理センターのエージェント レジストリと詳細画面の新しいコスト タブで、AI の価値やタスク完了率を確認し、エージェントのコストと成果を比較できます。";
   }
