@@ -734,6 +734,10 @@ function knownJapaneseRoadmapSummary(event) {
     return "SharePoint で Copilot を使って HTML ページを作成したり、外部で作成した HTML をアップロードしたりできます。ページ ライブラリに保存後、SharePoint ページとして表示、編集、共有でき、既存の ASPX ページと並べて表現の幅を広げられます。";
   }
 
+  if (/microsoft edge: separate copilot conversations across browser tabs/.test(text)) {
+    return "Edge の Copilot でブラウザーのタブごとに会話を分け、複数の会話を同時に開けるようになります。タブを切り替えると、そのタブに関連付けられた会話が表示されます。既存のタブや Copilot の会話から開いたタブでは、その会話が引き継がれます。";
+  }
+
   if (/add agents and skills from the plus menu/.test(text)) {
     return "Copilot のプラス (+) メニューから [作業内容の追加] を選び、[エージェントとスキル] タブで専用タスク向けのエージェントやスキルをプロンプトに追加できます。/ や @ の入力でも呼び出せます。";
   }
