@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-86264e9a5fce73f5",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Edge の Copilot がブラウザー タブごとに会話を分けて保持（開発中）",
+        "subtitleJa": "複数の会話を同時に開いたまま、タブを切り替えて使えるようになります",
+        "en": "Microsoft Edge: Separate Copilot conversations across browser tabs"
+      },
+      "meta": {
+        "publishedJst": "2026-12-19",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Edge"],
+        "categories": ["edge-windows"],
+        "importance": "normal",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft Edge",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Edge で Microsoft Copilot を使うユーザー**と、Edge の Copilot 機能を管理する管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "タブごとに会話が分かれ、複数の会話を同時に開いたままにできる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "現時点で必須の対応は示されていない。提供時期の更新を待つ", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "タブを切り替えると、そのタブに紐づく Copilot の会話が表示されます。既存のタブや会話から開いたタブは、その会話を引き継ぎます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "提供される内容",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Edge の Copilot が、ブラウザー タブをまたいで別々の会話をサポート", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "タブを切り替えると、そのタブに関連付けられた会話を表示", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "既存のタブや Copilot の会話から開いたタブは、同じ会話を保持", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "提供範囲・段階",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "段階は開発中（In development）。提供時期はまだ示されていない", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "クラウド環境は Worldwide（Standard Multi-Tenant）、プラットフォームは Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "事前に確認しておくこと",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Edge の Copilot 機能は Edge 管理サービスの［Copilot］タブで有効・無効を構成できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-management-service-copilot-features", "locator": "これらの機能の構成方法", "retrievedAt": "2026-12-19T05:30:00Z" }] },
+            { "text": "提供開始に備え、現在の Copilot 関連ポリシーの設定内容を整理しておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-edge", "term": "Copilot モード（Edge）", "type": "feature", "oneLine": { "text": "Edge をインテリジェントなワークスペースに変える、AI 機能をまとめた体験。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-management-service-copilot-features", "locator": "冒頭", "retrievedAt": "2026-12-19T05:30:00Z" }] } },
+        { "termKey": "edge-mgmt", "term": "Edge 管理サービス", "type": "product", "oneLine": { "text": "［Copilot］タブで各機能の有効・無効を選び、構成ポリシーに割り当てる管理画面。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-management-service-copilot-features", "locator": "これらの機能の構成方法", "retrievedAt": "2026-12-19T05:30:00Z" }] } },
+        { "termKey": "label-dev", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップで、機能がまだ開発段階にあることを示す状態。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつから使えるようになりますか？",
+          "answer": { "text": "ロードマップでは開発中で、提供月は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "管理者は Edge の Copilot 機能を制御できますか？",
+          "answer": { "text": "Edge 管理サービスの［Copilot］タブで、ツール バーの Copilot アイコンなどの機能ごとに有効・無効を選べます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-management-service-copilot-features", "locator": "これらの機能の構成方法", "retrievedAt": "2026-12-19T05:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+        "learn": [
+          { "title": "Copilot 機能の構成（Microsoft Edge）", "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-management-service-copilot-features", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
