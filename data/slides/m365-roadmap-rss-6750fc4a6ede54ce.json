@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-6750fc4a6ede54ce",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Copilot Cowork が GCC High 向けに開発中",
+        "subtitleJa": "成果を伝えるだけで、仕事の実行を Copilot に任せられます",
+        "en": "Microsoft Copilot (Microsoft 365): Cowork for GCC High"
+      },
+      "meta": {
+        "publishedJst": "2026-12-22",
+        "availability": [],
+        "status": "In development",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["agents"],
+        "importance": "normal",
+        "cloudInstances": ["GCC High"],
+        "platforms": ["Android", "iOS", "Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**GCC High 環境で Microsoft Copilot を使う組織**のユーザーと管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "望む成果を伝えるだけで、メール・会議・ファイル・データを踏まえた作業を任せられる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "現時点で対応は不要。提供範囲は Android・iOS・Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "Cowork が、**メール・会議・メッセージ・ファイル・データを土台に**、依頼した成果の作業を進めます", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "対象クラウドは GCC High、対象プラットフォームは Android・iOS・Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "Cowork は、メール送信・会議設定・ドキュメント作成・Teams 投稿などを代行する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/", "locator": "Coworkとは?", "retrievedAt": "2026-12-22T00:40:00Z" }] },
+            { "text": "Cowork は、仕事や学校用アカウント向けに一般提供されている", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/", "locator": "Note", "retrievedAt": "2026-12-22T00:40:00Z" }] }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Cowork は、メール送信や会議設定など重要な操作の前に承認を求める", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/", "locator": "Cowork の使い方", "retrievedAt": "2026-12-22T00:40:00Z" }] },
+            { "text": "Government Community Cloud (GCC) では、アクセスと機能が世界全体向けと異なる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/", "locator": "Note", "retrievedAt": "2026-12-22T00:40:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "準備のポイント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "GCC では、計画の確認とすべてのアクションの承認が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/", "locator": "制御を維持する", "retrievedAt": "2026-12-22T00:40:00Z" }] },
+            { "text": "GCC High の提供時期と機能範囲は、ロードマップの更新を確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "cowork", "term": "Copilot Cowork", "type": "feature", "oneLine": { "text": "ユーザーに代わってメール送信や会議設定、ドキュメント作成などのタスクを実行する機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/", "locator": "冒頭", "retrievedAt": "2026-12-22T00:40:00Z" }] } },
+        { "termKey": "gcc-high", "term": "GCC High", "type": "term", "oneLine": { "text": "ロードマップ上で示されている、提供対象のクラウド インスタンスの 1 つ。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "skills", "term": "スキル", "type": "term", "oneLine": { "text": "Cowork が特定の種類のタスクを行うために読み込む専門機能。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/", "locator": "Skills", "retrievedAt": "2026-12-22T00:40:00Z" }] } },
+        { "termKey": "label-dev", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能の開発が進められている段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "Cowork は何ができますか？",
+          "answer": { "text": "メール送信、会議のスケジュール、ドキュメント作成、Teams への投稿、ファイル管理などを実行できます。実行前に承認を求めます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/", "locator": "Coworkとは?", "retrievedAt": "2026-12-22T00:40:00Z" }] }
+        },
+        {
+          "question": "GCC High と GCC では同じ機能ですか？",
+          "answer": { "text": "Learn では GCC の機能が世界全体向けと異なると説明されています。GCC High の詳細は確認できていません。", "origin": "learn", "assertion": "inference", "verification": "unverified" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+        "learn": [{ "title": "Copilot Cowork の概要", "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/cowork/", "locale": "ja-jp" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
