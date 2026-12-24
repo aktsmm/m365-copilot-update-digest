@@ -446,6 +446,28 @@ export function isSameSourceText(left, right) {
   return shorter.length >= 40 && longer.includes(shorter);
 }
 
+// Compare events ignoring volatile fields (timestamps, translation outputs that differ
+// between runs) and object key order: a newly added relatedDocuments key sits at the end
+// on the first run and after url on the next one, which must not count as a change.
+export function hasSameEventContent(left, right) {
+  const canonical = (value) => {
+    if (Array.isArray(value)) {
+      return value.map(canonical);
+    }
+    if (value && typeof value === "object") {
+      return Object.fromEntries(
+        Object.keys(value).sort().map((key) => [key, canonical(value[key])]),
+      );
+    }
+    return value;
+  };
+  const stableKey = (evt) => {
+    const { capturedAt, sourceLastSeen, titleJa, summaryJa, generatedAt, ...rest } = evt;
+    return canonical(rest);
+  };
+  return JSON.stringify(left.map(stableKey)) === JSON.stringify(right.map(stableKey));
+}
+
 function findExistingEvent(event, existingById, existingByLogicalKey) {
   return (
     existingById.get(event.id) ??
@@ -3572,23 +3594,7 @@ async function main() {
 
     const logPath = path.join(eventsDir, `${date}.json`);
     const existingLog = await readJson(logPath, null);
-    // Compare events ignoring volatile fields (timestamps and translation
-    // outputs that may differ slightly between runs) so regeneration from
-    // the same source data produces identical output (no drift loop).
-    const stableKey = (evt) => {
-      const {
-        capturedAt,
-        sourceLastSeen,
-        titleJa,
-        summaryJa,
-        generatedAt,
-        ...rest
-      } = evt;
-      return rest;
-    };
-    const sameEvents =
-      JSON.stringify((existingLog?.events ?? []).map(stableKey)) ===
-      JSON.stringify(sortedEvents.map(stableKey));
+    const sameEvents = hasSameEventContent(existingLog?.events ?? [], sortedEvents);
     // When events are otherwise unchanged, still apply text fixups so that
     // translation-quality improvements (e.g. を接地する→をグラウンディングする)
     // are reflected in the persisted events and markdown even on re-runs.
