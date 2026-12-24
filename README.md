@@ -99,7 +99,7 @@ npm test
 
 **`pull_request_target` の許可が必要です。** GitHub は 2026-12-02 から、公開リポジトリで `pull_request_target` を既定でブロックしています。許可がないと `validate-generated-pr.yml` / `request-copilot-review.yml` / `redeploy-pages-after-generated-pr-merge.yml` は、ジョブが作られずログも残らない `startup_failure` になり、Copilot の PR が検証されず自動マージされません（「workflow file issue」と表示されますが YAML の問題ではありません）。許可はリポジトリの Actions ポリシー `config/actions-policy.json` で行い、設定し直すときは `gh api -X POST repos/<owner>/<repo>/actions/policies -H "X-GitHub-Api-Version: 2026-03-10" --input config/actions-policy.json` を実行します。`pull_request_target` を使うワークフローを増やしたら、同じファイルの `include` に追加します（`tests/actions-policy.test.mjs` が食い違いを検出します）。`npm run health`（「Pipeline status」Issue）は、直近 72 時間の `startup_failure` があれば先頭に出します。
 
-**自動再生成は 3 回までです。** `validate-generated-pr.yml` の「Auto-fix canonical generated outputs」は、PR ブランチと正規の生成物が食い違うと再生成してコミットし、再検証に回します。再生成のたびに内容が変わり続ける（機械翻訳の揺れなど）と無限に繰り返して失敗の通知が溢れるため、PR のベース以降の `chore: regenerate canonical digest outputs` が 3 件に達したら、それ以上プッシュせず「do not converge」で失敗して止めます(`tests/autofix-loop-cap.test.mjs`)。機械翻訳は呼ぶたびに訳文が変わるため、元文が抜粋の切り方や先頭文の有無だけで違う場合（`isSameSourceText`）は、キャッシュ済みの日本語訳を再利用して再翻訳しません。
+**自動再生成は 3 回までで、直せた場合は失敗にしません。** `validate-generated-pr.yml` の「Auto-fix canonical generated outputs」は、PR ブランチと正規の生成物が食い違うと再生成してコミットし、再検証に回します。押した実行は、次の検証が `concurrency` でキャンセルするまで待つため、直せた場合は赤い「失敗」になりません（次の検証が始まらなければ失敗のままです）。`generatedAt` などの時刻だけの差分は、押さずに捨てます。また、収集は「変化なし」をキーの順序を無視して判定します（`hasSameEventContent`）。関連ドキュメントを足した PR で 2 回目の再生成に必ず差分が出ていたためです。再生成のたびに内容が変わり続ける（機械翻訳の揺れなど）と無限に繰り返して失敗の通知が溢れるため、PR のベース以降の `chore: regenerate canonical digest outputs` が 3 件に達したら、それ以上プッシュせず「do not converge」で失敗して止めます(`tests/autofix-loop-cap.test.mjs`)。機械翻訳は呼ぶたびに訳文が変わるため、元文が抜粋の切り方や先頭文の有無だけで違う場合（`isSameSourceText`）は、キャッシュ済みの日本語訳を再利用して再翻訳しません。
 
 M365 / Copilot Studio の主資料は **Microsoft Learn MCP で確認する対象製品の Microsoft 公式ドキュメント**です。GitHub Copilot は調査を実行するエージェントであって、GitHub の製品資料を M365 の主資料にするという意味ではありません。GitHub 連携など更新との関係が確認できる場合は、`docs.github.com` の公式資料も根拠付きの補足として採用できます。表示は Microsoft の主資料を先に並べます。GitHub 資料しかない項目は、Microsoft 主資料の MCP 調査候補として残します。
 
@@ -107,7 +107,7 @@ M365 / Copilot Studio の主資料は **Microsoft Learn MCP で確認する対�
 
 **関連ドキュメントは日本語版を優先**します。`ja-jp` 版を実際に取得して文書の本文・見出しを確認し、英語へリダイレクトされただけの場合は日本語版ありと扱いません。日本語版が確認できないときは元の確認済み文書を残します。既存の英語資料も補完バッチの対象となり、日本語確認後は `localePreference: "ja-jp"` を記録して繰り返し照会を防ぎます。原文リンクそのものは元ソースの URL を維持します。
 
-`config/related-documents.json` はイベント ID をキーに、入力 fingerprint、確認日時、`verified` / `not-found` / `error`、文書一覧と出典を保持します。MCP 補完は `mcpStatus` と本文との対応根拠 `evidence` も保存します。MCP が使えず既知の公式ページを直接確認した資料は `provenance: "reference"` と根拠を保存し、MCP 利用済みとは扱いません。確認済み結果は再利用し、MCP の未発見は7日後、エラーは1日後に再調査します。障害時も確認済み資料を維持します。通常収集の本文リンク補完は最大12項目・24ページ取得、MCP 補完は最大6項目・各3候補の本文照合に制限します。リダイレクト先も公式ホストを検証し、取得にはタイムアウトと容量上限を設けます。失敗は警告とキャッシュのエラー欄、`data/run-summary.json` の関連資料集計に残ります。
+`config/related-documents.json` はイベント ID をキーに、入力 fingerprint、確認日時、`verified` / `not-found` / `error`、文書一覧と出典を保持します。MCP 補完は `mcpStatus` と本文との対応根拠 `evidence` も保存します。MCP が使えず既知の公式ページを直接確認した資料は `provenance: "reference"` と根拠を保存し、MCP 利用済みとは扱いません。確認済み結果は再利用し、MCP の未発見は、続くほど間隔を延ばして再調査します（7日 → 30日 → 90日。毎週全件を調べ直すと調査待ちが処理数を超えて減らないため）。エラーは1日後に再調査します。障害時も確認済み資料を維持します。通常収集の本文リンク補完は最大12項目・24ページ取得、MCP 補完は最大6項目・各3候補の本文照合に制限します。リダイレクト先も公式ホストを検証し、取得にはタイムアウトと容量上限を設けます。失敗は警告とキャッシュのエラー欄、`data/run-summary.json` の関連資料集計に残ります。
 
 過去分の補完は、先に対象を確認してから保存します（イベント JSON や翻訳を直接書き換えません）。
 

@@ -16,7 +16,7 @@ const script = text.slice(runStart, runEnd).split("\n").map((line) => line.repla
 const git = (cwd, ...args) => spawnSync("git", args, { cwd, encoding: "utf8" });
 const haveBash = spawnSync("bash", ["-c", "true"]).status === 0;
 
-function simulate(driftFor) {
+function simulate(driftFor, drift = (i) => `{"flip":${i}}\n`) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "autofix-"));
   try {
     const repo = path.join(root, "repo");
@@ -42,10 +42,10 @@ function simulate(driftFor) {
     git(repo, "push", "-q", "origin", "pr");
     fs.writeFileSync(path.join(root, "autofix.sh"), script);
 
-    const env = { ...process.env, PR_USER_LOGIN: "copilot-swe-agent", PR_TITLE: "chore: improve digest automation 2026-11-18", PR_BODY: "Generated from data/events/2026-11-18.json", PR_HEAD_REF: "pr", PR_BASE_SHA: base };
+    const env = { ...process.env, RERUN_WAIT_SECONDS: "0", PR_USER_LOGIN: "copilot-swe-agent", PR_TITLE: "chore: improve digest automation 2026-11-18", PR_BODY: "Generated from data/events/2026-11-18.json", PR_HEAD_REF: "pr", PR_BASE_SHA: base };
     const exits = [];
     for (let i = 1; i <= 8; i += 1) {
-      if (i <= driftFor) fs.writeFileSync(path.join(repo, "config/summary-ja-cache.json"), `{"flip":${i}}\n`);
+      if (i <= driftFor) fs.writeFileSync(path.join(repo, "config/summary-ja-cache.json"), drift(i));
       const result = spawnSync("bash", [path.join(root, "autofix.sh")], { cwd: repo, env, encoding: "utf8" });
       exits.push({ code: result.status, out: `${result.stdout}${result.stderr}` });
       if (result.status === 0) break;
@@ -74,6 +74,13 @@ test("a regeneration that converges within the cap still passes", { skip: !haveB
   const { exits, pushed } = simulate(2);
   assert.equal(pushed, 2);
   assert.equal(exits.at(-1).code, 0);
+});
+
+test("a later timestamp-only drift is discarded without pushing", { skip: !haveBash }, () => {
+  const { exits, pushed } = simulate(2, (i) => `{\n  "generatedAt": "${i}"\n}\n`);
+  assert.equal(pushed, 1, "only the first write, which adds the line, is a real change");
+  assert.equal(exits.at(-1).code, 0);
+  assert.match(exits.at(-1).out, /Only timestamps changed/);
 });
 
 test("the step receives the PR base SHA to count only this PR's regenerations", () => {

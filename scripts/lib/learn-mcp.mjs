@@ -348,6 +348,11 @@ export async function enrichLearnDocuments(events, cache, {
         const primary = documents.some((document) =>
           document.provenance === "mcp" && !isSupplementaryDocument(document));
         const error = verified[event.id]?.error || (!documents.length ? previous?.error : undefined);
+        // 見つからない更新を毎週調べ直すと、調査待ちが処理数を上回って減らない。続けて未発見なら間隔を 7→30→90 日に延ばす
+        const notFoundStreak = !primary && !error
+          ? (previous?.mcpStatus === "not-found" ? (previous.notFoundStreak ?? 1) + 1 : 1)
+          : 0;
+        const retryDays = error ? 1 : [7, 30, 90][Math.min(notFoundStreak, 3) - 1];
         cache[event.id] = {
           inputFingerprint: documentFingerprint(event),
           status: documents.length ? "verified" : error ? "error" : "not-found",
@@ -356,8 +361,9 @@ export async function enrichLearnDocuments(events, cache, {
           documents,
           mcpStatus: primary ? "verified" : error ? "error" : "not-found",
           ...(!primary ? {
-            mcpRetryAfter: new Date(Date.parse(now) + (error ? 1 : 7) * 86_400_000).toISOString(),
+            mcpRetryAfter: new Date(Date.parse(now) + retryDays * 86_400_000).toISOString(),
           } : {}),
+          ...(notFoundStreak ? { notFoundStreak } : {}),
           ...(error ? { error } : {}),
         };
         if (primary) outcome.verified += 1;
