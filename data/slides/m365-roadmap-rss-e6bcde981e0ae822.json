@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-e6bcde981e0ae822",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Copilot Studio のワークフローを共同所有者と共有（GCC・開発中）",
+        "subtitleJa": "作成者が他のユーザーを共同所有者にして、一緒に編集・管理できます",
+        "en": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC"
+      },
+      "meta": {
+        "publishedJst": "2026-12-29",
+        "availability": [],
+        "status": "In development",
+        "products": ["Copilot Studio"],
+        "categories": ["copilot-studio"],
+        "importance": "notable",
+        "cloudInstances": ["GCC"],
+        "platforms": ["Web"],
+        "productArea": "Copilot Studio",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**Copilot Studio でワークフローを作る人**と、GCC 環境の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "ワークフローを共同所有者と共有し、閲覧・編集・管理を分担できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中のため現時点の対応は不要。提供時に共有前の接続と権限の確認が必要", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "ワークフローページまたはデザイナーから共有し、**共同所有者が編集と実行**まで行えるようになります", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ワークフローページまたはデザイナーから、他のユーザーを共同所有者として共有", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "共同所有者はワークフローを閲覧・編集・管理できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "共有を開き直すと、共有先のユーザーを確認できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "共有前に、ワークフローが使う接続とその権限を確認する", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "接続ごとに、エンドユーザーアカウントか共有アカウントかを選べる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/manage-connections-workflow", "locator": "冒頭", "retrievedAt": "2026-12-29T07:30:00Z" }] },
+            { "text": "提供対象は GCC、プラットフォームは Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "事前に準備すること",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "接続の確認は、デザイナーの「その他のオプション」→「接続の管理」から行う", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/manage-connections-workflow", "locator": "各接続参照のアカウントを選択してください", "retrievedAt": "2026-12-29T07:30:00Z" }] },
+            { "text": "共有前に、共有アカウントで動く接続が意図した範囲か見直す", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "workflow", "term": "ワークフロー", "type": "feature", "oneLine": { "text": "Copilot Studio で構築する、繰り返し作業を自動化する体験。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/flows-overview", "locator": "冒頭", "retrievedAt": "2026-12-29T07:30:00Z" }] } },
+        { "termKey": "co-owner", "term": "共同所有者", "type": "term", "oneLine": { "text": "ワークフローを閲覧・編集・管理できる共有先のユーザー。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "connection-ref", "term": "接続参照", "type": "term", "oneLine": { "text": "コネクタを使うステップが、接続先サービスにサインインするための参照。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/manage-connections-workflow", "locator": "冒頭", "retrievedAt": "2026-12-29T07:30:00Z" }] } },
+        { "termKey": "label-dev", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、開発が進行中でまだ提供されていない段階。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "共有するとワークフローの接続はどう扱われますか？",
+          "answer": { "text": "接続参照ごとに、実行する各人のアカウントか、選んだ共有アカウントかを指定できます。共有前に接続と権限を確認してください。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/manage-connections-workflow", "locator": "冒頭", "retrievedAt": "2026-12-29T07:30:00Z" }] }
+        },
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップ上は開発中で、提供時期の月は示されていません。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583880",
+        "learn": [
+          { "title": "ワークフロー概要（Microsoft Copilot）", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/flows-overview", "locale": "ja-jp" },
+          { "title": "ワークフローの接続を管理する", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/workflows-experience/manage-connections-workflow", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
