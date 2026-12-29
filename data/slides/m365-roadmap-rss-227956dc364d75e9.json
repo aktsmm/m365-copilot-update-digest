@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-227956dc364d75e9",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Copilot Studio のワークフローで、サービス プリンシパルを所有者に設定可能に（GCC High）",
+        "subtitleJa": "個人アカウントではなく、Entra アプリ登録をワークフローの所有者にできます",
+        "en": "Copilot Studio: Service principal owner for workflows in GCC High"
+      },
+      "meta": {
+        "publishedJst": "2026-12-29",
+        "availability": [],
+        "status": "In development",
+        "products": ["Copilot Studio", "Microsoft Copilot Studio"],
+        "categories": ["copilot-studio"],
+        "importance": "normal",
+        "cloudInstances": ["GCC High"],
+        "platforms": ["Web"],
+        "productArea": "Copilot Studio",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "GCC High 環境で **Copilot Studio のワークフローを作成・管理する人**と管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "ワークフローの所有者を、特定の個人ではなくサービス プリンシパルにできる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "開発中の段階のため、現時点で必須の対応はない", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "beforeAfter": {
+        "after": { "text": "ワークフローを**サービス プリンシパル（Microsoft Entra アプリ登録）**が所有できるようになります", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "対象範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "ワークフローの所有者に、Entra アプリ登録のサービス プリンシパルを指定できる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "提供範囲は GCC High、プラットフォームは Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+            { "text": "ロードマップ上の段階は開発中", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "参考: Power Automate では、サービス プリンシパルは非対話型でライセンスを関連付けられない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-automate/change-cloud-flow-owner", "locator": "サービス プリンシパル アプリケーションのユーザー", "retrievedAt": "2026-12-29T07:30:00Z" }] },
+            { "text": "参考: Power Automate では、実行に接続をサービス プリンシパルと共有する必要がある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-automate/change-cloud-flow-owner", "locator": "フローに対するサービス プリンシパル アプリケーション ユーザーの所有権", "retrievedAt": "2026-12-29T07:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "準備のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "所有者の退職・異動で止まらない運用に向け、利用する Entra アプリ登録を整理しておく", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" },
+            { "text": "参考: Power Automate では、所有者がサービス プリンシパルなら所有権が退職者に紐づかない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-automate/change-cloud-flow-owner", "locator": "フローに対するサービス プリンシパル アプリケーション ユーザーの所有権", "retrievedAt": "2026-12-29T07:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "service-principal", "term": "サービス プリンシパル", "type": "term", "oneLine": { "text": "Azure や Power Platform のリソースを所有・管理できる、アプリケーションを表す人以外のセキュリティ ID。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-automate/change-cloud-flow-owner", "locator": "サービス プリンシパル アプリケーションのユーザー", "retrievedAt": "2026-12-29T07:30:00Z" }] } },
+        { "termKey": "entra-app-registration", "term": "Entra アプリ登録", "type": "term", "oneLine": { "text": "Microsoft Entra に登録するアプリケーションの定義で、ここではワークフロー所有者の元になる。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "gcc-high", "term": "GCC High", "type": "term", "oneLine": { "text": "ロードマップで提供範囲に示された、米国政府向けのクラウド環境。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、まだ提供が始まっていない開発段階（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "いつ使えるようになりますか？",
+          "answer": { "text": "ロードマップでは開発中で、提供月は示されていません。最新の状況はロードマップで確認してください。", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+        },
+        {
+          "question": "サービス プリンシパルにライセンスは必要ですか？",
+          "answer": { "text": "Power Automate のクラウド フローでは、サービス プリンシパルにユーザー ライセンスは関連付けられません。Copilot Studio のワークフローでの扱いは提供時の資料で確認してください。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/power-automate/change-cloud-flow-owner", "locator": "サービス プリンシパル アプリケーションのユーザー", "retrievedAt": "2026-12-29T07:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583879",
+        "learn": [
+          { "title": "クラウド フローの所有者を変更する（サービス プリンシパル所有の参考）", "url": "https://learn.microsoft.com/ja-jp/power-automate/change-cloud-flow-owner", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
