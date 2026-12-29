@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-7bc315523e1e0508",
+      "kind": "ga",
+      "kindSource": "ring",
+      "label": "提供開始",
+      "title": {
+        "ja": "PagerDuty と Microsoft Copilot を接続できるように",
+        "subtitleJa": "エスカレーション ポリシーを Copilot コネクタで検索・参照できます",
+        "en": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector"
+      },
+      "meta": {
+        "publishedJst": "2026-12-29",
+        "availability": [],
+        "status": "Launched",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["agents"],
+        "importance": "notable",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**PagerDuty を使う運用チーム**と、Microsoft 365 の管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "エスカレーション ポリシーの情報を、Copilot や Microsoft Search から探せる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "冒頭", "retrievedAt": "2026-12-29T07:50:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "使うには、管理者がコネクタを展開し PagerDuty 側で OAuth アプリの登録が必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-29T07:50:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": { "text": "PagerDuty の**エスカレーション ポリシーのデータ**が Microsoft 365 に取り込まれ、Teams・Outlook・SharePoint などから参照できます", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "冒頭", "retrievedAt": "2026-12-29T07:50:00Z" }] }
+      },
+      "panels": [
+        {
+          "id": "how-it-works",
+          "heading": "仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "コネクタが PagerDuty のエスカレーション ポリシー データを Microsoft 365 に取り込む", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "冒頭", "retrievedAt": "2026-12-29T07:50:00Z" }] },
+            { "text": "Copilot、Copilot Search、Microsoft Search が該当情報を提示する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "冒頭", "retrievedAt": "2026-12-29T07:50:00Z" }] },
+            { "text": "ポリシー名、説明、ルール詳細、関連サービスなどが既定で索引される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Manage properties", "retrievedAt": "2026-12-29T07:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "使い始めるには",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "PagerDuty で Scoped OAuth アプリを登録し、クライアント ID とシークレットを控える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Configure PagerDuty OAuth application", "retrievedAt": "2026-12-29T07:50:00Z" }] },
+            { "text": "管理センターの Copilot > コネクタ > ギャラリーで PagerDuty Escalation Policies を選ぶ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Deploy the connector", "retrievedAt": "2026-12-29T07:50:00Z" }] },
+            { "text": "表示名、API URL（US/EU）、認証を設定して作成すると、すぐに索引を開始する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Roll out", "retrievedAt": "2026-12-29T07:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Microsoft 365 管理者と、PagerDuty の管理者権限および API アクセスが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-29T07:50:00Z" }] },
+            { "text": "作成者・更新日時などの監査プロパティの索引には Business か Enterprise プランが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-29T07:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "アクセス権と同期",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "既定は全ユーザーが閲覧可能。PagerDuty の Advanced Permissions 有効時は、関連チームのメンバーのみ", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Access permissions", "retrievedAt": "2026-12-29T07:50:00Z" }] },
+            { "text": "同期はフル クロールのみで、既定は毎日", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Customize sync intervals", "retrievedAt": "2026-12-29T07:50:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "導入のヒント",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "「限定ユーザーへの展開」を使い、まず運用チームだけで試す", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Roll out", "retrievedAt": "2026-12-29T07:50:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-connector", "term": "Copilot コネクタ", "type": "feature", "oneLine": { "text": "外部サービスのデータを Microsoft 365 に取り込み、Copilot や検索で使えるようにする仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "冒頭", "retrievedAt": "2026-12-29T07:50:00Z" }] } },
+        { "termKey": "escalation-policy", "term": "エスカレーション ポリシー", "type": "term", "oneLine": { "text": "応答のないインシデントを、一定時間後にどの担当者へ割り当て直すかを定めた PagerDuty のルール。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Manage properties（ruleDetail）", "retrievedAt": "2026-12-29T07:50:00Z" }] } },
+        { "termKey": "oauth", "term": "OAuth 2.0", "type": "term", "oneLine": { "text": "このコネクタが推奨する認証方式。PagerDuty の OAuth フローを使う。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Choose authentication type", "retrievedAt": "2026-12-29T07:50:00Z" }] } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "スケジュール（オンコール）情報も対象ですか？",
+          "answer": { "text": "ロードマップの説明にはオンコール スケジュールも挙がっていますが、確認できた Learn の手順はエスカレーション ポリシーのコネクタのみです。", "origin": "mrc", "assertion": "inference", "verification": "unverified" }
+        },
+        {
+          "question": "GCC などの政府向けクラウドでも使えますか？",
+          "answer": { "text": "ロードマップの提供範囲は Worldwide (Standard Multi-Tenant) です。Learn には Government 用のリダイレクト URL の記載もあります。", "origin": "learn", "assertion": "fact", "verification": "source-only", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Configure PagerDuty OAuth application", "retrievedAt": "2026-12-29T07:50:00Z" }] }
+        },
+        {
+          "question": "データの鮮度はどのくらいですか？",
+          "answer": { "text": "フル クロールが既定で毎日実行されます。間隔は管理者が調整できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locator": "Customize sync intervals", "retrievedAt": "2026-12-29T07:50:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=515161",
+        "learn": [{ "title": "Deploy the PagerDuty Escalation Policies connector", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/pagerduty-escalation-policies-deployment", "locale": "en-us" }]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
