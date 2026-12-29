@@ -953,6 +953,10 @@ function knownJapaneseRoadmapTitle(event) {
     return "Trello のボードとカードを Copilot コネクタで整理";
   }
 
+  if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] customers can connect m365 copilot with pagerduty to access escalation policies and on-call schedules with copilot connector/.test(text)) {
+    return "Copilot コネクタで PagerDuty のエスカレーション ポリシーとオンコール スケジュールにアクセス";
+  }
+
   if (/microsoft copilot \(microsoft 365\): \[copilot extensibility\] customers can connect m365 copilot with zendesk tickets to triage and resolve customer issues with copilot connector/.test(text)) {
     return "Copilot コネクタで Zendesk チケットをトリアージ・解決";
   }
