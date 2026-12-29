@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-f6dc47eff9686a2a",
+      "kind": "ga",
+      "kindSource": "ring",
+      "label": "提供開始",
+      "title": {
+        "ja": "Microsoft Copilot と SharePoint Server の連携が提供開始",
+        "subtitleJa": "オンプレミスの文書を、Copilot から検索・活用できます",
+        "en": "Microsoft Copilot (Microsoft 365): Enable Microsoft 365 Copilot Integration with SharePoint Server"
+      },
+      "meta": {
+        "publishedJst": "2026-12-29",
+        "availability": [],
+        "status": "Launched",
+        "products": ["Microsoft Copilot (Microsoft 365)"],
+        "categories": ["sharepoint"],
+        "importance": "high",
+        "cloudInstances": ["Worldwide (Standard Multi-Tenant)"],
+        "platforms": ["Web"],
+        "productArea": "Microsoft 365 Copilot",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**SharePoint Server を使う組織の管理者**と、その文書を検索・活用する利用者", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locator": "SharePoint Server connector overview", "retrievedAt": "2026-12-29T09:00:00Z" }] },
+        "change": { "text": "移行せずに、SharePoint Server の文書やサイト ページを Copilot で検索・要約できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locator": "Why use the SharePoint Server connector", "retrievedAt": "2026-12-29T09:00:00Z" }] },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "optional",
+        "summary": { "text": "使うなら、AI 管理者がコネクタ エージェントを用意し、管理センターで接続を作成する", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-29T09:00:00Z" }] }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "Copilot コネクタで SharePoint Server に接続し、**Microsoft Search・Copilot Search・Copilot Chat・宣言型エージェント**から文書を扱えます",
+          "origin": "learn",
+          "assertion": "fact",
+          "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locator": "冒頭", "retrievedAt": "2026-12-29T09:00:00Z" }]
+        }
+      },
+      "panels": [
+        {
+          "id": "how-it-works",
+          "heading": "仕組み",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "SharePoint Server 2016・2019・Subscription Edition のファームから文書とサイト ページを取り込む", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locator": "冒頭", "retrievedAt": "2026-12-29T09:00:00Z" }] },
+            { "text": "社内ネットワーク内の Microsoft Graph コネクタ エージェントが、外向き通信のみで Microsoft 365 に送る", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locator": "Why use the SharePoint Server connector", "retrievedAt": "2026-12-29T09:00:00Z" }] },
+            { "text": "既定は「データ ソースへのアクセス権を持つ人のみ」。SharePoint の権限が尊重される", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-deployment", "locator": "Customize user settings", "retrievedAt": "2026-12-29T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "how-to-start",
+          "heading": "使い始めるには",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "Microsoft 365 管理センターの Copilot > コネクタ > ギャラリーで「SharePoint Server」を追加", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-deployment", "locator": "Deploy the connector", "retrievedAt": "2026-12-29T09:00:00Z" }] },
+            { "text": "インスタンス URL、コネクタ エージェント、認証方式、対象サイト コレクションを選んで作成", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-deployment", "locator": "Deploy the connector", "retrievedAt": "2026-12-29T09:00:00Z" }] },
+            { "text": "作成後すぐにインデックス作成を開始。既定は毎日のフル クロールと 15 分ごとの増分クロール", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-deployment", "locator": "Roll out", "retrievedAt": "2026-12-29T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "prerequisites-limits",
+          "heading": "前提・制限",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "Microsoft 365 の AI 管理者ロールと、登録済みの Graph コネクタ エージェントが必要", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-deployment", "locator": "Prerequisites", "retrievedAt": "2026-12-29T09:00:00Z" }] },
+            { "text": "対象は文書とサイト ページのみ。除外はサイト単位で、ステージド ロールアウトは非対応", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locator": "Connector capabilities and limitations", "retrievedAt": "2026-12-29T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "related-features",
+          "heading": "他の機能との関係",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "宣言型エージェントの知識ソースには使えるが、Copilot Studio の知識ソースとしては非対応", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locator": "Build agents with the SharePoint Server connector", "retrievedAt": "2026-12-29T09:00:00Z" }] },
+            { "text": "Entra ID OIDC 認証は SharePoint Server Subscription Edition のみ対応", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-admin-setup", "locator": "Set up Microsoft Entra ID OIDC authentication", "retrievedAt": "2026-12-29T09:00:00Z" }] }
+          ]
+        },
+        {
+          "id": "use-case",
+          "heading": "活用例",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "人事規程の質問、契約書ライブラリの確認、運用手順書の検索などに使える", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locator": "Use cases", "retrievedAt": "2026-12-29T09:00:00Z" }] },
+            { "text": "まず対象サイト コレクションを絞って接続し、権限が正しく反映されるか確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "copilot-connector", "term": "Copilot コネクタ", "type": "feature", "oneLine": { "text": "外部のデータを Microsoft Graph に取り込み、検索や Copilot から使えるようにする仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/copilot-search", "locator": "Use Copilot connectors to enhance Copilot Search", "retrievedAt": "2026-12-29T09:00:00Z" }] } },
+        { "termKey": "graph-connector-agent", "term": "Microsoft Graph コネクタ エージェント", "type": "feature", "oneLine": { "text": "社内の SharePoint Server を巡回し、Microsoft 365 へ安全に送る Windows サービス。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-admin-setup", "locator": "Install and configure the Microsoft Graph connector agent", "retrievedAt": "2026-12-29T09:00:00Z" }] } },
+        { "termKey": "copilot-search", "term": "Copilot Search", "type": "product", "oneLine": { "text": "Microsoft 365 全体と外部システムを横断して探せる、AI による企業向け検索。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/copilot-search", "locator": "冒頭", "retrievedAt": "2026-12-29T09:00:00Z" }] } },
+        { "termKey": "label-ga", "term": "提供開始（GA）", "type": "label", "oneLine": { "text": "ロードマップ上で、一般に提供が始まった段階（Launched）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "どのバージョンの SharePoint Server が対象ですか？",
+          "answer": { "text": "SharePoint Server 2016、2019、Subscription Edition のファームが対象です。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locator": "冒頭", "retrievedAt": "2026-12-29T09:00:00Z" }] }
+        },
+        {
+          "question": "権限のない人にも文書が見えてしまいませんか？",
+          "answer": { "text": "既定ではアクセス権を持つ人にだけ表示されます。ただし、Active Directory と Microsoft Entra ID の同期が前提で、「全員」に変更すると権限に関係なく表示されます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-deployment", "locator": "Customize user settings", "retrievedAt": "2026-12-29T09:00:00Z" }] }
+        },
+        {
+          "question": "Copilot Studio のエージェントでも使えますか？",
+          "answer": { "text": "いいえ。Copilot Studio の知識ソースとしては非対応です。Agent Builder などの宣言型エージェントでは利用できます。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locator": "Build agents with the SharePoint Server connector", "retrievedAt": "2026-12-29T09:00:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=513284",
+        "learn": [
+          { "title": "SharePoint Server connector overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-overview", "locale": "en-us" },
+          { "title": "Deploy the SharePoint Server connector", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-deployment", "locale": "en-us" },
+          { "title": "Set up the SharePoint Server service for connector ingestion", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/sharepoint-server-admin-setup", "locale": "en-us" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
