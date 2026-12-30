@@ -913,6 +913,10 @@ function knownJapaneseRoadmapTitle(event) {
   const text =
     `${event.titleEn || event.title || ""}\n${event.summaryEn || event.summary || ""}`.toLowerCase();
 
+  if (/^copilot studio: agent triggers for gcc\s*high(?:\n|$)/.test(text)) {
+    return "Copilot Studio: GCC High のエージェント トリガー";
+  }
+
   if (/finops - agent value metrics/.test(text)) {
     return "Microsoft Agent 365 のエージェント価値指標";
   }
