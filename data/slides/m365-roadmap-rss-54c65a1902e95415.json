@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "slides": [
+    {
+      "key": "m365-roadmap-rss-54c65a1902e95415",
+      "kind": "in-development",
+      "kindSource": "ring",
+      "label": "開発中",
+      "title": {
+        "ja": "Copilot Studio のエージェント トリガーが GCC High 向けに開発中",
+        "subtitleJa": "イベントやスケジュールで、エージェントが自動的に動き出します",
+        "en": "Copilot Studio: Agent triggers for GCCHigh"
+      },
+      "meta": {
+        "publishedJst": "2026-12-30",
+        "availability": [],
+        "status": "In development",
+        "products": ["Copilot Studio", "Microsoft Copilot Studio"],
+        "categories": ["copilot-studio", "agents"],
+        "importance": "normal",
+        "cloudInstances": ["GCC High"],
+        "platforms": ["Web"],
+        "productArea": "Copilot Studio",
+        "sourceName": "Microsoft 365 Roadmap"
+      },
+      "audience": {
+        "who": { "text": "**GCC High 環境で Copilot Studio のエージェントを作る人**と、その管理者", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "change": { "text": "会話の開始を待たず、イベントや予定時刻を起点にエージェントを動かせるようになる", "origin": "mrc", "assertion": "fact", "verification": "source-only" },
+        "changeNature": "benefit"
+      },
+      "action": {
+        "required": "no",
+        "summary": { "text": "現時点で対応は不要。提供開始までロードマップを確認する", "origin": "editorial", "assertion": "recommendation", "verification": "unverified" }
+      },
+      "beforeAfter": {
+        "after": {
+          "text": "エージェントが**イベントの発生や予定時刻に自動で応答**します。新しい依頼への対応や定期的な作業を、手動で始めずに進められます",
+          "origin": "learn", "assertion": "fact", "verification": "verified",
+          "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "冒頭", "retrievedAt": "2026-12-30T06:30:00Z" }]
+        }
+      },
+      "panels": [
+        {
+          "id": "scope",
+          "heading": "開発中の範囲",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "イベントトリガー: SharePoint の新規項目、メール受信、予定時刻などで作動", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "チャネルはトリガーとなりました", "retrievedAt": "2026-12-30T06:30:00Z" }] },
+            { "text": "会話トリガー: Teams や Copilot でチャットしたときの動作も制御", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "チャネルはトリガーとなりました", "retrievedAt": "2026-12-30T06:30:00Z" }] },
+            { "text": "対象クラウドは GCC High、プラットフォームは Web", "origin": "mrc", "assertion": "fact", "verification": "source-only" }
+          ]
+        },
+        {
+          "id": "constraints",
+          "heading": "制約・注意",
+          "availability": "present",
+          "priority": "core",
+          "items": [
+            { "text": "トリガー付きエージェントは、公開して有効化するまで自動では動かない", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "自律エージェントを公開し有効化する", "retrievedAt": "2026-12-30T06:30:00Z" }] },
+            { "text": "エージェントの使用・構築・テストで Copilot クレジットが消費されることがある", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "Note", "retrievedAt": "2026-12-30T06:30:00Z" }] }
+          ]
+        },
+        {
+          "id": "prepare",
+          "heading": "導入前の準備",
+          "availability": "present",
+          "priority": "detail",
+          "items": [
+            { "text": "先にツールを追加し、イベントの扱い方を指示に書いておく", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "トリガーを追加する前に", "retrievedAt": "2026-12-30T06:30:00Z" }] },
+            { "text": "公開前にテスト用フラスコで、トリガーの動作を確認できる", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "エージェントのテストと公開", "retrievedAt": "2026-12-30T06:30:00Z" }] }
+          ]
+        }
+      ],
+      "glossary": [
+        { "termKey": "trigger", "term": "トリガー", "type": "feature", "oneLine": { "text": "接続されたサービスでイベントが発生したときに、自律エージェントを作動させる仕組み。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "冒頭", "retrievedAt": "2026-12-30T06:30:00Z" }] } },
+        { "termKey": "autonomous-agent", "term": "自律エージェント", "type": "feature", "oneLine": { "text": "トリガーで作動する、Microsoft Copilot ハーネス駆動のエージェント。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "冒頭", "retrievedAt": "2026-12-30T06:30:00Z" }] } },
+        { "termKey": "gcc-high", "term": "GCC High", "type": "term", "oneLine": { "text": "ロードマップで示される提供対象のクラウド環境のひとつ。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } },
+        { "termKey": "label-in-development", "term": "開発中", "type": "label", "oneLine": { "text": "ロードマップ上で、機能がまだ開発段階にあること（In development）。", "origin": "mrc", "assertion": "fact", "verification": "source-only" } }
+      ],
+      "qa": [
+        {
+          "question": "トリガーで何が起動のきっかけになりますか？",
+          "answer": { "text": "SharePoint や Outlook などの新規項目、予定時刻（繰り返し）、エージェントとのチャットなどです。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "チャネルはトリガーとなりました", "retrievedAt": "2026-12-30T06:30:00Z" }] }
+        },
+        {
+          "question": "トリガーを追加すればすぐに自動で動きますか？",
+          "answer": { "text": "いいえ。エージェントを公開し、自分用に有効化するか他のユーザーと共有する必要があります。", "origin": "learn", "assertion": "fact", "verification": "verified", "evidence": [{ "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locator": "自律エージェントを公開し有効化する", "retrievedAt": "2026-12-30T06:30:00Z" }] }
+        }
+      ],
+      "references": {
+        "announcement": "https://www.microsoft.com/microsoft-365/roadmap?id=583883",
+        "learn": [
+          { "title": "エージェントにトリガーを追加する(Microsoft Copilot)", "url": "https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger", "locale": "ja-jp" }
+        ]
+      },
+      "render": { "continuationRequired": false }
+    }
+  ]
+}
